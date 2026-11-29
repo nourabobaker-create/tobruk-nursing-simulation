@@ -37,6 +37,9 @@ const SignKidsCommunityArt = (() => {
     card('yesterday', 'time', 179, 'أمس', 'Yesterday',
       'ارفع إبهام اليمنى مع ثني بقية الأصابع. حرّك اليد بقوس صغير عائدًا نحو وجهك.',
       'Raise the right thumb with the other fingers folded. Move the hand in a small arc back towards your face.'),
+    card('week', 'time', 179, 'أسبوع', 'Week',
+      'اقبض يدك اليسرى أمام صدرك، وأبقِها ثابتة عند علامة ⊗. مدّ سبّابة اليمنى نحو أسفل معصم اليسرى باتّجاه السهم.',
+      'Hold your left hand in a fist in front of your chest. Keep it still at the ⊗ mark. Move your right index finger towards the underside of the left wrist, following the arrow.'),
     card('black', 'colors', 227, 'أسود', 'Black',
       'قرّب قبضة يدك اليمنى من جانب الوجه وحرّكها حوله في دائرة باتجاه السهم.',
       'Bring your right fist beside your face and move it in a circle in the direction of the arrow.'),
@@ -164,6 +167,13 @@ const SignKidsCommunityArt = (() => {
       ${tomorrow ? move('M125 96q-15-12-42-6', 83, 90, 166) : move('M93 86q13-9 36 3', 129, 89, 15)}`;
   }
 
+  function week() {
+    return `${body(153)}${face(153)}
+      ${sleeve('188 139', '204 176', '161 137')}${hand('fist', 161, 137, -53, true, .73)}
+      ${sleeve('115 140', '92 183', '121 166')}${hand('point', 121, 165, 75, false, .73)}
+      ${stationary(160, 132)}${move('M201 178l-30-21', 171, 157, -145)}`;
+  }
+
   function black() {
     return `${body(158)}${face(158)}${sleeve('118 140', '79 167', '87 133')}${hand('fist', 86, 131, -14, false, .76)}
       ${move('M110 103C92 79 105 37 146 33c74-7 83 80 9 81', 155, 114, 178)}`;
@@ -204,7 +214,7 @@ const SignKidsCommunityArt = (() => {
 
   const scenes = {
     near: () => distance(false), far: () => distance(true), above: () => aboveBelow(true), below: () => aboveBelow(false),
-    beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), black, brown, blue, red, white, green, yellow,
+    beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week, black, brown, blue, red, white, green, yellow,
   };
 
   function render(id) {
