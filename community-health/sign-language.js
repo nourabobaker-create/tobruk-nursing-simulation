@@ -150,7 +150,15 @@ const SignLanguageLessons = (() => {
   const scenes = [
     { id: 'meet', title: ['بداية اليوم', 'The start of the day'], prompt: ['وصل صديقك. كيف تحيّيه بإشارة «السلام عليكم»؟', 'Your friend arrives. How do you sign “Peace be upon you”?'], choices: ['welcome', 'peace', 'thank-you'], answer: 'peace' },
     { id: 'picture', title: ['رسمة لك', 'A drawing for you'], prompt: ['قدّم لك صديقك رسمة جميلة. كيف تقول «شكرًا»؟', 'Your friend gives you a drawing. How do you say “thank you”?'], choices: ['here','thank-you','sleep'], answer: 'thank-you' },
-    { id: 'snack', title: ['استراحة صغيرة', 'A short break'], prompt: ['عطشت بعد اللعب. كيف تطلب «ماء» بالإشارة؟', 'You are thirsty after playing. How do you ask for “water”?'], choices: ['milk','bread','water'], answer: 'water' },
+    {
+      id: 'snack',
+      title: ['استراحة صغيرة', 'A short break'],
+      prompt: ['عطشت بعد اللعب ورأيت كوبًا. أيّ رسم يمثّل كلمة «ماء»؟', 'You are thirsty after playing and see a cup. Which drawing shows the sign for “Water”?'],
+      choices: ['milk', 'drink', 'water'],
+      answer: 'water',
+      retry: ['ابحث عن الإبهام الممدود وحده قرب طرف الفم. هذا هو شكل اليد في «ماء».', 'Look for the thumb extended on its own beside the mouth. That is the handshape for “Water”.'],
+      feedback: ['أحسنت! في «ماء» يمتدّ الإبهام وحده، وفي «يشرب» تكون اليد مقوّسة كالكوب ويتّجه السهم نحو الفم.', 'Well done! For “Water”, only the thumb sticks out. For “Drink”, the hand forms a cup shape and the arrow points towards the mouth.'],
+    },
     { id: 'bench', title: ['المقعد القريب', 'The nearby bench'], prompt: ['وجدت مكانًا بجانبك لجلوس صديقك. كيف تشير إلى «هنا»؟', 'There is a seat right beside you for your friend. How do you sign “here”?'], choices: ['here','there','please'], answer: 'here' },
     { id: 'kite', title: ['الطائرة البعيدة', 'The faraway kite'], prompt: ['ترى طائرة ورقية بعيدة. كيف تُري صديقك أن مكانها «هناك»؟', 'You see a kite far away. How do you tell your friend it is “there”?'], choices: ['sleep','please','there'], answer: 'there' },
     { id: 'color', title: ['طائرة بلون جميل', 'A colourful kite'], prompt: ['طائرتكما لونها أحمر. أي رسم يعني «أحمر»؟', 'Your kite is red. Which drawing signs “red”?'], choices: ['green','red','yellow'], answer: 'red' },
@@ -409,6 +417,7 @@ const SignLanguageLessons = (() => {
 
   function bindSimulation(main, english, text) {
     const round = main.querySelector('#signKidsSimRound');
+    const language = english ? 1 : 0;
     let index = 0;
     function show(next) {
       index = next;
@@ -431,12 +440,12 @@ const SignLanguageLessons = (() => {
       const status = round.querySelector('#signKidsSimStatus');
       if (choice !== scene.answer) {
         button.classList.add('is-retry');
-        status.textContent = text.retry;
+        status.textContent = scene.retry?.[language] ?? text.retry;
         return;
       }
       button.classList.add('is-correct');
       const answer = byId.get(choice);
-      status.textContent = `${text.correct} ${english ? answer.en : answer.ar}`;
+      status.textContent = scene.feedback?.[language] ?? `${text.correct} ${english ? answer.en : answer.ar}`;
       round.querySelectorAll('[data-sign-kids-choice]').forEach(option => { option.disabled = true; });
       const next = round.querySelector('#signKidsSimNext');
       next.hidden = false;
