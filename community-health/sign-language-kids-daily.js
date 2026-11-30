@@ -39,6 +39,7 @@ const SignKidsDailyArt = (() => {
   // Each hand starts at its wrist and points right in local coordinates. Rotation and reflection set the pictured pose.
   const shape = {
     flat: ['M0-8Q12-14 20-12l16-2q4 0 4 3 3 1 1 4 3 2 0 5 2 2 0 5l-17 2-6 5q-6 3-9-1L0 8z', 'M23-7l15-2m-15 7 16-2M22 3l13-1'],
+    flatThumb: ['M0-8q10-5 20-5l20-2q5 0 5 4 0 3-4 4l-15 1 18-1q5 0 5 4t-5 4l-19 1 18-1q5 0 5 4 0 3-5 4l-18 1 12 0q5 0 5 4t-6 4l-16-1q0 8-6 11-4 2-6-2l2-9q-5 1-9-2L0 8z', 'M25-8l12-1m-12 7 15-1m-14 7 13-1m-23 9q-2-6 2-10'],
     point: ['M0-8l9-4 10 1 19-3q5 0 5 3 0 4-5 5l-14 3q8 0 5 6 4 4 0 7-6 6-16 2L0 8z', 'M18 0q4 5 9 4m-12 1q4 4 9 4'],
     pair: ['M0-9l12-4 8 2 16-7q4-2 6 1 1 3-2 5l-15 8 18-1q5-1 5 3 0 4-5 4l-20 2q6 1 5 5-2 7-14 6L0 8z', 'M14-1q4 5 10 5m-10 4q6 5 13 1'],
     fist: ['M0-9l13-5q7-4 13-1 7 1 6 8 3 3 0 7 1 6-4 9-7 5-14 2L0 9z', 'M15-3q4-4 9-3l6 3m-14 5q4-3 11-1m-9 7q6 1 10-2'],
@@ -99,6 +100,11 @@ const SignKidsDailyArt = (() => {
       ${hand('point', 166, 139, -78)}`,
     think: () => `${person(157, 'right')}${arms('112 145', '75 151', '92 116')}
       ${hand('point', 92, 116, -43)}${arrow('M99 104a17 17 0 1 1 16 15', [[115,119,173]])}`,
+    bathe: () => `${person(151, 'front', 'neutral', 81)}
+      ${arms('108 145', '40 108', '108 41')}${hand('flat', 108, 41, -6)}
+      ${arms('194 146', '213 194', '170 172')}${hand('flatThumb', 170, 172, 180)}
+      ${arrow('M147 36c-29 0-31-22 2-22 30 0 29 22 4 22', [[153,36,180]])}
+      ${arrow('M183 157c24 15 8 42-14 41-32-1-36-32-11-41q8-3 19-1', [[177,156,6]])}`,
     football: () => `${person()}${arms('105 145', '96 156', '118 197')}${hand('fist', 118, 194, -27)}
       ${arms('195 145', '205 155', '167 170')}${hand('flat', 167, 170, 177)}
       ${arrow('M99 204q27 16 47-11', [[146,193,-55]])}
@@ -123,6 +129,7 @@ const SignKidsDailyArt = (() => {
     ['help', 'actions', 'يساعد', 'Help', 222, 'افتح يدك اليسرى والكفّ إلى أعلى. ضع يدك اليمنى فوقها والكفّ إلى أسفل، ثم ادفعهما معًا قليلًا نحو الأمام.', 'Hold your left palm facing up. Place your right hand on top, palm down, then move both hands a little forward.'],
     ['silent', 'actions', 'يسكت', 'Be quiet', 219, 'ارفع سبابة اليد اليمنى عموديًّا أمام شفتيك مع ثني باقي الأصابع.', 'Hold your right index finger upright in front of your lips. Curl the other fingers.'],
     ['think', 'actions', 'يفكّر', 'Think', 222, 'قرّب سبابة اليد اليمنى من جانب رأسك. حرّكها في دائرة صغيرة باتجاه السهم.', 'Bring your right index finger beside your temple. Move it in a small circle in the arrow’s direction.'],
+    ['bathe', 'actions', 'يستحمّ', 'Bathe', 224, 'ضع راحة يدك اليمنى فوق رأسك وراحة يدك اليسرى على صدرك. حرّك كلّ يد في دائرة باتّجاه سهمها في الرسم.', 'Place your right palm on top of your head and your left palm on your chest. Move each hand in a circle in the direction of its arrow.'],
     ['football', 'play', 'كرة القدم', 'Football', 151, 'ثبّت يدك اليسرى مفتوحة وأفقية عند علامة ⊗. حرّك يدك اليمنى المنحنية من النقطة في اتجاه السهم المقوّس، أسفل اليسرى.', 'Keep your left hand open and flat at the ⊗ mark. Move your bent right hand from the dot along the curved arrow beneath the left hand.'],
     ['basketball', 'play', 'كرة السلة', 'Basketball', 151, 'اترك يدك اليسرى مفتوحة قرب الخصر وارفع اليمنى فوق رأسك. اثنِ رسغ اليمنى واتبع القوس القصير نحو الأمام.', 'Keep your left hand open near your waist. Raise your right hand above your head, bend the wrist, and follow the short forward arc.'],
     ['sports-field', 'play', 'ملعب', 'Sports field', 153, 'ارفع مرفقيك إلى الجانبين. وجّه اليدين إلى أسفل واجعل السبابتين تشير كلّ منهما إلى الأرض.', 'Hold your elbows out at the sides. Bend both wrists so the index fingers point down.'],
