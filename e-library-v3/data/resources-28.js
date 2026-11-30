@@ -666,50 +666,6 @@
     "source_collection": "daily_search_20261120"
   },
   {
-    "id": "who-global-curriculum-community-health-workers-ar-2026",
-    "title_original": "دليل المناهج العالمي الخاص بالعاملين الصحيين المجتمعيين",
-    "title_ar": "دليل المناهج العالمي الخاص بالعاملين الصحيين المجتمعيين",
-    "url": "https://www.who.int/ar/publications/b/78348",
-    "provider": "منظمة الصحة العالمية",
-    "authors": "World Health Organization",
-    "year": 2026,
-    "type": "guide",
-    "course_ids": [
-      "CRS-025",
-      "CRS-027",
-      "CRS-045"
-    ],
-    "topics": [
-      "العاملون الصحيون المجتمعيون",
-      "تصميم المناهج",
-      "الكفايات",
-      "الرعاية الصحية الأولية"
-    ],
-    "description_ar": "دليل عالمي عربي لتصميم مناهج قائمة على الكفايات للعاملين الصحيين المجتمعيين ومواءمتها مع أدوارهم والنظام الصحي والسياق المحلي.",
-    "description_en": "Arabic global guide to competency-based curricula for community health workers and contextual adaptation to roles and health systems.",
-    "review_note_ar": "فُتح سجل النص الكامل الرسمي وبيانات 157 صفحة وISBN ولجنة المراجعة؛ فُحص النطاق وخطوات التصور والتصميم والتنفيذ والتكييف السياقي.",
-    "evidence_url": "https://www.who.int/publications/i/item/9789240118065",
-    "coverage_note_ar": "يدعم تصميم التعليم المجتمعي ولا يمثل منهجًا جاهزًا لليبيا؛ يلزم تحليل الدور ونطاق الممارسة والاحتياجات المحلية.",
-    "coverage_note_en": "Supports community curriculum design but is not a ready-made Libyan curriculum; local role and needs analysis is required.",
-    "language": "ar",
-    "license": "CC BY-NC-SA 3.0 IGO",
-    "doi": "",
-    "isbn": "978-92-4-011806-5",
-    "edition": "Arabic edition 1",
-    "download_url": "",
-    "alternate_urls": [
-      "https://www.who.int/publications/i/item/9789240118065"
-    ],
-    "edition_note_ar": "النسخة العربية مرتبطة بالعمل نفسه ولا تُحسب اللغة الإنجليزية مرة أخرى.",
-    "access_note_ar": "النص العربي الكامل متاح مجانًا من صفحة WHO الرقمية.",
-    "level": "all",
-    "access": "free",
-    "study_type_ar": "دليل مناهج عالمي",
-    "verified_at": "2026-11-20",
-    "verification": "page_checked",
-    "source_collection": "daily_search_20261120"
-  },
-  {
     "id": "who-emergency-response-framework-ar-2024",
     "title_original": "إطار منظمة الصحة العالمية للاستجابة للطوارئ: الإجراءات الداخلية للمنظمة",
     "title_ar": "إطار منظمة الصحة العالمية للاستجابة للطوارئ — إصدار 2024",

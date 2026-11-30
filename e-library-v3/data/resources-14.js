@@ -416,7 +416,8 @@
     "edition": "No numbered edition stated",
     "course_ids": [
       "CRS-020",
-      "CRS-030"
+      "CRS-030",
+      "CRS-025"
     ],
     "topics": [
       "رعاية الخديج",
@@ -437,7 +438,11 @@
     "evidence_url": "https://www.who.int/publications/i/item/9789240115910",
     "access_note_ar": "النص الكامل متاح بالإنجليزية عبر الويب من الجهة الأصلية. روابط فقط؛ لا تعاد استضافة الملفات. CC BY-NC-SA 3.0 IGO",
     "download_url": "https://iris.who.int/server/api/core/bitstreams/fbdb2fa7-4296-4769-a6d0-7df924902223/content",
-    "companion_url": "https://www.who.int/publications/i/item/9789240116610"
+    "companion_url": "https://www.who.int/publications/i/item/9789240116610",
+    "alternate_urls": [
+      "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/kangaroo-mother-care-practice-guide"
+    ],
+    "edition_note_ar": "دُمج سجل صفحة الفريق المنشور في 21 نوفمبر 2026 مع هذا السجل؛ كلاهما للعمل نفسه وISBN نفسه."
   },
   {
     "id": "who-emro-health-education-2012",
@@ -630,7 +635,11 @@
     "source_collection": "daily_search_20261106",
     "download_url": "https://iris.who.int/server/api/core/bitstreams/38c8b2d1-d82f-413c-b4d2-e7e95d9365ca/content",
     "isbn": "9789240118065",
-    "access_note_ar": "النص الكامل مجاني على الموقع الرسمي؛ تضاف الروابط فقط دون إعادة استضافة الملف. CC BY-NC-SA 3.0 IGO"
+    "access_note_ar": "النص الكامل مجاني على الموقع الرسمي؛ تضاف الروابط فقط دون إعادة استضافة الملف. CC BY-NC-SA 3.0 IGO",
+    "alternate_urls": [
+      "https://www.who.int/ar/publications/b/78348"
+    ],
+    "edition_note_ar": "تتوفر النسخة العربية الرسمية من الصفحة البديلة، وهي ترجمة للعمل نفسه ولا تُعد مصدرًا مستقلًا."
   },
   {
     "id": "who-chw-integration-policy-2025",
