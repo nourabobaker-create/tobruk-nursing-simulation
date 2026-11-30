@@ -17,14 +17,14 @@ const SignKidsHomeArt = (() => {
       'افصل السبابة والإبهام قليلًا قرب جانب أنفك الأيمن مع ثني بقية الأصابع. حرّك اليد صعودًا ونزولًا بحركة صغيرة متكررة.',
       'Hold the index finger and thumb slightly apart beside the right side of your nose. Keep the other fingers curled and move the hand a little up and down repeatedly.'),
     makeItem('sister', 'أخت', 'Sister', 17,
-      'ابدأ بأطراف أصابع اليد اليمنى عند الصدغ الأيمن، ثم أنزلها بقوس قرب خدك. انتقل إلى مستوى وسطك، واجعل ظهر اليد إلى أعلى وحرك السبابة والوسطى صعودًا ونزولًا أكثر من مرة.',
-      'Begin with the fingertips of your flat right hand at your right temple. Lower it in an arc beside your cheek. Then bring your hand to waist level, back of the hand up, and move the index and middle fingers up and down repeatedly.', 2),
+      'ابدأ بأطراف أصابع اليد اليمنى عند النقطة بجانب الصدغ الأيمن، ثم أنزلها بقوس قرب خدك. انتقل إلى مستوى وسطك، واجعل ظهر اليد إلى أعلى وحرك السبابة والوسطى صعودًا ونزولًا أكثر من مرة.',
+      'Begin with the fingertips of your flat right hand at the dot beside your right temple. Lower it in an arc beside your cheek. Then bring your hand to waist level, back of the hand up, and move the index and middle fingers up and down repeatedly.', 2),
     makeItem('brother', 'أخ', 'Brother', 18,
       'اجعل يدك اليمنى عند مستوى وسطك، وظهرها إلى أعلى. وجّه السبابة والوسطى إلى الأمام، ثم حرّكهما قليلًا إلى أعلى وأسفل أكثر من مرة.',
       'Hold your right hand at waist level with its back upwards. Point the index and middle fingers forward and move them a little up and down more than once.'),
     makeItem('grandmother', 'جدّة', 'Grandmother', 17,
-      'ابدأ بأطراف أصابع اليد اليمنى عند صدغك الأيمن، ثم أنزلها بقوس قرب خدك. اقبض اليد وضعها تحت الذقن.',
-      'Begin with the fingertips of your flat right hand at your right temple. Move down in an arc near your cheek, then make a fist under your chin.', 2),
+      'ابدأ بأطراف أصابع اليد اليمنى عند النقطة بجانب صدغك الأيمن، ثم أنزلها بقوس قرب خدك. اقبض اليد وضعها تحت الذقن.',
+      'Begin with the fingertips of your flat right hand at the dot beside your right temple. Move down in an arc near your cheek, then make a fist under your chin.', 2),
     makeItem('grandfather', 'جدّ', 'Grandfather', 17,
       'اقبض يدك اليمنى وضعها تحت الذقن.',
       'Make a fist with your right hand and place it under your chin.'),
@@ -32,8 +32,8 @@ const SignKidsHomeArt = (() => {
       'أمام أعلى صدرك، المس السبابة بالإبهام في كل يد على شكل حلقة. قرّب الحلقتين من بعضهما. ثم افتح الوضعية كما في الرسم الثاني، بحيث يظهر ظهر الكفين وتلتقي أطراف الأصابع في الوسط.',
       'At upper chest height, touch each index finger to its thumb to make two rings. Bring the rings together. Then open into the second pose with the backs of the hands facing out and the inner fingertips meeting in the middle.', 2),
     makeItem('girl', 'بنت', 'Girl', 18,
-      'ضع أطراف أصابع اليد اليمنى قرب صدغك الأيمن، واليد شبه أفقية. أنزلها مباشرة بمحاذاة خدك في اتجاه السهم.',
-      'Hold the flat fingers of your right hand near your right temple. Lower the hand straight down beside your cheek as shown by the arrow.'),
+      'ضع أطراف أصابع اليد اليمنى عند النقطة قرب صدغك الأيمن، واليد شبه أفقية. أنزلها مباشرة بمحاذاة خدك في اتجاه السهم.',
+      'Hold the flat fingers of your right hand at the dot by your right temple. Lower the hand straight down beside your cheek as shown by the arrow.'),
     makeItem('baby', 'رضيع', 'Baby', 18,
       'ضع الساعدين أمام البطن بحيث يتقاطعان. اجعل الكفين إلى أعلى، والساعد الأيمن أعلى من الأيسر، كأنك تحتضن رضيعًا.',
       'Cross your forearms in front of your tummy with both palms facing up. Keep the right forearm above the left, like holding a baby.'),
@@ -127,9 +127,10 @@ const SignKidsHomeArt = (() => {
   }
 
   function temple(arc) {
-    return `${front(164)}${arm(113, 151, 77, 141, 87, 82)}${hand('flatEdge', 88, 82, 74, 1, .81)}${arc
+    return `${front(164)}${arm(113, 151, 77, 141, 87, 82)}${hand('flatEdge', 88, 82, 74, 1, .81)}
+      <circle cx="130" cy="64" r="4.6" fill="${motionColor}"/>${arc
       ? arrow('M130 64q-24 20 2 48', 133, 113, 47)
-      : arrow('M125 70v38', 125, 111, 90) + `<path d="M119 115h12" stroke="${motionColor}" stroke-width="2"/>`}`;
+      : arrow('M130 64v44', 130, 111, 90) + `<path d="M124 115h12" stroke="${motionColor}" stroke-width="2"/>`}`;
   }
 
   function brother() {

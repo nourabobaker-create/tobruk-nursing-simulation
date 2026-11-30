@@ -109,6 +109,8 @@ const SignLanguageLessons = (() => {
       dailyPractice: 'تخيّل صندوق ألعاب مغلقًا. أي بطاقة تختار لتفتحه؟ وبعد وضع اللعبة داخله، أي بطاقة تختار؟ راجع «يفتح» و«يغلق» في المجموعة الثانية. أشر بإصبعك إلى نقطتي البداية في «يفتح»، وإلى مكان التقاء الأصابع في «يغلق».',
       numberPracticeTitle: 'أيّ يد تبقى ثابتة؟',
       numberPractice: 'اختَر 16 من المجموعة الثالثة. حدّد اليد القريبة من علامة ⊗، ثم تتبَّع السهم. جرّب مع 17. في الإشارتين تبقى اليد اليسرى مفتوحة وثابتة على جانبها، وتتحرّك اليد اليمنى نحو يمينك.',
+      familyPracticeTitle: 'من أين تبدأ إشارة «جدّة»؟',
+      familyPractice: 'افتح بطاقة «جدّة» في المجموعة الأولى. ابحث عن نقطة البداية قرب الصدغ، ثم تتبّع السهم. قارن اللقطة الثانية ببطاقة «جدّ». ما شكل اليد تحت الذقن في الرسمين؟',
       simIntro: 'اختر صورة الإشارة التي تناسب الموقف. يمكنك المحاولة أكثر من مرة.', step: 'الموقف', choose: 'اختر الإشارة رقم', correct: 'أحسنت! الإشارة هي', retry: 'حاول مرة أخرى. انظر إلى موضع اليد.', nextScene: 'الموقف التالي', finish: 'أنهِ اللعبة',
       done: 'أكملت يومًا مع الأصدقاء!', doneText: 'اختر إشارة أعجبتك وجرّبها مع شخص تحبّه.', replay: 'أعد المحاكاة',
     },
@@ -146,6 +148,8 @@ const SignLanguageLessons = (() => {
       dailyPractice: 'Imagine a closed toy box. Which card would you choose to open it? Which card would you choose after putting the toy inside? Check “Open” and “Close” in Set 2. Point to the two starting dots for “Open” and where the fingertips meet for “Close”.',
       numberPracticeTitle: 'Which hand stays still?',
       numberPractice: 'Choose 16 in Set 3. Find the hand beside the ⊗ mark, then follow the arrow. Try it with 17. In both signs, the open left hand stays still on its side and the right hand moves to your right.',
+      familyPracticeTitle: 'Where does “Grandmother” start?',
+      familyPractice: 'Open the “Grandmother” card in Set 1. Find the starting dot beside the temple and follow the arrow. Compare the second panel with the “Grandfather” card. Which handshape do you see under the chin in both drawings?',
       simIntro: 'Choose the picture that fits the situation. You can try again.', step: 'Scene', choose: 'Choose sign', correct: 'Great work! The sign is', retry: 'Try again. Look at the position of the hand.', nextScene: 'Next scene', finish: 'Finish',
       done: 'You spent a day with friends!', doneText: 'Choose a sign you liked and try it with someone you know.', replay: 'Play again',
     },
@@ -293,6 +297,7 @@ const SignLanguageLessons = (() => {
       places: [text.placesPracticeTitle, text.placesPractice],
       daily: [text.dailyPracticeTitle, text.dailyPractice],
       numbers: [text.numberPracticeTitle, text.numberPractice],
+      family: [text.familyPracticeTitle, text.familyPractice],
     }[unit.id];
     return `${unit.kind === 'words' ? wordNav(unit, language, text) : ''}<section class="sign-kids-stage" id="signKidsStage" aria-labelledby="signKidsLessonHeading">
       <h2 id="signKidsLessonHeading">${unit.titles[language]}</h2><p class="sign-kids-instruction">${unit.lead[language]}</p>
