@@ -103,8 +103,8 @@ const SignKidsMoreNumbers = (() => {
 
   function standingLeft() {
     return `${sleeve('M212 147q19 10 39 21l-8 23-43-24z', '#39958c')}
-      ${skinPath('M215 148q-14-6-20-17-5-14-5-28l-3-34q-1-10-7-10-5 1-7 8l-3 32-4 16q-3-5-10-5-8 1-8 8 0 4 6 7-8 1-8 8 0 6 8 8-7 1-6 8 1 5 9 6-7 3-3 8 5 8 21 10l23 0z', lighterSkin)}
-      ${lines('M165 118q12 3 16 11m-19 3q10 2 14 7m-13 7q9 2 13 6m-13 7q8 3 14 3m6-56q-4 8-3 17')}`;
+      ${skinPath('M215 148q-14-6-20-17-5-13-5-28l-3-34q-1-10-7-10-5 1-7 8l-3 32q-5 8-4 17-4 5-1 12-4 6 0 13-4 6 1 12-2 7 5 13 7 6 25 7l15-2z', lighterSkin)}
+      ${lines('M166 116q10-1 17 3m-18 9q10-1 20 2m-20 11q10-1 21 2m-20 10q10 1 21 2m-4-49q-4 8-3 14')}`;
   }
 
   function rightEdge(count) {
@@ -128,7 +128,8 @@ const SignKidsMoreNumbers = (() => {
     return `${standingLeft()}${rightEdge(count)}
       <circle cx="232" cy="127" r="9" fill="#fff4df" stroke="#337b72" stroke-width="2.4"/>
       <path d="m228 123 8 8m0-8-8 8" stroke="#337b72" stroke-width="2.3" stroke-linecap="round"/>
-      ${arrow('M135 192H58', 'M47 192l18-9v18z')}`;
+      ${arrow('M135 192H58', 'M47 192l18-9v18z')}
+      <path d="M135 183v18" stroke="${movement}" stroke-width="3.5" stroke-linecap="round"/>`;
   }
 
   function twenty() {
