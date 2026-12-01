@@ -52,6 +52,27 @@ const SignKidsCommunityArt = (() => {
     card('week', 'time', 179, 'أسبوع', 'Week',
       'اقبض يدك اليسرى أمام صدرك، وأبقِها ثابتة عند علامة ⊗. مدّ سبّابة اليمنى نحو أسفل معصم اليسرى باتّجاه السهم.',
       'Hold your left hand in a fist in front of your chest. Keep it still at the ⊗ mark. Move your right index finger towards the underside of the left wrist, following the arrow.'),
+    card('saturday', 'time', 180, 'السبت', 'Saturday',
+      'اثنِ أصابع يدك اليمنى واترك السبّابة ممدودة. وجّه طرفها إلى خدّك الأيمن قرب زاوية الفم.',
+      'Curl the fingers of your right hand and keep your index finger extended. Point its tip at your right cheek, near the corner of your mouth.'),
+    card('sunday', 'time', 180, 'الأحد', 'Sunday',
+      'ضع يدك اليمنى أمام صدرك وظهرها إلى أعلى. مدّ السبّابة والوسطى معًا نحو يسارك، مع انحناء خفيف عند الطرفين.',
+      'Hold your right hand in front of your chest with the back of your hand up. Extend the index and middle fingers together towards your left, with the tips slightly bent.'),
+    card('monday', 'time', 180, 'الاثنين', 'Monday',
+      'ارفع يدك اليمنى أمام منتصف وجهك. اجمع الأصابع المفتوحة ووجّهها إلى أعلى، بحيث يرى من أمامك حافة اليد.',
+      'Raise your right hand in front of the middle of your face. Keep the open fingers together and pointing up, with the edge of the hand towards your partner.'),
+    card('tuesday', 'time', 180, 'الثلاثاء', 'Tuesday',
+      'ضع يدك اليمنى أمام صدرك وراحتها إلى أعلى. وجّه السبّابة نحو يسارك وإلى أعلى قليلًا، كما في الرسم.',
+      'Hold your right hand in front of your chest with the palm up. Point your index finger across to your left and slightly upwards, as shown.'),
+    card('wednesday', 'time', 180, 'الأربعاء', 'Wednesday',
+      'اجعل يديك أمام الخصر ومتباعدتين قليلًا، وراحتاهما إلى أعلى. اثنِ أصابع اليدين كما في الرسم.',
+      'Hold both hands a little apart in front of your waist with the palms up. Curl the fingers of both hands as shown.'),
+    card('thursday', 'time', 181, 'الخميس', 'Thursday',
+      'اثنِ أصابع يدك اليمنى واترك السبّابة ممدودة. قرّب طرفها من الجزء العلوي من جانب أنفك الأيمن.',
+      'Curl the fingers of your right hand and keep your index finger extended. Bring its tip to the upper right side of your nose.'),
+    card('friday', 'time', 181, 'الجمعة', 'Friday',
+      'قرّب طرفَي السبّابة والإبهام في يدك اليمنى. ارفع اليد حتى يصبح الطرفان تحت ذقنك، كما في الرسم.',
+      'Bring the tips of your right index finger and thumb together. Raise your hand so the two tips are just below your chin, as shown.'),
     card('black', 'colors', 227, 'أسود', 'Black',
       'قرّب قبضة يدك اليمنى من جانب الوجه وحرّكها حوله في دائرة باتجاه السهم.',
       'Bring your right fist beside your face and move it in a circle in the direction of the arrow.'),
@@ -105,6 +126,9 @@ const SignKidsCommunityArt = (() => {
   }
 
   const poses = {
+    closePair: ['M-9 6l-4-15q-10-11-5-22 2-4 7-4 1-4 6-6l4-12q4-7 10-5 4 2 3 6 4-3 7 0 2 2 0 7l-6 18q5-3 8 1 3 4-1 10l-6 9-4 13z', 'M-11-34l4 6m2-11 5 8m10-21-6 17m-13 18q7 3 15-4'],
+    palmFist: ['M-11 6l-5-13q-10-7-10-15 1-6 7-5 0-8 7-8 4-1 7 4 5-6 12-3 3 1 4 5 7-4 12 1 4 5 0 13-3 9-12 13l-3 8z', 'M-18-25l6 7m7-12 4 9m11-6 3 8m-24 7q10 5 20 0'],
+    chinPinch: ['M-10 6l-4-14q-6-8-5-18 0-4 5-5 1-5 6-6l8 1 9-13q3-4 7-2 4 2 2 6l-4 12 4-5q5-4 8-1 3 4-1 9l-7 9q0 12-7 17l-4 10z', 'M-12-29l8 4m-3-11 7 4m13-1q-4 9-12 10'],
     point: ['M-8 3l-3-14q-2-10 2-15l4-6 2-22q1-5 5-5 4 0 4 5l-1 23q7-3 9 4 7-2 9 5 6 0 6 7 0 10-8 14l-6 5z', 'M7-28l3 7m5-4 3 8m5-3 1 6'],
     bentPoint: ['M-9 5l-4-17q-5-14-4-26 1-11 9-18l9-6q5-3 8 1 3 4-2 7l-7 5q-5 4-5 12l-1 8 7-4q5-3 8 2 5-1 8 5 6 0 7 7 2 9-6 16l-5 8z', 'M-9-43q3-1 7 0m8 14 3 6m6-3 2 6m5-3 1 5m-29 7q7 3 14 0'],
     flat: ['M-9 3l-2-17-4-16q-1-5 3-6 3-1 5 3l2 9-2-25q0-5 4-5t4 4l1 21 1-23q0-4 4-4 4 0 4 4l-1 22 3-22q1-5 5-4 4 1 3 6l-2 21 3-13q1-5 5-4 4 1 3 6l-4 23q-2 12-11 16l-5 7z', 'M1-30l1 8m8-8v8m9-8-1 9'],
@@ -205,6 +229,42 @@ const SignKidsCommunityArt = (() => {
       ${stationary(160, 132)}${move('M201 178l-30-21', 171, 157, -145)}`;
   }
 
+  function saturday() {
+    return `${body(156)}${face(156)}${sleeve('119 141', '73 166', '93 125')}
+      ${hand('point', 93, 125, 56, false, .83)}`;
+  }
+
+  function sunday() {
+    return `${body(150)}${face(150)}${sleeve('113 140', '80 199', '113 172')}
+      ${hand('closePair', 113, 172, 69, false, .92)}`;
+  }
+
+  function monday() {
+    return `${body(151)}${face(151)}${sleeve('113 140', '107 190', '139 109')}
+      ${hand('flat', 139, 109, 18, false, .87, .44)}`;
+  }
+
+  function tuesday() {
+    return `${body(150)}${face(150)}${sleeve('113 140', '81 200', '126 175')}
+      ${hand('point', 126, 175, 65, true, .91)}`;
+  }
+
+  function wednesday() {
+    return `${body(150)}${face(150)}
+      ${sleeve('113 140', '84 179', '101 189')}${hand('palmFist', 101, 189, -18, false, .82)}
+      ${sleeve('187 140', '216 179', '199 189')}${hand('palmFist', 199, 189, 18, true, .82)}`;
+  }
+
+  function thursday() {
+    return `${body(179)}${face(172, 'side')}${sleeve('144 142', '89 169', '103 113')}
+      ${hand('point', 103, 113, 53, false, .82)}`;
+  }
+
+  function friday() {
+    return `${body(151)}${face(151)}${sleeve('116 141', '92 175', '133 151')}
+      ${hand('chinPinch', 133, 151, 10, false, .79)}`;
+  }
+
   function black() {
     return `${body(158)}${face(158)}${sleeve('118 140', '79 167', '87 133')}${hand('fist', 86, 131, -14, false, .76)}
       ${move('M110 103C92 79 105 37 146 33c74-7 83 80 9 81', 155, 114, 178)}`;
@@ -247,7 +307,9 @@ const SignKidsCommunityArt = (() => {
     near: () => distance(false), far: () => distance(true), above: () => aboveBelow(true), below: () => aboveBelow(false),
     'in-front': () => frontBack(true), behind: () => frontBack(false),
     inside: () => insideOutside(true), outside: () => insideOutside(false),
-    beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week, black, brown, blue, red, white, green, yellow,
+    beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
+    saturday, sunday, monday, tuesday, wednesday, thursday, friday,
+    black, brown, blue, red, white, green, yellow,
   };
 
   function render(id) {

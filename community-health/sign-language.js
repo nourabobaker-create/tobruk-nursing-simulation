@@ -55,7 +55,7 @@ const SignLanguageLessons = (() => {
     makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك.', 'Try a sign for how you feel or something you do during the day.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد. جرّبا الإشارة مع لعبة أو رسمة.', 'Show a friend something near or far. Practise with a toy or drawing.'],
       [wordById.get('here'), wordById.get('there'), ...community.filter(item => item.topic === 'place')]),
-    makeWords('time', ['الوقت', 'Time'], ['فكّر في شيء فعلته أمس أو ستفعله غدًا، ثم اختَر بطاقة الوقت التي تناسبه.', 'Think of something you did yesterday or will do tomorrow, then choose the time card that fits.'], community.filter(item => item.topic === 'time')),
+    makeWords('time', ['الوقت', 'Time'], ['اختر يومًا من التقويم، وابحث عن بطاقته. ثم جرّب إشارة «اليوم» أو «أمس» أو «غدًا».', 'Choose a day on the calendar and find its card. Then try the sign for “Today”, “Yesterday” or “Tomorrow”.'], community.filter(item => item.topic === 'time')),
     makeWords('colors', ['الألوان', 'Colours'], ['ابحث عن لون في الغرفة وجرّب إشارته.', 'Find a colour in the room and try its sign.'], community.filter(item => item.topic === 'colors')),
   ];
   const units = [
@@ -73,6 +73,7 @@ const SignLanguageLessons = (() => {
     numbers: { choices: ['two', 'seven'], answer: 'seven' },
     greetings: { choices: ['where', 'when'], answer: 'when' },
     places: { choices: ['outside', 'inside'], answer: 'inside' },
+    time: { choices: ['thursday', 'saturday'], answer: 'saturday' },
   };
   const aliases = { everyday: 'family', questions: 'greetings', health: 'conversations' };
   const phrases = {
@@ -108,6 +109,12 @@ const SignLanguageLessons = (() => {
           prompt: 'وضعتَ لعبتك داخل الصندوق. أيّ رسم يمثّل «داخل»؟ انظر إلى اتجاه السهم.',
           retry: 'في «داخل»، يشير السهم نحو الفراغ تحت اليد الثابتة. جرّب الرسم الآخر.',
           correct: 'أحسنت! في «داخل» تتحرّك اليد اليمنى نحو الفراغ تحت اليد اليسرى. في «خارج» تبتعد عنه.',
+        },
+        time: {
+          title: 'السبت أم الخميس؟',
+          prompt: 'موعد اللعب يوم السبت. أيّ رسم يمثّل «السبت»؟ انظر أين تشير السبّابة.',
+          retry: 'في «السبت»، تشير السبّابة إلى الخدّ قرب الفم. جرّب الرسم الآخر.',
+          correct: 'أحسنت! السبّابة قرب الفم في «السبت»، وقرب أعلى الأنف في «الخميس».',
         },
       },
       placesPracticeTitle: 'لعبتان ومسافتان',
@@ -153,6 +160,12 @@ const SignLanguageLessons = (() => {
           prompt: 'You put your toy inside the box. Which drawing shows “Inside”? Look at the direction of the arrow.',
           retry: 'For “Inside”, the arrow points towards the space under the still hand. Try the other drawing.',
           correct: 'Well done! For “Inside”, the right hand moves into the space under the left hand. For “Outside”, it moves away.',
+        },
+        time: {
+          title: 'Saturday or Thursday?',
+          prompt: 'Play time is on Saturday. Which drawing shows “Saturday”? Look where the index finger points.',
+          retry: 'For “Saturday”, the index finger points to the cheek near the mouth. Try the other drawing.',
+          correct: 'Well done! The index finger is near the mouth for “Saturday” and near the top of the nose for “Thursday”.',
         },
       },
       placesPracticeTitle: 'Two toys, two distances',
