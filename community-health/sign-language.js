@@ -72,6 +72,7 @@ const SignLanguageLessons = (() => {
     alphabet: { choices: ['letter-ayn', 'letter-ghayn'], answer: 'letter-ghayn' },
     numbers: { choices: ['two', 'seven'], answer: 'seven' },
     greetings: { choices: ['where', 'when'], answer: 'when' },
+    places: { choices: ['outside', 'inside'], answer: 'inside' },
   };
   const aliases = { everyday: 'family', questions: 'greetings', health: 'conversations' };
   const phrases = {
@@ -101,6 +102,12 @@ const SignLanguageLessons = (() => {
           prompt: 'تريد أن تسأل عن موعد اللعب. أيُّ رسم يمثّل «متى؟»؟ ركّز على اللقطة رقم 1.',
           retry: 'جرّب الرسم الآخر. في «متى؟» تشير السبابة إلى معصم اليد اليسرى.',
           correct: 'أحسنت! تبدأ «متى؟» بالإشارة إلى المعصم، وتبدأ «أين؟» بوضع أطراف الأصابع على راحة اليد.',
+        },
+        places: {
+          title: 'داخل الصندوق أم خارجه؟',
+          prompt: 'وضعتَ لعبتك داخل الصندوق. أيّ رسم يمثّل «داخل»؟ انظر إلى اتجاه السهم.',
+          retry: 'في «داخل»، يشير السهم نحو الفراغ تحت اليد الثابتة. جرّب الرسم الآخر.',
+          correct: 'أحسنت! في «داخل» تتحرّك اليد اليمنى نحو الفراغ تحت اليد اليسرى. في «خارج» تبتعد عنه.',
         },
       },
       placesPracticeTitle: 'لعبتان ومسافتان',
@@ -140,6 +147,12 @@ const SignLanguageLessons = (() => {
           prompt: 'You want to ask when it’s time to play. Which drawing shows “When?” Look at panel 1.',
           retry: 'Try the other drawing. For “When?”, the index finger points at the left wrist.',
           correct: 'Well done! “When?” starts by pointing at the wrist. “Where?” starts with the fingertips on the palm.',
+        },
+        places: {
+          title: 'Inside or outside the box?',
+          prompt: 'You put your toy inside the box. Which drawing shows “Inside”? Look at the direction of the arrow.',
+          retry: 'For “Inside”, the arrow points towards the space under the still hand. Try the other drawing.',
+          correct: 'Well done! For “Inside”, the right hand moves into the space under the left hand. For “Outside”, it moves away.',
         },
       },
       placesPracticeTitle: 'Two toys, two distances',

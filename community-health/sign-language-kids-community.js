@@ -28,6 +28,18 @@ const SignKidsCommunityArt = (() => {
     card('around', 'place', 233, 'حول', 'Around',
       'اثنِ أصابع يسراك وارفع إبهامها. أبقِ اليسرى ثابتة عند علامة ⊗. وجّه سبّابة اليمنى إلى أسفل وحرّكها في دائرة حول الإبهام الأيسر.',
       'Curl the fingers of your left hand and point its thumb up. Keep the left hand still at the ⊗ mark. Point your right index finger down and circle it around your left thumb.'),
+    card('in-front', 'place', 231, 'أمام', 'In front',
+      'اثنِ أصابع يدك اليسرى وثبّتها عند علامة ⊗. ارفع يدك اليمنى مفتوحة والأصابع إلى أعلى، وضعها أمام اليسرى، أبعد عن جسمك.',
+      'Curl the fingers of your left hand and hold it still at the ⊗ mark. Hold your open right hand upright in front of it, farther from your body.'),
+    card('behind', 'place', 231, 'خلف', 'Behind',
+      'اثنِ أصابع يدك اليسرى وثبّتها عند علامة ⊗. ارفع يدك اليمنى مفتوحة والأصابع إلى أعلى، وضعها خلف اليسرى، أقرب إلى جسمك.',
+      'Curl the fingers of your left hand and hold it still at the ⊗ mark. Hold your open right hand upright behind it, closer to your body.'),
+    card('inside', 'place', 232, 'داخل', 'Inside',
+      'ثبّت يدك اليسرى وراحتها إلى أسفل. حرّك يدك اليمنى بأصابعها المتقاربة نحو الفراغ تحت أصابع اليسرى. اتّبع السهم.',
+      'Hold your left hand still, palm down. Move your right hand with the fingers together into the space under your left fingers. Follow the arrow.'),
+    card('outside', 'place', 232, 'خارج', 'Outside',
+      'ثبّت يدك اليسرى وراحتها إلى أسفل. أبعد يدك اليمنى بأصابعها المتقاربة عن الفراغ تحت اليسرى. اتّبع السهم.',
+      'Hold your left hand still, palm down. Move your right hand with the fingers together away from the space under your left hand. Follow the arrow.'),
     card('today', 'time', 179, 'اليوم', 'Today',
       'مدّ إبهام اليمنى وخنصرها، واثنِ الأصابع الثلاثة الباقية، ثم حرّك اليد إلى الأسفل.',
       'Extend the thumb and little finger of your right hand, fold the three middle fingers, then lower the hand.'),
@@ -157,6 +169,25 @@ const SignKidsCommunityArt = (() => {
       ${move('M179 144c39 6 37 36-3 39-44 5-55-22-33-37h11', 154, 146, 0)}`;
   }
 
+  function frontBack(inFront) {
+    const rightX = inFront ? 109 : 145;
+    const leftX = inFront ? 157 : 112;
+    return `${body(207)}${face(199, 'side')}
+      ${sleeve('181 139', '153 187', `${rightX} 147`)}${hand('flat', rightX, 147, -16, false, .89, inFront ? .51 : .76)}
+      ${sleeve('227 143', '197 184', `${leftX} 151`)}${hand('fist', leftX, 151, -29, true, .77)}
+      ${stationary(leftX + 4, 151)}`;
+  }
+
+  function insideOutside(inside) {
+    const rightX = inside ? 124 : 103;
+    const leftX = inside ? 203 : 220;
+    return `${body(151)}${face(151)}
+      ${sleeve('183 142', '232 177', `${leftX} 138`)}${hand('flat', leftX, 138, -82, true, .79, .65)}
+      ${sleeve('118 138', '84 165', `${rightX} 150`)}${hand('flat', rightX, 150, 105, false, .84, .78)}
+      ${stationary(leftX + 7, 151)}
+      ${inside ? move('M151 177l38 5', 189, 182, 7) : move('M171 179h-33', 138, 179, 180)}`;
+  }
+
   function today() {
     return `${body(164)}${face(164)}${sleeve('127 139', '90 162', '91 128')}${hand('shaka', 91, 128, -2, false, .83)}
       ${move('M89 96v57', 89, 153, 90)}`;
@@ -214,6 +245,8 @@ const SignKidsCommunityArt = (() => {
 
   const scenes = {
     near: () => distance(false), far: () => distance(true), above: () => aboveBelow(true), below: () => aboveBelow(false),
+    'in-front': () => frontBack(true), behind: () => frontBack(false),
+    inside: () => insideOutside(true), outside: () => insideOutside(false),
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week, black, brown, blue, red, white, green, yellow,
   };
 

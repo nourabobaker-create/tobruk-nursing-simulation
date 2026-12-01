@@ -115,6 +115,16 @@ const SignKidsDailyArt = (() => {
       ${arrow('M124 64q-12-31-44-22', [[80,42,162]])}`,
     'sports-field': () => `${person()}${arms('105 145', '64 142', '74 169')}${arms('195 145', '236 142', '226 169')}
       ${hand('point', 74, 169, 72)}${hand('point', 226, 169, 108, true)}`,
+    smell: () => `${person()}${arms('106 145', '98 181', '142 136')}
+      ${hand('point', 142, 136, -72)}`,
+    like: () => `${person()}${arms('108 145', '79 200', '144 166')}
+      ${hand('flat', 144, 166, -23)}${arms('192 145', '225 192', '190 170')}
+      ${hand('flat', 190, 170, 186, true)}`,
+    call: () => `${person(168, 'left')}${arms('126 146', '73 133', '84 106')}
+      ${hand('flatThumb', 84, 106, -69, false, true)}`,
+    stand: () => `${person()}${arms('195 146', '212 211', '171 190')}
+      ${hand('flatThumb', 171, 190, 176, true, true)}
+      ${arms('112 146', '82 118', '135 135')}${hand('pair', 135, 135, 86)}`,
   };
 
   const entries = [
@@ -133,6 +143,10 @@ const SignKidsDailyArt = (() => {
     ['football', 'play', 'كرة القدم', 'Football', 151, 'ثبّت يدك اليسرى مفتوحة وأفقية عند علامة ⊗. حرّك يدك اليمنى المنحنية من النقطة في اتجاه السهم المقوّس، أسفل اليسرى.', 'Keep your left hand open and flat at the ⊗ mark. Move your bent right hand from the dot along the curved arrow beneath the left hand.'],
     ['basketball', 'play', 'كرة السلة', 'Basketball', 151, 'اترك يدك اليسرى مفتوحة قرب الخصر وارفع اليمنى فوق رأسك. اثنِ رسغ اليمنى واتبع القوس القصير نحو الأمام.', 'Keep your left hand open near your waist. Raise your right hand above your head, bend the wrist, and follow the short forward arc.'],
     ['sports-field', 'play', 'ملعب', 'Sports field', 153, 'ارفع مرفقيك إلى الجانبين. وجّه اليدين إلى أسفل واجعل السبابتين تشير كلّ منهما إلى الأرض.', 'Hold your elbows out at the sides. Bend both wrists so the index fingers point down.'],
+    ['smell', 'actions', 'يشمّ', 'Smell', 220, 'ارفع سبابة يدك اليمنى حتى تصبح قرب أسفل الأنف، واثنِ باقي الأصابع.', 'Raise your right index finger just under your nose. Curl the other fingers.'],
+    ['like', 'actions', 'يحبّ', 'Like', 221, 'ضع يديك فوق بعضهما على الجهة اليسرى من صدرك. ضع اليمنى قرب الصدر واليسرى فوقها، كما في الرسم.', 'Lay your hands over each other on the left side of your chest, with the right hand nearest your chest and the left on top.'],
+    ['call', 'actions', 'ينادي', 'Call out', 223, 'ارفع يدك اليمنى مفتوحة بجانب فمك. اجمع الأصابع الأربعة ووجّهها إلى أعلى، وراحة اليد إلى الأمام.', 'Raise your open right hand beside your mouth. Keep the four fingers together and pointing up, with the palm facing forward.'],
+    ['stand', 'actions', 'يقف', 'Stand', 223, 'افتح كفّك اليسرى ووجّه راحتها إلى أعلى. ضع طرفَي السبابة والوسطى من يدك اليمنى على الكفّ، مثل قدمين تقفان عليها.', 'Hold your left palm open and facing up. Rest the tips of your right index and middle fingers on it like two feet standing.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
