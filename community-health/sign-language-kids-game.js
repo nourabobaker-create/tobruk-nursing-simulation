@@ -15,6 +15,7 @@ const SignKidsGame = (() => {
       finish: 'اعرض نتيجة اللعب',
       summary: 'أكملت جولات التحدّي!',
       firstTry: 'طابقت من المحاولة الأولى',
+      review: 'إشارات أراجعها',
       replay: 'العب من جديد',
       topic: 'بأي إشارات تريد أن تلعب؟',
       all: 'كل الإشارات',
@@ -34,6 +35,7 @@ const SignKidsGame = (() => {
       finish: 'Show my result',
       summary: 'You finished the challenge!',
       firstTry: 'Matched on the first try',
+      review: 'Signs to review',
       replay: 'Play again',
       topic: 'Which signs would you like to play with?',
       all: 'All signs',
@@ -79,6 +81,7 @@ const SignKidsGame = (() => {
     let rounds;
     let roundIndex;
     let score;
+    let review;
     let tried;
     let answered;
     let correctIndex;
@@ -114,6 +117,7 @@ const SignKidsGame = (() => {
       rounds = shuffle(activeBank).slice(0, 6);
       roundIndex = 0;
       score = 0;
+      review = [];
       showRound(focusQuestion);
     }
 
@@ -121,6 +125,14 @@ const SignKidsGame = (() => {
       game.innerHTML = `<div class="sign-kids-game-result">
         <h3 class="sign-kids-game-question" id="signKidsGameResult" tabindex="-1">${copy.summary}</h3>
         <p>${copy.firstTry} <b>${score} / ${rounds.length}</b></p>
+        ${review.length ? `<details class="sign-kids-note" data-sign-kids-game-review>
+          <summary>${copy.review}</summary>
+          <ul>${review.map(item => `<li>
+            <strong>${name(item, english)}</strong>
+            <div class="sign-kids-game-art" aria-hidden="true">${art(item)}</div>
+            <p>${escapeLabel(item.describe?.[languageIndex] || copy.cue)}</p>
+          </li>`).join('')}</ul>
+        </details>` : ''}
         <div class="sign-kids-game-actions"><button class="sign-kids-game-replay" type="button" data-sign-kids-replay>${copy.replay}</button></div>
       </div>`;
       game.querySelector('#signKidsGameResult').focus();
@@ -150,7 +162,8 @@ const SignKidsGame = (() => {
         return;
       }
 
-      if (!tried) score += 1;
+      if (tried) review.push(rounds[roundIndex]);
+      else score += 1;
       answered = true;
       button.classList.add('is-correct');
       for (const choice of game.querySelectorAll('[data-sign-kids-option]')) {
