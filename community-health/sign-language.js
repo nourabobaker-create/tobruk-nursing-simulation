@@ -52,7 +52,7 @@ const SignLanguageLessons = (() => {
       [wordById.get('thank-you'), wordById.get('please'), ...speech]),
     makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['جرّب إشارات الأسرة والطعام، ثم ابحث عن بطاقات الملابس في المجموعتين الأخيرتين.', 'Try the signs for family and food, then find the clothing cards in the last two sets.'],
       [...withArt(SignKidsHomeArt), wordById.get('water'), wordById.get('sleep')]),
-    makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك.', 'Try a sign for how you feel or something you do during the day.'], daily),
+    makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. تجد بطاقات الرياضة الجديدة في المجموعة الرابعة.', 'Try a sign for how you feel or something you do during the day. Find more sports signs in Set 4.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد. جرّبا الإشارة مع لعبة أو رسمة.', 'Show a friend something near or far. Practise with a toy or drawing.'],
       [wordById.get('here'), wordById.get('there'), ...community.filter(item => item.topic === 'place')]),
     makeWords('time', ['الوقت', 'Time'], ['اختر يومًا من التقويم، وابحث عن بطاقته. ثم جرّب إشارة «اليوم» أو «أمس» أو «غدًا».', 'Choose a day on the calendar and find its card. Then try the sign for “Today”, “Yesterday” or “Tomorrow”.'], community.filter(item => item.topic === 'time')),
@@ -73,6 +73,7 @@ const SignLanguageLessons = (() => {
     numbers: { choices: ['two', 'seven'], answer: 'seven' },
     greetings: { choices: ['where', 'when'], answer: 'when' },
     places: { choices: ['outside', 'inside'], answer: 'inside' },
+    daily: { choices: ['tennis', 'table-tennis'], answer: 'table-tennis' },
     time: { choices: ['thursday', 'saturday'], answer: 'saturday' },
   };
   const aliases = { everyday: 'family', questions: 'greetings', health: 'conversations' };
@@ -109,6 +110,12 @@ const SignLanguageLessons = (() => {
           prompt: 'وضعتَ لعبتك داخل الصندوق. أيّ رسم يمثّل «داخل»؟ انظر إلى اتجاه السهم.',
           retry: 'في «داخل»، يشير السهم نحو الفراغ تحت اليد الثابتة. جرّب الرسم الآخر.',
           correct: 'أحسنت! في «داخل» تتحرّك اليد اليمنى نحو الفراغ تحت اليد اليسرى. في «خارج» تبتعد عنه.',
+        },
+        daily: {
+          title: 'كرة التنس أم تنس الطاولة؟',
+          prompt: 'يلعب صديقك تنس الطاولة. أيّ رسم يمثّل «تنس الطاولة»؟ ابحث عن علامة اليد الثابتة ⊗.',
+          retry: 'ابحث عن اليد اليسرى الممدودة والثابتة عند علامة ⊗. جرّب الرسم الآخر.',
+          correct: 'أحسنت! في «تنس الطاولة» تبقى اليسرى ثابتة وتتحرّك اليمنى إلى الأمام. في «كرة التنس» تتبع اليمنى سهمًا مقوّسًا إلى أسفل.',
         },
         time: {
           title: 'السبت أم الخميس؟',
@@ -160,6 +167,12 @@ const SignLanguageLessons = (() => {
           prompt: 'You put your toy inside the box. Which drawing shows “Inside”? Look at the direction of the arrow.',
           retry: 'For “Inside”, the arrow points towards the space under the still hand. Try the other drawing.',
           correct: 'Well done! For “Inside”, the right hand moves into the space under the left hand. For “Outside”, it moves away.',
+        },
+        daily: {
+          title: 'Tennis or table tennis?',
+          prompt: 'Your friend is playing table tennis. Which drawing shows “Table tennis”? Look for the still-hand mark ⊗.',
+          retry: 'Look for the flat left hand with the ⊗ mark. Try the other drawing.',
+          correct: 'Well done! For “Table tennis”, the left hand stays still and the right hand moves forward. For “Tennis”, the right hand follows a curved arrow downwards.',
         },
         time: {
           title: 'Saturday or Thursday?',

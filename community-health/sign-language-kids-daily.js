@@ -46,6 +46,8 @@ const SignKidsDailyArt = (() => {
     hook: ['M0-9l9-6q9-4 18-1l11 3q5 1 4 5-1 4-5 3l-12-2q-5 0-6 4 1 4 4 5l13 2q5 0 5 4-1 3-5 3l-17-2-7 4L0 8z', 'M13-6l5 4m-7 1 5 5'],
     spread: ['M0-8l9-7 6-10q2-4 5-2 4 2 2 6l-2 7 16-11q3-2 5 1 2 3-2 5L27-9l20-3q4 0 4 3t-4 4L30-2l17 5q3 1 2 4-1 3-5 2l-18-4 10 9q3 3 0 5-2 2-5-1l-14-9L0 8z', 'M17-8q5 3 5 10m1-9q3 0 5 5'],
     cupped: ['M0-10l9-3 3-5 8-6q5-3 7 0 1 2-2 4l-5 5 10-4q4-1 6 2 2 3-2 5l-7 4 8-2q5 0 5 4 0 2-4 4l-7 2 6 1q4 0 4 3-1 3-4 3l-12 2-8 4L0 8z', 'M14 1q8-7 15-8m-12 13 12-4'],
+    grip: ['M0-9l10-7q8-7 16-1l10 8q5 4 3 8-1 4-7 1l-5-3q3 8-2 12-7 6-16 2L0 8z', 'M12-10q10-2 17 9m-17-2q6-1 12 4M12 3q5 0 10 3'],
+    ballGrip: ['M0-8l8-10 5-10q3-5 7-2 3 2 0 7l-4 9 16-10q5-3 8 1 2 3-3 6l-14 10 19-4q5-1 7 3 0 4-5 5l-15 4 11 4q4 2 3 5-2 4-7 2l-12-4q-4 4-1 6l8 7q4 3 0 6-3 2-7-1L8 13 0 8z', 'M11-12q2 7 9 10m-9 1q4 7 10 7'],
   };
 
   function hand(kind, x, y, rotation = 0, reflected = false, palm = false) {
@@ -125,6 +127,24 @@ const SignKidsDailyArt = (() => {
     stand: () => `${person()}${arms('195 146', '212 211', '171 190')}
       ${hand('flatThumb', 171, 190, 176, true, true)}
       ${arms('112 146', '82 118', '135 135')}${hand('pair', 135, 135, 86)}`,
+    handball: () => `${person(165)}${arms('119 145', '63 158', '79 99')}
+      ${hand('ballGrip', 79, 99, -76, false, true)}
+      <path d="M105 64v16" stroke="${palette.arrow}" stroke-width="3.4" stroke-linecap="round"/>
+      ${arrow('M105 72h36', [[141,72,0]])}`,
+    tennis: () => `${person(187)}${arms('141 146', '91 139', '61 96')}
+      ${hand('grip', 61, 96, -136, true)}
+      ${arrow('M57 108q40 43 112 66', [[169,174,19]])}`,
+    'table-tennis': () => `${person(204, 'left')}
+      ${arms('246 143', '229 191', '131 179')}${hand('flat', 131, 179, 181, false)}
+      ${arms('160 145', '143 169', '124 156')}${hand('flat', 124, 156, -118)}
+      ${stationary(144, 179)}
+      <path d="M107 150v12" stroke="${palette.arrow}" stroke-width="3.4" stroke-linecap="round"/>
+      ${arrow('M107 156H70', [[70,156,180]])}`,
+    weightlifting: () => `${person()}${arms('108 145', '65 186', '61 115')}${arms('192 145', '235 186', '239 115')}
+      ${hand('fist', 61, 115, -90)}${hand('fist', 239, 115, -90, true)}
+      ${arrow('M86 117V63m128 54V63', [[86,63,-90],[214,63,-90]])}`,
+    whistle: () => `${person(142, 'right')}${arms('101 148', '153 206', '166 131')}
+      ${hand('grip', 166, 131, -63)}`,
   };
 
   const entries = [
@@ -147,6 +167,11 @@ const SignKidsDailyArt = (() => {
     ['like', 'actions', 'يحبّ', 'Like', 221, 'ضع يديك فوق بعضهما على الجهة اليسرى من صدرك. ضع اليمنى قرب الصدر واليسرى فوقها، كما في الرسم.', 'Lay your hands over each other on the left side of your chest, with the right hand nearest your chest and the left on top.'],
     ['call', 'actions', 'ينادي', 'Call out', 223, 'ارفع يدك اليمنى مفتوحة بجانب فمك. اجمع الأصابع الأربعة ووجّهها إلى أعلى، وراحة اليد إلى الأمام.', 'Raise your open right hand beside your mouth. Keep the four fingers together and pointing up, with the palm facing forward.'],
     ['stand', 'actions', 'يقف', 'Stand', 223, 'افتح كفّك اليسرى ووجّه راحتها إلى أعلى. ضع طرفَي السبابة والوسطى من يدك اليمنى على الكفّ، مثل قدمين تقفان عليها.', 'Hold your left palm open and facing up. Rest the tips of your right index and middle fingers on it like two feet standing.'],
+    ['handball', 'play', 'كرة اليد', 'Handball', 151, 'ارفع يدك اليمنى بجانب وجهك وباعد بين أصابعك مع ثنيها قليلًا، كأنك تمسك كرة. حرّك اليد نحو يسارك باتجاه السهم الأفقي.', 'Raise your right hand beside your face with the fingers spread and slightly curved, as if holding a ball. Move it towards your left along the horizontal arrow.'],
+    ['tennis', 'play', 'كرة التنس', 'Tennis', 151, 'مدّ يدك اليمنى إلى جانبك واثنِ أصابعها كما لو كنت تمسك مقبضًا. حرّكها بقوس إلى أسفل وأمام جسمك، كما في الرسم.', 'Reach out to the side with your right hand and curl your fingers as if holding a handle. Follow the curved arrow down and across in front of you.'],
+    ['table-tennis', 'play', 'تنس الطاولة', 'Table tennis', 152, 'ثبّت اليسرى أفقيةً أمامك عند علامة ⊗. اجعل يدك اليمنى مفتوحة على حافتها فوق اليسرى، وحرّكها إلى الأمام باتجاه السهم.', 'Keep your left hand flat in front of you at the ⊗ mark. Hold your open right hand on its edge above the left, then move it forwards along the arrow.'],
+    ['weightlifting', 'play', 'رفع الأثقال', 'Weightlifting', 152, 'اقبض يديك واثنِ مرفقيك عند الجانبين. ارفع القبضتين معًا إلى أعلى كما يبيّن السهمان.', 'Make two fists and bend your elbows out to the sides. Lift both fists together as the arrows show.'],
+    ['whistle', 'play', 'صفّارة', 'Whistle', 154, 'قرّب إبهام يدك اليمنى وسبّابتها من شفتيك كأنك تمسك صفّارة صغيرة، مع ثني باقي الأصابع.', 'Hold your right thumb and index finger near your lips as if holding a small whistle. Curl the other fingers.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
