@@ -6210,7 +6210,7 @@
       "missing_404": 0,
       "network_failures": 0
     },
-    "pages_publish": "pending repository publication",
-    "public_file_match": "pending repository publication"
+    "pages_publish": "Published from main commit 01ce148fbfe18e0921c9615c364a2cf465d4b9da; GitHub Pages deployment verified on 2026-12-02.",
+    "public_file_match": "Verified: README, index, catalog CSV, research-papers CSV, source report, resources-40.js and this research log all matched the public deployment byte-for-byte by SHA-256."
   }
 }
