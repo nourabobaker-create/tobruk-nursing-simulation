@@ -50,7 +50,7 @@ const SignLanguageLessons = (() => {
   const vocabulary = [
     makeWords('greetings', ['التحية والأسئلة', 'Greetings and questions'], ['جرّب إشارة للتحية، ثم اختَر بطاقة مثل «شكرًا» أو «أين؟».', 'Try a greeting, then choose a card for “Thank you” or “Where?”'],
       [wordById.get('thank-you'), wordById.get('please'), ...speech]),
-    makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['جرّب إشارات الأسرة. ثم اختَر شيئًا تأكله أو تشربه.', 'Try signs for family members, then choose something to eat or drink.'],
+    makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['جرّب إشارات الأسرة والطعام، ثم ابحث عن بطاقات الملابس في المجموعتين الأخيرتين.', 'Try the signs for family and food, then find the clothing cards in the last two sets.'],
       [...withArt(SignKidsHomeArt), wordById.get('water'), wordById.get('sleep')]),
     makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك.', 'Try a sign for how you feel or something you do during the day.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد. جرّبا الإشارة مع لعبة أو رسمة.', 'Show a friend something near or far. Practise with a toy or drawing.'],
@@ -194,6 +194,15 @@ const SignLanguageLessons = (() => {
       feedback: ['أحسنت! في «ماء» يمتدّ الإبهام وحده، وفي «يشرب» تكون اليد مقوّسة كالكوب ويتّجه السهم نحو الفم.', 'Well done! For “Water”, only the thumb sticks out. For “Drink”, the hand forms a cup shape and the arrow points towards the mouth.'],
     },
     { id: 'bench', title: ['المقعد القريب', 'The nearby bench'], prompt: ['وجدت مكانًا بجانبك لجلوس صديقك. كيف تشير إلى «هنا»؟', 'There is a seat right beside you for your friend. How do you sign “here”?'], choices: ['here','there','please'], answer: 'here' },
+    {
+      id: 'sunny',
+      title: ['قبّعة للّعب في الخارج', 'A hat for playing outside'],
+      prompt: ['ستخرجان للّعب في الشمس. أيّ رسم يمثّل كلمة «قبّعة»؟', 'You are going out to play in the sun. Which drawing shows the sign for “Hat”?'],
+      choices: ['glasses', 'hat', 'clothes'],
+      answer: 'hat',
+      retry: ['ابحث عن اليد المفتوحة فوق الرأس.', 'Look for the open hand above the head.'],
+      feedback: ['أحسنت! اليد فوق الرأس في «قبّعة»، وحول العين في «نظّارة طبية».', 'Well done! The hand is above the head for “Hat” and around the eye for “Glasses”.'],
+    },
     { id: 'kite', title: ['الطائرة البعيدة', 'The faraway kite'], prompt: ['ترى طائرة ورقية بعيدة. كيف تُري صديقك أن مكانها «هناك»؟', 'You see a kite far away. How do you tell your friend it is “there”?'], choices: ['sleep','please','there'], answer: 'there' },
     { id: 'color', title: ['طائرة بلون جميل', 'A colourful kite'], prompt: ['طائرتكما لونها أحمر. أي رسم يعني «أحمر»؟', 'Your kite is red. Which drawing signs “red”?'], choices: ['green','red','yellow'], answer: 'red' },
     { id: 'goodnight', title: ['حان وقت الراحة', 'Time to rest'], prompt: ['عاد صديقك إلى البيت وأراد أن ينام. ما إشارة «ينام»؟', 'Your friend came home and wanted to sleep. How do you sign “sleep”?'], choices: ['sleep','here','water'], answer: 'sleep' },
@@ -236,6 +245,7 @@ const SignLanguageLessons = (() => {
       picture: '<path d="M137 87h53v40h-53z" fill="#fff7d4"/><path d="m141 120 12-15 11 12 9-13 13 16z" fill="#69ae9d"/><circle cx="173" cy="99" r="5" fill="#f3ab49"/>',
       snack: '<path d="M127 108h67v14h-67z" fill="#e5b78a"/><path d="M151 76h32l-5 31h-22z" fill="#fff" stroke="#486787" stroke-width="2"/><path d="M153 88q7 3 15 0t13 0l-3 18h-22z" fill="#76c3dd"/>',
       bench: '<path d="M127 112h74v13h-74zM138 126v13m52-13v13M132 110V95h65v15" fill="#f3ba69" stroke="#946237" stroke-width="3"/>',
+      sunny: '<path d="M140 103q0-25 24-25t24 25l-8 12h-34z" fill="#efa183" stroke="#663d50" stroke-width="2.5"/><ellipse cx="164" cy="111" rx="33" ry="8" fill="#ffd178" stroke="#663d50" stroke-width="2.5"/>',
       kite: '<path d="m257 27 24 22-22 30-21-32z" fill="#e58873" stroke="#694f5e" stroke-width="2"/><path d="m257 27 2 52m-21-32 43 2m-22 30q-3 12 7 15t10 12" fill="none" stroke="#694f5e" stroke-width="2"/>',
       color: '<path d="m162 71 25 23-25 36-24-36z" fill="#d95e57" stroke="#71394b" stroke-width="2"/><path d="M162 71v60m-24-37h49m-25 36q17 0 25 12" fill="none" stroke="#823848" stroke-width="2"/>',
       goodnight: '<path d="M168 29a17 17 0 1 0 8 32 17 17 0 0 1-8-32z" fill="#ffe085" stroke="#b08137" stroke-width="2"/><path d="M143 41v12m-6-6h12m44-13v10m-5-5h10" stroke="#eeb357" stroke-width="2.4" stroke-linecap="round"/>',
@@ -369,7 +379,8 @@ const SignLanguageLessons = (() => {
       : unit.id === 'game' ? SignKidsGame.markup(english, items, [
         ['letters', units[0].titles[language]], ['numbers', units[1].titles[language]], ...vocabulary.map(entry => [entry.id, entry.titles[language]]),
       ]) : simulation(english, text);
-    const pages = [...new Set(unit.items?.map(item => item.page).filter(Number.isInteger))].sort((a, b) => a - b);
+    const references = unit.id === 'conversations' ? scenes.flatMap(scene => scene.choices.map(id => byId.get(id))) : (unit.items ?? []);
+    const pages = [...new Set(references.map(item => item.page).filter(Number.isInteger))].sort((a, b) => a - b);
     const totals = [letters.length, numberCards.length, wordCount];
     return `<div class="sign-kids">
       <section class="sign-kids-header" aria-labelledby="signKidsTitle">

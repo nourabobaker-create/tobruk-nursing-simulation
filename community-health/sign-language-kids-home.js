@@ -55,11 +55,28 @@ const SignKidsHomeArt = (() => {
     makeItem('cold-food', 'بارد', 'Cold', 65,
       'اقبض اليدين وارفعهما أمام أعلى صدرك. حرّك القبضتين قليلًا إلى الجانبين ثم أعِدهما، وكرّر الحركة.',
       'Make loose fists and hold them in front of your upper chest. Move them a little sideways and back, and repeat.'),
+    makeItem('clothes', 'ملابس', 'Clothes', 69,
+      'اثنِ أصابع يدك اليمنى مثل قبضة خفيفة وقرّبها من الجهة اليمنى من صدرك.',
+      'Curl the fingers of your right hand into a loose fist and hold it near the right side of your chest.'),
+    makeItem('trousers', 'بنطال', 'Trousers', 70,
+      'اجعل يديك عند جانبي الخصر مع توجيه الأصابع المتقاربة إلى أسفل. ارفع اليدين معًا كما يبيّن السهمان.',
+      'Hold your hands beside your waist with the fingers together and pointing down. Raise both hands together as the arrows show.'),
+    makeItem('glasses', 'نظّارة طبية', 'Glasses', 72,
+      'قوّس سبّابتك وإبهامك في اليد اليمنى حول عينك اليمنى. اجعل السبّابة فوق العين والإبهام تحتها، واثنِ بقية الأصابع.',
+      'Curve your right index finger and thumb around your right eye. Keep the index finger above the eye, the thumb below it, and curl the other fingers.'),
+    makeItem('zipper', 'سحّاب', 'Zip', 72,
+      'ضع يدك اليسرى عند أسفل بطنك. اثنِ أصابع يدك اليمنى كأنك تمسك بالسحّاب، وارفعها أمام جسمك إلى مستوى الصدر عند الخط القصير.',
+      'Hold your left hand at your lower tummy. Curl the fingers of your right hand as if holding a zip pull. Raise it in front of your body to chest level at the short line.'),
+    makeItem('hat', 'قبّعة', 'Hat', 73,
+      'ارفع يدك اليمنى فوق رأسك. اجعل راحة اليد إلى أسفل، والأصابع متقاربة ومنحنية قليلًا فوق الرأس.',
+      'Hold your right hand above the top of your head, palm down, with the fingers together and slightly curved over your head.'),
   ];
 
   // Every path is an original drawing of a gesture seen in the cited reference.
   // The origin of each hand is its wrist. Transforms position it in the viewer's space.
   const shapes = {
+    curvedFlat: ['M-8 5l-4-15q-4-9-2-18 0-5 3-9l5-11q2-4 6-2 2 2 1 5l3-7q2-4 6-2 3 2 1 6l2-4q3-4 6-2 3 2 1 6 3-3 6-1 3 2 0 7l-7 20q-2 10-10 15L8 5z', 'M0-44l-5 13m15-17-7 19m15-19-6 20'],
+    spectacle: ['M-9 6l-2-17q-7-4-8-14 0-6 5-7 1-4 7-4 5-8 9-11 6-4 14 0l8 5q4 3 1 7-2 2-6 0l-9-4-5 6q-3 5 0 9 3 5 10 3l9-4q5-2 7 2 2 3-3 6l-11 6-7 7-3 10z', 'M-13-29l7 4m-4-9 7 5m-1 10q5 4 10 3'],
     index: ['M-10 6v-15q-4-7-3-13 0-4 4-4 1-5 6-4 1-5 6-3l2-16q0-4 4-4t4 4l-2 27 4-4q4-2 5 2l-4 12q-1 6-6 10v8z', 'M-9-26q1 4 5 5m3-8q0 5 4 6m4-4v7m-9 5q7 2 11-4'],
     pinch: ['M-11 5v-15q-7-9-6-17 0-6 6-7l7 2q2-6 8-5l14-3q5-1 6 3 1 3-3 5l-13 6-2 6 8-4q4-1 6 2 2 3-1 6l-9 8-6 5v8z', 'M-11-27l8 2m-5 3 8 2m-7 3 7 2m4-2 5-5'],
     flat: ['M-10 6v-14q-5-4-6-8l-4-13q-1-4 3-5 4-1 5 3l4 10-1-27q0-4 4-4 3 0 4 4l1 23v-28q0-4 4-4t4 4v28l1-25q0-4 4-3 4 0 4 4l-1 25 1-18q0-4 4-4t4 4l-1 25q-1 10-11 16v7z', 'M-6-17q6-4 12-5m-10 8q10 1 16-5'],
@@ -181,6 +198,18 @@ const SignKidsHomeArt = (() => {
       ${hand('fist', 92, 162, -10)}${hand('fist', 208, 162, 10, -1)}
       ${arrow('M68 111l41-8', 112, 102, -12, '<path d="M66 111l7-6 2 8z" fill="#963b49"/>')}
       ${arrow('M190 105l41 8', 234, 114, 12, '<path d="M188 105l10-3-2 8z" fill="#963b49"/>')}`],
+    clothes: [() => `${front(150)}${arm(103, 148, 78, 182, 103, 159)}
+      ${hand('fist', 103, 159, 55, 1, .87)}`],
+    trousers: [() => `${front(150)}${arm(100, 145, 67, 159, 84, 158)}${arm(200, 145, 233, 159, 216, 158)}
+      ${hand('flatEdge', 84, 158, 166, 1, .78)}${hand('flatEdge', 216, 158, 194, -1, .78)}
+      ${arrow('M114 199v-40', 114, 158, -90)}${arrow('M186 199v-40', 186, 158, -90)}`],
+    glasses: [() => `${front(164)}${arm(111, 150, 72, 143, 112, 98)}
+      ${hand('spectacle', 112, 98, 46)}`],
+    zipper: [() => `${front(150)}${arm(196, 149, 223, 198, 173, 205)}${hand('fist', 173, 204, -82, -1, .76)}
+      ${arm(100, 148, 80, 161, 133, 127)}${hand('fist', 133, 127, 157, 1, .77)}
+      ${arrow('M162 188v-47', 162, 142, -90)}<path d="M152 136h20" stroke="${motionColor}" stroke-width="3" stroke-linecap="round"/>`],
+    hat: [() => `${front(165)}${arm(118, 149, 48, 59, 117, 22)}
+      ${hand('curvedFlat', 117, 22, 99, 1, 1.03)}`],
   };
 
   function render(id, frameIndex) {
