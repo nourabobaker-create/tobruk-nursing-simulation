@@ -52,7 +52,7 @@ const SignLanguageLessons = (() => {
       [wordById.get('thank-you'), wordById.get('please'), ...speech]),
     makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['جرّب إشارات الأسرة والطعام، ثم ابحث عن بطاقات الملابس في المجموعتين الأخيرتين.', 'Try the signs for family and food, then find the clothing cards in the last two sets.'],
       [...withArt(SignKidsHomeArt), wordById.get('water'), wordById.get('sleep')]),
-    makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. تجد بطاقات الرياضة الجديدة في المجموعة الرابعة.', 'Try a sign for how you feel or something you do during the day. Find more sports signs in Set 4.'], daily),
+    makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. تجد بطاقات الرياضة في المجموعة الرابعة وبطاقات المدرسة في الخامسة.', 'Try a sign for how you feel or something you do during the day. Find the sports cards in Set 4 and the school cards in Set 5.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد. جرّبا الإشارة مع لعبة أو رسمة.', 'Show a friend something near or far. Practise with a toy or drawing.'],
       [wordById.get('here'), wordById.get('there'), ...community.filter(item => item.topic === 'place')]),
     makeWords('time', ['الوقت', 'Time'], ['اختر يومًا من التقويم، وابحث عن بطاقته. ثم جرّب إشارة «اليوم» أو «أمس» أو «غدًا».', 'Choose a day on the calendar and find its card. Then try the sign for “Today”, “Yesterday” or “Tomorrow”.'], community.filter(item => item.topic === 'time')),
@@ -198,6 +198,15 @@ const SignLanguageLessons = (() => {
     { id: 'meet', title: ['بداية اليوم', 'The start of the day'], prompt: ['وصل صديقك. كيف تحيّيه بإشارة «السلام عليكم»؟', 'Your friend arrives. How do you sign “Peace be upon you”?'], choices: ['welcome', 'peace', 'thank-you'], answer: 'peace' },
     { id: 'picture', title: ['رسمة لك', 'A drawing for you'], prompt: ['قدّم لك صديقك رسمة جميلة. كيف تقول «شكرًا»؟', 'Your friend gives you a drawing. How do you say “thank you”?'], choices: ['here','thank-you','sleep'], answer: 'thank-you' },
     {
+      id: 'reading',
+      title: ['كتاب للقراءة', 'A book to read'],
+      prompt: ['اخترت كتابًا لتقرأه مع صديقك. أيّ رسم يمثّل كلمة «كتاب»؟', 'You picked a book to read with your friend. Which drawing shows the sign for “Book”?'],
+      choices: ['notebook', 'ruler', 'book'],
+      answer: 'book',
+      retry: ['ابحث عن يد واحدة مقوّسة بجانب الفم.', 'Look for one curved hand beside the mouth.'],
+      feedback: ['أحسنت! في «كتاب» تظهر يد واحدة بجانب الفم، وفي «كرّاسة» تظهر الراحتان مفتوحتين إلى أعلى.', 'Well done! For “Book”, one hand is beside the mouth. For “Notebook”, both palms face up.'],
+    },
+    {
       id: 'snack',
       title: ['استراحة صغيرة', 'A short break'],
       prompt: ['عطشت بعد اللعب ورأيت كوبًا. أيّ رسم يمثّل كلمة «ماء»؟', 'You are thirsty after playing and see a cup. Which drawing shows the sign for “Water”?'],
@@ -256,6 +265,7 @@ const SignLanguageLessons = (() => {
     const props = {
       meet: '<path d="M125 103h56l18 9-17 11h-56z" fill="#f8c477" stroke="#925d45" stroke-width="2"/><path d="M126 84h42m-29-9h29" stroke="#e98776" stroke-width="3" stroke-linecap="round"/>',
       picture: '<path d="M137 87h53v40h-53z" fill="#fff7d4"/><path d="m141 120 12-15 11 12 9-13 13 16z" fill="#69ae9d"/><circle cx="173" cy="99" r="5" fill="#f3ab49"/>',
+      reading: '<path d="M126 85q19-7 35 2 16-9 35-2v36q-19-7-35 2-16-9-35-2z" fill="#fff7d4" stroke="#486787" stroke-width="2.5" stroke-linejoin="round"/><path d="M161 87v36m-28-26q10-3 21 2m14 0q12-5 21-2" fill="none" stroke="#486787" stroke-width="2" stroke-linecap="round"/>',
       snack: '<path d="M127 108h67v14h-67z" fill="#e5b78a"/><path d="M151 76h32l-5 31h-22z" fill="#fff" stroke="#486787" stroke-width="2"/><path d="M153 88q7 3 15 0t13 0l-3 18h-22z" fill="#76c3dd"/>',
       bench: '<path d="M127 112h74v13h-74zM138 126v13m52-13v13M132 110V95h65v15" fill="#f3ba69" stroke="#946237" stroke-width="3"/>',
       sunny: '<path d="M140 103q0-25 24-25t24 25l-8 12h-34z" fill="#efa183" stroke="#663d50" stroke-width="2.5"/><ellipse cx="164" cy="111" rx="33" ry="8" fill="#ffd178" stroke="#663d50" stroke-width="2.5"/>',

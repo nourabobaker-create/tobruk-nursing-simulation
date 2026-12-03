@@ -48,6 +48,8 @@ const SignKidsDailyArt = (() => {
     cupped: ['M0-10l9-3 3-5 8-6q5-3 7 0 1 2-2 4l-5 5 10-4q4-1 6 2 2 3-2 5l-7 4 8-2q5 0 5 4 0 2-4 4l-7 2 6 1q4 0 4 3-1 3-4 3l-12 2-8 4L0 8z', 'M14 1q8-7 15-8m-12 13 12-4'],
     grip: ['M0-9l10-7q8-7 16-1l10 8q5 4 3 8-1 4-7 1l-5-3q3 8-2 12-7 6-16 2L0 8z', 'M12-10q10-2 17 9m-17-2q6-1 12 4M12 3q5 0 10 3'],
     ballGrip: ['M0-8l8-10 5-10q3-5 7-2 3 2 0 7l-4 9 16-10q5-3 8 1 2 3-3 6l-14 10 19-4q5-1 7 3 0 4-5 5l-15 4 11 4q4 2 3 5-2 4-7 2l-12-4q-4 4-1 6l8 7q4 3 0 6-3 2-7-1L8 13 0 8z', 'M11-12q2 7 9 10m-9 1q4 7 10 7'],
+    bookCurve: ['M0-9l10-7q8-8 22-8l12 3q5 1 4 5-1 3-6 2l-12-2q-8 1-10 6-3 5 2 8 6 4 13 2l8-1q5 0 5 4 0 3-4 4l-15 3q-8 1-16-3L0 8z', 'M24-18l12 1m-14 2 10 1m-20 7q5 3 7 9'],
+    strapGrip: ['M0-9l10-6q5-6 14-4l11 4q5 2 4 6-1 3-5 3l-15-2 13 5q4 2 2 5-1 3-5 2l-13-4 7 6 13 1q5 0 5 4-1 4-5 4l-14-1-12-6L0 8z', 'M12-10q4 2 7 2m-8 8 5 4'],
   };
 
   function hand(kind, x, y, rotation = 0, reflected = false, palm = false) {
@@ -145,6 +147,22 @@ const SignKidsDailyArt = (() => {
       ${arrow('M86 117V63m128 54V63', [[86,63,-90],[214,63,-90]])}`,
     whistle: () => `${person(142, 'right')}${arms('101 148', '153 206', '166 131')}
       ${hand('grip', 166, 131, -63)}`,
+    book: () => `${person(165)}${arms('122 145', '79 151', '98 104')}
+      ${hand('bookCurve', 98, 104, -8)}`,
+    notebook: () => `${person()}${arms('104 145', '102 205', '142 179')}${arms('196 145', '198 205', '158 179')}
+      ${hand('cupped', 142, 179, 202, true, true)}${hand('cupped', 158, 179, -22, false, true)}`,
+    ruler: () => `${person(203, 'left')}
+      ${arms('243 143', '226 202', '135 181')}${hand('point', 135, 181, 180, true)}
+      ${arms('161 145', '130 116', '101 126')}${hand('point', 101, 126, 105)}
+      ${stationary(128, 182)}${arrow('M94 159h50', [[144,159,0]])}`,
+    'school-bag': () => `${person()}${arms('106 143', '76 181', '93 149')}${arms('194 143', '224 181', '207 149')}
+      ${hand('strapGrip', 93, 149, -30)}${hand('strapGrip', 207, 149, 210, true)}
+      ${arrow('M99 133q-24 10-25 46m127-46q24 10 25 46', [[74,179,94],[226,179,86]])}
+      <path d="M99 133h2m98 0h2" stroke="${palette.arrow}" stroke-width="6" stroke-linecap="round"/>`,
+    library: () => `${person()}${arms('107 145', '84 183', '99 155')}${arms('193 145', '216 177', '205 146')}
+      ${hand('flat', 99, 155, -92)}${hand('flatThumb', 205, 146, -88, true, true)}
+      ${stationary(209, 118)}${arrow('M195 151l-10 6-10-9-10 8-10-8-10 8-10-8-10 6-10-6', [[115,148,205]])}
+      <path d="M195 145v12" stroke="${palette.arrow}" stroke-width="3.4" stroke-linecap="round"/>`,
   };
 
   const entries = [
@@ -172,6 +190,11 @@ const SignKidsDailyArt = (() => {
     ['table-tennis', 'play', 'تنس الطاولة', 'Table tennis', 152, 'ثبّت اليسرى أفقيةً أمامك عند علامة ⊗. اجعل يدك اليمنى مفتوحة على حافتها فوق اليسرى، وحرّكها إلى الأمام باتجاه السهم.', 'Keep your left hand flat in front of you at the ⊗ mark. Hold your open right hand on its edge above the left, then move it forwards along the arrow.'],
     ['weightlifting', 'play', 'رفع الأثقال', 'Weightlifting', 152, 'اقبض يديك واثنِ مرفقيك عند الجانبين. ارفع القبضتين معًا إلى أعلى كما يبيّن السهمان.', 'Make two fists and bend your elbows out to the sides. Lift both fists together as the arrows show.'],
     ['whistle', 'play', 'صفّارة', 'Whistle', 154, 'قرّب إبهام يدك اليمنى وسبّابتها من شفتيك كأنك تمسك صفّارة صغيرة، مع ثني باقي الأصابع.', 'Hold your right thumb and index finger near your lips as if holding a small whistle. Curl the other fingers.'],
+    ['book', 'school', 'كتاب', 'Book', 77, 'قوّس يدك اليمنى بجانب فمك، مع ترك فراغ بين الإبهام والأصابع المتقاربة، كما في الرسم.', 'Curve your right hand beside your mouth, leaving a gap between your thumb and the fingers held together, as shown.'],
+    ['notebook', 'school', 'كرّاسة', 'Notebook', 77, 'افتح راحتي اليدين إلى أعلى أمامك. قرّب حافّتَي اليدين عند الوسط، مثل كرّاسة مفتوحة.', 'Hold both palms open and facing up. Bring the edges of your hands together in the middle, like an open notebook.'],
+    ['ruler', 'school', 'مسطرة', 'Ruler', 77, 'ثبّت يدك اليسرى عند علامة ⊗، وسبّابتها ممدودة إلى الأمام. وجّه سبّابة اليمنى إلى أسفل فوقها، واتبع السهم نحو جسمك.', 'Hold your left hand still at the ⊗ mark, with its index finger pointing forward. Point your right index finger down above it and follow the arrow back towards your body.'],
+    ['school-bag', 'school', 'حقيبة مدرسية', 'School bag', 78, 'اثنِ أصابع اليدين قرب الكتفين كأنك تمسك حزامَي الحقيبة. حرّك اليدين من نقطتَي البداية إلى أسفل على القوسين.', 'Curl your fingers near your shoulders as if holding two bag straps. Move both hands from the starting dots down along the curved arrows.'],
+    ['library', 'school', 'مكتبة', 'Library', 78, 'ارفع اليدين أمامك والأصابع إلى أعلى، وثبّت اليسرى عند علامة ⊗. حرّك اليمنى بعيدًا عنها في اتجاه السهم المتعرّج.', 'Hold both hands upright with the fingers pointing up. Keep your left hand still at the ⊗ mark, and move your right hand away along the zigzag arrow.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
