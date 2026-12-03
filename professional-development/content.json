@@ -2019,6 +2019,23 @@
       },
       "registrationDeadline": "2026-11-01",
       "sourceChecked": "2026-10-21"
+    },
+    {
+      "id": "cochrane-responsibility-ai-20270128",
+      "title": {
+        "ar": "المسؤولية عند استخدام الذكاء الاصطناعي في توليف الأدلة",
+        "en": "Interrogating responsibility in the age of AI"
+      },
+      "provider": "Cochrane Learning Live",
+      "url": "https://www.cochrane.org/events/interrogating-responsibility-in-the-age-of-ai",
+      "start": "2027-01-28T16:00:00Z",
+      "end": "2027-01-28T17:00:00Z",
+      "language": "en",
+      "freeNote": {
+        "ar": "ندوة مجانية عبر الإنترنت في سلسلة Cochrane Learning Live. للتسجيل يلزم الدخول بحساب Cochrane.",
+        "en": "Free online Cochrane Learning Live webinar. Sign in to a Cochrane account to register."
+      },
+      "sourceChecked": "2026-12-03"
     }
   ],
   "calendars": [
