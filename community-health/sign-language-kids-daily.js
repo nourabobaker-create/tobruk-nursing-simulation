@@ -163,6 +163,17 @@ const SignKidsDailyArt = (() => {
       ${hand('flat', 99, 155, -92)}${hand('flatThumb', 205, 146, -88, true, true)}
       ${stationary(209, 118)}${arrow('M195 151l-10 6-10-9-10 8-10-8-10 8-10-8-10 6-10-6', [[115,148,205]])}
       <path d="M195 145v12" stroke="${palette.arrow}" stroke-width="3.4" stroke-linecap="round"/>`,
+    face: () => `${person(161)}${arms('112 145', '77 143', '95 86')}
+      ${hand('point', 95, 86, -36)}${arrow('M159 43a34 37 0 1 1-28 17', [[131,60,-53]])}`,
+    lungs: () => `${person()}${arms('106 145', '73 188', '96 170')}${arms('194 145', '227 188', '204 170')}
+      ${hand('spread', 96, 170, 5, true)}${hand('spread', 204, 170, 175)}`,
+    heart: () => `${person()}${arms('104 145', '84 193', '147 157')}
+      ${hand('cupped', 147, 157, -20, true)}`,
+    muscle: () => `${person(132)}${arms('176 146', '251 205', '249 94')}
+      ${hand('fist', 249, 94, -96, true)}${arms('88 145', '83 203', '168 178')}
+      ${hand('flatThumb', 168, 178, -37, true)}`,
+    fever: () => `${person(167)}${arms('120 144', '65 105', '117 68')}
+      ${hand('flatThumb', 117, 68, -11, false, true)}`,
   };
 
   const entries = [
@@ -195,6 +206,11 @@ const SignKidsDailyArt = (() => {
     ['ruler', 'school', 'مسطرة', 'Ruler', 77, 'ثبّت يدك اليسرى عند علامة ⊗، وسبّابتها ممدودة إلى الأمام. وجّه سبّابة اليمنى إلى أسفل فوقها، واتبع السهم نحو جسمك.', 'Hold your left hand still at the ⊗ mark, with its index finger pointing forward. Point your right index finger down above it and follow the arrow back towards your body.'],
     ['school-bag', 'school', 'حقيبة مدرسية', 'School bag', 78, 'اثنِ أصابع اليدين قرب الكتفين كأنك تمسك حزامَي الحقيبة. حرّك اليدين من نقطتَي البداية إلى أسفل على القوسين.', 'Curl your fingers near your shoulders as if holding two bag straps. Move both hands from the starting dots down along the curved arrows.'],
     ['library', 'school', 'مكتبة', 'Library', 78, 'ارفع اليدين أمامك والأصابع إلى أعلى، وثبّت اليسرى عند علامة ⊗. حرّك اليمنى بعيدًا عنها في اتجاه السهم المتعرّج.', 'Hold both hands upright with the fingers pointing up. Keep your left hand still at the ⊗ mark, and move your right hand away along the zigzag arrow.'],
+    ['face', 'health', 'وجه', 'Face', 104, 'قرّب سبّابتك اليمنى من أعلى وجهك. اتبع السهم حول وجهك حتى يعود إلى جانب الجبهة.', 'Bring your right index finger near the top of your face. Follow the arrow around your face until it returns to the side of your forehead.'],
+    ['lungs', 'health', 'رئتان', 'Lungs', 104, 'ضع يديك على جانبَي صدرك. باعد بين الأصابع ووجّه أطرافها نحو وسط الصدر.', 'Place one hand on each side of your chest. Spread the fingers and point them towards the middle of your chest.'],
+    ['heart', 'health', 'قلب', 'Heart', 105, 'ضع يدك اليمنى على الجهة اليسرى من صدرك، مع ثني أصابعك قليلًا كما في الرسم.', 'Place your right hand on the left side of your chest, with the fingers slightly curved as shown.'],
+    ['muscle', 'health', 'عضلة', 'Muscle', 106, 'اثنِ مرفقك الأيسر وارفع قبضتك اليسرى. ضع راحة يدك اليمنى على الجزء العلوي من ذراعك اليسرى.', 'Bend your left elbow and raise your left fist. Place your right palm against your left upper arm.'],
+    ['fever', 'health', 'حمّى', 'Fever', 110, 'ضع يدك اليمنى مفتوحة أمام جبهتك. وجّه راحة اليد نحو من أمامك وأبقِ الأصابع متقاربة.', 'Hold your open right hand across your forehead. Face the palm towards your partner and keep the fingers together.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
