@@ -1,5 +1,5 @@
 {
-  "version": "20261030-institutional-support-1",
+  "version": "20261203-research-opportunities-1",
   "tracking": "visitor_opt_in",
   "pages": [
     "body-mechanics-learning-01/index.html",
@@ -35,6 +35,7 @@
     "professional-development/index.html",
     "professional-development/institutional/index.html",
     "professional-development/my-work/index.html",
+    "professional-development/opportunities/index.html",
     "range-of-motion-learning-01/index.html",
     "safety360/index.html",
     "skills-lab/index.html",
