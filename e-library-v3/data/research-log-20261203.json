@@ -5455,8 +5455,17 @@
     "csv_rows_added": 40,
     "paper_csv_rows_added": 9,
     "runtime_resource_count_expected": 3750,
-    "publication_status": "pending",
-    "public_verification": {},
+    "publication_status": "published",
+    "public_verification": {
+      "publication_commit_sha": "5ada667009c417981c9133b95cff9488cd5aea24",
+      "pages_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "verified_at": "2026-12-03",
+      "index_http_status": 200,
+      "resources_41_http_status": 200,
+      "new_resource_id_visible": "saudi-moh-neonatal-eos-v1-2024",
+      "deployed_files_sha256_match": 7,
+      "deployment_result": "ظهرت الدفعة في GitHub Pages، وطابقت الملفات العامة السبعة النسخ المنشورة محليًا باختبار SHA-256."
+    },
     "course_ids_repaired_from_track_records": [
       "ilo-egypt-national-osh-profile-ar-2025",
       "ilo-iraq-national-osh-programme-ar-2023",
