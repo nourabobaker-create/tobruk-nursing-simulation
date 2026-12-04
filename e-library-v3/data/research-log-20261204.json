@@ -7385,6 +7385,15 @@
     }
   },
   "validation": {
-    "publication_status": "awaiting_public_verification"
+    "publication_status": "published",
+    "public_verification": {
+      "batch_commit": "85fb62718832a5a6029f31501a750a80f3840377",
+      "verified_on": "2026-12-04",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "files_matched_byte_for_byte": 7,
+      "batch_entry_verified": "roszipal-vr-hand-disinfection-osce-rct-2026",
+      "runtime_catalog_entries": 3790,
+      "notes_ar": "طابقت الملفات العامة السبعة النسخ المعتمدة قبل إلحاق إثبات النشر بهذا السجل."
+    }
   }
 }
