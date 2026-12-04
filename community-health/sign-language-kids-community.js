@@ -40,6 +40,21 @@ const SignKidsCommunityArt = (() => {
     card('outside', 'place', 232, 'خارج', 'Outside',
       'ثبّت يدك اليسرى وراحتها إلى أسفل. أبعد يدك اليمنى بأصابعها المتقاربة عن الفراغ تحت اليسرى. اتّبع السهم.',
       'Hold your left hand still, palm down. Move your right hand with the fingers together away from the space under your left hand. Follow the arrow.'),
+    card('right-side', 'place', 231, 'يمين', 'Right',
+      'اثنِ أصابع يدك اليمنى وأبقِها ثابتة عند علامة ⊗. ضع أصابع اليسرى فوق معصم اليمنى كما في الرسم.',
+      'Curl the fingers of your right hand and keep it still at the ⊗ mark. Lay the fingers of your left hand over your right wrist as shown.'),
+    card('left-side', 'place', 231, 'يسار', 'Left',
+      'اثنِ أصابع يدك اليسرى وأبقِها ثابتة عند علامة ⊗. ضع أصابع اليمنى فوق معصم اليسرى كما في الرسم.',
+      'Curl the fingers of your left hand and keep it still at the ⊗ mark. Lay the fingers of your right hand over your left wrist as shown.'),
+    card('house', 'place', 45, 'بيت', 'House',
+      'ثبّت يدك اليسرى مفتوحة والأصابع إلى أعلى. قرّب قبضة اليمنى منها في اتجاه السهم.',
+      'Keep your left hand open and still with its fingers pointing up. Move your right fist towards it along the arrow.'),
+    card('window', 'place', 45, 'نافذة', 'Window',
+      'ارفع يديك مفتوحتين وراحتاهما إلى الأمام. ابدأ متقاربًا عند النقطتين، ثم باعد بين يديك في اتجاه السهمين.',
+      'Raise both open hands with the palms facing forward. Start close together at the two dots, then move your hands apart along the arrows.'),
+    card('restroom', 'place', 49, 'دورة مياه', 'Toilet',
+      'المس طرف سبّابة اليمنى بطرف الإبهام لتصنع حلقة. ارفع الأصابع الثلاثة الباقية وفرّق بينها، ووجّه راحة اليد إلى الأمام.',
+      'Touch your right index fingertip to your thumb to make a ring. Raise and spread the other three fingers, with the palm facing forward.'),
     card('today', 'time', 179, 'اليوم', 'Today',
       'مدّ إبهام اليمنى وخنصرها، واثنِ الأصابع الثلاثة الباقية، ثم حرّك اليد إلى الأسفل.',
       'Extend the thumb and little finger of your right hand, fold the three middle fingers, then lower the hand.'),
@@ -138,6 +153,7 @@ const SignKidsCommunityArt = (() => {
   }
 
   const poses = {
+    openRing: ['M-9 6L-13-11Q-16-18-22-24L-32-35Q-35-40-31-43t8 2l11 11-6-23q-1-6 4-7t7 5l7 21v-27q0-6 5-6t6 7l2 21q4-13 14-11 12 2 11 14 0 10-9 14 0 10-6 16L9 6z M25-43q-5 1-5 6 0 6 5 7 6 0 7-6 0-6-7-7z', 'M-12-28q6 3 10 9m7-15q0 8 5 11'],
     foldedRing: ['M-10 6l-5-16-9-25q-2-6 3-8 5-2 7 4l7 14q1-6 7-5l2-23q1-6 6-5 5 1 4 7l-1 25 5-27q1-6 6-5 5 1 4 7l-4 33q0 13-9 18L9 6z', 'M-7-25q3 2 8 9m8-5 7 5m-6 10q-4-5-11-6l-5-3q-4-4 0-7 4-3 9 1l8 5'],
     curvedSpread: ['M-8 7l-6-13q-8-6-11-15l-4-12q-1-6 4-7 5-1 7 5l4 11 1-18q1-6 6-6 5 1 4 7l-1 17 6-18q2-5 7-4 5 2 3 7L8-22l8-12q3-5 8-2 4 3 0 8l-8 14 9-6q5-3 8 1 3 5-2 8l-11 8q-4 6-11 8v4z', 'M-10-21q8 3 13 12m0-16q7 2 8 7'],
     closePair: ['M-9 6l-4-15q-10-11-5-22 2-4 7-4 1-4 6-6l4-12q4-7 10-5 4 2 3 6 4-3 7 0 2 2 0 7l-6 18q5-3 8 1 3 4-1 10l-6 9-4 13z', 'M-11-34l4 6m2-11 5 8m10-21-6 17m-13 18q7 3 15-4'],
@@ -158,7 +174,7 @@ const SignKidsCommunityArt = (() => {
   function hand(type, x, y, angle = 0, mirror = false, scale = 1, width = 1) {
     const [outline, creases] = poses[type];
     return `<g transform="translate(${x} ${y}) rotate(${angle}) scale(${(mirror ? -scale : scale) * width} ${scale})">
-      <path d="${outline}" fill="${palette.skin}" stroke="${palette.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="${outline}" fill="${palette.skin}"${type === 'openRing' ? ' fill-rule="evenodd"' : ''} stroke="${palette.ink}" stroke-width="2.6" stroke-linejoin="round"/>
       <path d="${creases}" fill="none" stroke="${palette.detail}" stroke-width="1.65" stroke-linecap="round"/>
     </g>`;
   }
@@ -224,6 +240,34 @@ const SignKidsCommunityArt = (() => {
       ${sleeve('118 138', '84 165', `${rightX} 150`)}${hand('flat', rightX, 150, 105, false, .84, .78)}
       ${stationary(leftX + 7, 151)}
       ${inside ? move('M151 177l38 5', 189, 182, 7) : move('M171 179h-33', 138, 179, 180)}`;
+  }
+
+  function directionSide(left) {
+    const pose = `${body(205)}${face(199, 'side')}
+      ${sleeve('174 139', '157 183', '111 162')}${hand('fist', 110, 162, -75, false, .78)}
+      ${sleeve('233 142', '222 195', '146 166')}${hand('flat', 147, 166, -73, true, .74, .7)}
+      ${stationary(95, 155)}`;
+    return left ? `<g transform="translate(300 0) scale(-1 1)">${pose}</g>` : pose;
+  }
+
+  function house() {
+    return `${body(150)}${face(150)}
+      ${sleeve('115 147', '89 174', '107 152')}${hand('fist', 107, 150, -8, false, .81)}
+      ${sleeve('183 147', '210 177', '177 151')}${hand('flat', 177, 149, 18, true, .91, .57)}
+      ${stationary(180, 153)}${move('M126 129h34', 160, 129, 0)}`;
+  }
+
+  function window() {
+    return `${body(150)}${face(150)}
+      ${sleeve('115 145', '75 175', '84 155')}${hand('flat', 84, 153, -6, false, .91)}
+      ${sleeve('185 145', '225 175', '216 155')}${hand('flat', 216, 153, 6, true, .91)}
+      ${move('M137 140H82', 82, 140, 180)}${move('M163 140h55', 218, 140, 0)}
+      <circle cx="137" cy="140" r="4" fill="${palette.motion}"/><circle cx="163" cy="140" r="4" fill="${palette.motion}"/>`;
+  }
+
+  function restroom() {
+    return `${body(178)}${face(178)}${sleeve('142 144', '80 177', '99 132')}
+      ${hand('openRing', 99, 131, -8, false, .95)}`;
   }
 
   function today() {
@@ -350,6 +394,7 @@ const SignKidsCommunityArt = (() => {
     near: () => distance(false), far: () => distance(true), above: () => aboveBelow(true), below: () => aboveBelow(false),
     'in-front': () => frontBack(true), behind: () => frontBack(false),
     inside: () => insideOutside(true), outside: () => insideOutside(false),
+    'right-side': () => directionSide(false), 'left-side': () => directionSide(true), house, window, restroom,
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
     saturday, sunday, monday, tuesday, wednesday, thursday, friday,
     black, brown, blue, red, white, green, yellow, pink, grey, 'orange-colour': orange, silver,
