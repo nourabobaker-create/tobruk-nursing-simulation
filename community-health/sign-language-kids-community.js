@@ -77,8 +77,8 @@ const SignKidsCommunityArt = (() => {
       'قرّب قبضة يدك اليمنى من جانب الوجه وحرّكها حوله في دائرة باتجاه السهم.',
       'Bring your right fist beside your face and move it in a circle in the direction of the arrow.'),
     card('brown', 'colors', 227, 'بني', 'Brown',
-      'ارفع سبّابة اليمنى بجانب الخد الأيمن وحرّكها صعودًا ونزولًا، مع بقاء باقي الأصابع مثنية.',
-      'Raise the right index finger beside your right cheek and move it up and down, keeping the other fingers folded.'),
+      'ارفع سبّابة اليمنى بجانب الخد الأيمن وأبقِ الأصابع الأخرى مثنية. حرّك اليد صعودًا ونزولًا بين الخطّين القصيرين.',
+      'Raise your right index finger beside your right cheek and keep the other fingers curled. Move your hand up and down between the two short lines.'),
     card('blue', 'colors', 227, 'أزرق', 'Blue',
       'اثنِ طرف سبّابة اليمنى قرب مستوى الشفتين، واطوِ باقي الأصابع. اتبع السهم من النقطة عند يسار فمك إلى اليمين.',
       'Curve the tip of your right index finger at lip level and fold the other fingers. Follow the arrow from the dot at the left side of your mouth to the right.'),
@@ -94,6 +94,18 @@ const SignKidsCommunityArt = (() => {
     card('yellow', 'colors', 228, 'أصفر', 'Yellow',
       'قرّب طرفي الإبهام والسبّابة من بعضهما بجانب الخد الأيمن، ثم افتح الفرجة بينهما كما في اللقطة الثانية.',
       'Bring the right thumb and index finger tips close together beside your right cheek. Then open the gap between them as shown in the second drawing.'),
+    card('pink', 'colors', 227, 'وردي', 'Pink',
+      'ضع أطراف أصابع يدك اليمنى على خدّك الأيمن والأصابع متقاربة. حرّك اليد في دائرة صغيرة باتجاه السهم.',
+      'Put the fingertips of your right hand against your right cheek, keeping them close together. Move the hand in a small circle along the arrow.'),
+    card('grey', 'colors', 227, 'رمادي', 'Grey',
+      'ارفع سبّابة اليمنى ووسطاها وخنصرها. اثنِ البنصر تحت الإبهام. أبقِ اليد ثابتة وحرّك الخنصر وحده صعودًا ونزولًا عند علامة F.',
+      'Raise your right index, middle and little fingers. Fold the ring finger under your thumb. Keep your hand still and move only the little finger up and down at the F mark.'),
+    card('orange-colour', 'colors', 229, 'برتقالي', 'Orange',
+      'ارفع يدك اليمنى قرب خدّك الأيمن، مع تفريق الأصابع وثنيها قليلًا. حرّك اليد ذهابًا وإيابًا على القوس المتقطّع.',
+      'Hold your right hand beside your right cheek with the fingers spread and slightly curved. Move the hand back and forth along the dashed arc.'),
+    card('silver', 'colors', 229, 'فضّي', 'Silver',
+      'اثنِ أصابع يدك اليمنى واترك السبّابة أعلى اليد وطرفها منحنيًا. أبقِ اليد ثابتة وحرّك السبّابة وحدها صعودًا ونزولًا عند علامة F.',
+      'Curl the fingers of your right hand, leaving the index finger above the hand with its tip bent. Keep the hand still and move only the index finger up and down at the F mark.'),
   ];
 
   function sleeve(start, elbow, wrist) {
@@ -126,6 +138,8 @@ const SignKidsCommunityArt = (() => {
   }
 
   const poses = {
+    foldedRing: ['M-10 6l-5-16-9-25q-2-6 3-8 5-2 7 4l7 14q1-6 7-5l2-23q1-6 6-5 5 1 4 7l-1 25 5-27q1-6 6-5 5 1 4 7l-4 33q0 13-9 18L9 6z', 'M-7-25q3 2 8 9m8-5 7 5m-6 10q-4-5-11-6l-5-3q-4-4 0-7 4-3 9 1l8 5'],
+    curvedSpread: ['M-8 7l-6-13q-8-6-11-15l-4-12q-1-6 4-7 5-1 7 5l4 11 1-18q1-6 6-6 5 1 4 7l-1 17 6-18q2-5 7-4 5 2 3 7L8-22l8-12q3-5 8-2 4 3 0 8l-8 14 9-6q5-3 8 1 3 5-2 8l-11 8q-4 6-11 8v4z', 'M-10-21q8 3 13 12m0-16q7 2 8 7'],
     closePair: ['M-9 6l-4-15q-10-11-5-22 2-4 7-4 1-4 6-6l4-12q4-7 10-5 4 2 3 6 4-3 7 0 2 2 0 7l-6 18q5-3 8 1 3 4-1 10l-6 9-4 13z', 'M-11-34l4 6m2-11 5 8m10-21-6 17m-13 18q7 3 15-4'],
     palmFist: ['M-11 6l-5-13q-10-7-10-15 1-6 7-5 0-8 7-8 4-1 7 4 5-6 12-3 3 1 4 5 7-4 12 1 4 5 0 13-3 9-12 13l-3 8z', 'M-18-25l6 7m7-12 4 9m11-6 3 8m-24 7q10 5 20 0'],
     chinPinch: ['M-10 6l-4-14q-6-8-5-18 0-4 5-5 1-5 6-6l8 1 9-13q3-4 7-2 4 2 2 6l-4 12 4-5q5-4 8-1 3 4-1 9l-7 9q0 12-7 17l-4 10z', 'M-12-29l8 4m-3-11 7 4m13-1q-4 9-12 10'],
@@ -272,7 +286,8 @@ const SignKidsCommunityArt = (() => {
 
   function brown() {
     return `${body(171)}${face(169)}${sleeve('134 145', '94 175', '119 142')}${hand('point', 119, 142, 4, true, .77)}
-      ${move('M101 83v45', 101, 128, 90, true)}${head(101, 83, -90)}`;
+      ${move('M101 83v45', 101, 128, 90, true)}${head(101, 83, -90)}
+      <path d="M93 79h16m-16 53h16" stroke="${palette.motion}" stroke-width="3" stroke-linecap="round"/>`;
   }
 
   function red() {
@@ -303,13 +318,41 @@ const SignKidsCommunityArt = (() => {
       ${move('M124 128h32', 156, 128, 0)}`;
   }
 
+  function pink() {
+    return `${body(165)}${face(165)}${sleeve('127 142', '85 172', '108 134')}
+      ${hand('flat', 108, 134, 39, true, .91)}
+      ${move('M126 94a21 18 0 1 1-20 13', 106, 107, -66)}`;
+  }
+
+  function fingerMotion(x, y) {
+    return `<path transform="translate(${x} ${y})" d="M0 0v28m-4-21 4-7 4 7m-8 14 4 7 4-7"
+      fill="none" stroke="${palette.motion}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="${x - 15}" y="${y + 8}" fill="${palette.ink}" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700">F</text>`;
+  }
+
+  function grey() {
+    return `${body(174)}${face(174)}${sleeve('137 140', '79 179', '101 133')}
+      ${hand('foldedRing', 101, 133, 8, false, .96)}${fingerMotion(70, 82)}`;
+  }
+
+  function orange() {
+    return `${body(174)}${face(174)}${sleeve('137 142', '82 176', '99 134')}
+      ${hand('curvedSpread', 99, 134, 15, false, .96)}
+      ${move('M65 109q33 48 69-1', 134, 108, -55, true)}${head(65, 109, -114)}`;
+  }
+
+  function silver() {
+    return `${body(174)}${face(174)}${sleeve('137 140', '79 179', '99 137')}
+      ${hand('bentPoint', 99, 137, 0, false, .92)}${fingerMotion(74, 77)}`;
+  }
+
   const scenes = {
     near: () => distance(false), far: () => distance(true), above: () => aboveBelow(true), below: () => aboveBelow(false),
     'in-front': () => frontBack(true), behind: () => frontBack(false),
     inside: () => insideOutside(true), outside: () => insideOutside(false),
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
     saturday, sunday, monday, tuesday, wednesday, thursday, friday,
-    black, brown, blue, red, white, green, yellow,
+    black, brown, blue, red, white, green, yellow, pink, grey, 'orange-colour': orange, silver,
   };
 
   function render(id) {

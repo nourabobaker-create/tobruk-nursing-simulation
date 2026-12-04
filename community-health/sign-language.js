@@ -75,6 +75,7 @@ const SignLanguageLessons = (() => {
     places: { choices: ['outside', 'inside'], answer: 'inside' },
     daily: { choices: ['tennis', 'table-tennis'], answer: 'table-tennis' },
     time: { choices: ['thursday', 'saturday'], answer: 'saturday' },
+    colors: { choices: ['brown', 'grey'], answer: 'grey' },
   };
   const aliases = { everyday: 'family', questions: 'greetings', health: 'conversations' };
   const phrases = {
@@ -122,6 +123,12 @@ const SignLanguageLessons = (() => {
           prompt: 'موعد اللعب يوم السبت. أيّ رسم يمثّل «السبت»؟ انظر أين تشير السبّابة.',
           retry: 'في «السبت»، تشير السبّابة إلى الخدّ قرب الفم. جرّب الرسم الآخر.',
           correct: 'أحسنت! السبّابة قرب الفم في «السبت»، وقرب أعلى الأنف في «الخميس».',
+        },
+        colors: {
+          title: 'بني أم رمادي؟',
+          prompt: 'اختر رسم «رمادي». لدى هذا الرسم علامة F بجانب الخنصر.',
+          retry: 'ابحث عن الخنصر المرفوع بجانب علامة F. جرّب الرسم الآخر.',
+          correct: 'أحسنت! في «رمادي» يتحرّك الخنصر وحده وتبقى اليد ثابتة. في «بني» تتحرّك اليد بين الخطّين.',
         },
       },
       placesPracticeTitle: 'لعبتان ومسافتان',
@@ -179,6 +186,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Play time is on Saturday. Which drawing shows “Saturday”? Look where the index finger points.',
           retry: 'For “Saturday”, the index finger points to the cheek near the mouth. Try the other drawing.',
           correct: 'Well done! The index finger is near the mouth for “Saturday” and near the top of the nose for “Thursday”.',
+        },
+        colors: {
+          title: 'Brown or grey?',
+          prompt: 'Choose the drawing for “Grey”. It has an F mark next to the little finger.',
+          retry: 'Look for the raised little finger beside the F mark. Try the other drawing.',
+          correct: 'Well done! For “Grey”, only the little finger moves and the hand stays still. For “Brown”, the hand moves between the two lines.',
         },
       },
       placesPracticeTitle: 'Two toys, two distances',
