@@ -28,7 +28,7 @@ const SignLanguageLessons = (() => {
     hand('please', 'words', 'تفضّل', 'Here you go', ['مدّ ساعدك الأيمن إلى الجانب قليلًا. افتح الكف واتركها تواجه الأعلى والأصابع متقاربة.', 'Extend your right forearm slightly to the side. Open the hand with the palm facing up and the fingers together.']),
     hand('sleep', 'words', 'ينام', 'Sleep', ['ضع كفك اليمنى مفتوحة على خدك الأيمن والأصابع إلى أعلى. أمل رأسك قليلًا إلى الكف.', 'Place your open right palm against your right cheek with the fingers pointing up. Tilt your head gently towards your hand.']),
     hand('here', 'words', 'هنا', 'Here', ['اجعل يدك اليمنى أمام صدرك وأشِر بالسبابة إلى أسفل. اثنِ الأصابع الباقية.', 'Hold your right hand in front of your chest and point your index finger down. Curl the other fingers.']),
-    hand('there', 'words', 'هناك', 'There', ['مدّ سبابة يدك اليمنى باتجاه المكان البعيد وثنِ الأصابع الباقية. اتبع السهم القصير في الرسم.', 'Extend your right index finger towards the distant spot and curl your other fingers. Follow the short arrow in the drawing.']),
+    hand('there', 'words', 'هناك', 'There', ['مدّ سبّابة يدك اليمنى إلى الأمام وثنِ الأصابع الباقية. حرّك اليد قليلًا نحو المكان البعيد باتجاه السهم.', 'Point your right index finger forward and curl the other fingers. Move the hand a short way towards the distant spot along the arrow.']),
   ];
 
   const arabicAlphabet = [...'ابتثجحخدذرزسشصضطظعغفقكلمنهوي'];
@@ -132,7 +132,7 @@ const SignLanguageLessons = (() => {
         },
       },
       placesPracticeTitle: 'لعبتان ومسافتان',
-      placesPractice: 'ضع لعبة بجانبك وأخرى أبعد. اختَر بطاقة «قريب» للأولى وبطاقة «بعيد» للثانية، وقارن طول السهم في الرسمين. بدّل موضعي اللعبتين وجرّب من جديد.',
+      placesPractice: 'ضع لعبة بجانبك وأخرى أبعد. اختَر «قريب» للأولى و«بعيد» للثانية، وقارن طول السهم في الرسمين. ثم دلّ صديقك على كل لعبة بإشارة «هنا» أو «هناك». بدّل موضعي اللعبتين وجرّب من جديد.',
       dailyPracticeTitle: 'صندوق الألعاب',
       dailyPractice: 'تخيّل صندوق ألعاب مغلقًا. أي بطاقة تختار لتفتحه؟ وبعد وضع اللعبة داخله، أي بطاقة تختار؟ راجع «يفتح» و«يغلق» في المجموعة الثانية. أشر بإصبعك إلى نقطتي البداية في «يفتح»، وإلى مكان التقاء الأصابع في «يغلق».',
       numberPracticeTitle: 'أيّ يد تبقى ثابتة؟',
@@ -195,7 +195,7 @@ const SignLanguageLessons = (() => {
         },
       },
       placesPracticeTitle: 'Two toys, two distances',
-      placesPractice: 'Put one toy beside you and another farther away. Choose the “Near” card for the first and the “Far” card for the second. Compare the lengths of the arrows. Swap the toys and try again.',
+      placesPractice: 'Put one toy beside you and another farther away. Choose “Near” for the first and “Far” for the second. Compare the lengths of the arrows. Then show your partner where each toy is by signing “Here” or “There”. Swap the toys and try again.',
       dailyPracticeTitle: 'The toy box',
       dailyPractice: 'Imagine a closed toy box. Which card would you choose to open it? Which card would you choose after putting the toy inside? Check “Open” and “Close” in Set 2. Point to the two starting dots for “Open” and where the fingertips meet for “Close”.',
       numberPracticeTitle: 'Which hand stays still?',
@@ -237,7 +237,15 @@ const SignLanguageLessons = (() => {
       retry: ['ابحث عن الإبهام الممدود وحده قرب طرف الفم. هذا هو شكل اليد في «ماء».', 'Look for the thumb extended on its own beside the mouth. That is the handshape for “Water”.'],
       feedback: ['أحسنت! في «ماء» يمتدّ الإبهام وحده، وفي «يشرب» تكون اليد مقوّسة كالكوب ويتّجه السهم نحو الفم.', 'Well done! For “Water”, only the thumb sticks out. For “Drink”, the hand forms a cup shape and the arrow points towards the mouth.'],
     },
-    { id: 'bench', title: ['المقعد القريب', 'The nearby bench'], prompt: ['وجدت مكانًا بجانبك لجلوس صديقك. كيف تشير إلى «هنا»؟', 'There is a seat right beside you for your friend. How do you sign “here”?'], choices: ['here','there','please'], answer: 'here' },
+    {
+      id: 'bench',
+      title: ['المقعد القريب', 'The nearby bench'],
+      prompt: ['وجدت مكانًا بجانبك لجلوس صديقك. أيّ رسم يمثّل «هنا»؟', 'There is a seat right beside you for your friend. Which drawing shows “Here”?'],
+      choices: ['here', 'there', 'please'],
+      answer: 'here',
+      retry: ['ابحث عن السبّابة التي تشير إلى أسفل.', 'Look for the index finger pointing down.'],
+      feedback: ['أحسنت! في «هنا» تشير السبّابة إلى أسفل، نحو المكان القريب منك.', 'Well done! For “Here”, the index finger points down towards the nearby spot.'],
+    },
     {
       id: 'sunny',
       title: ['قبّعة للّعب في الخارج', 'A hat for playing outside'],
@@ -247,7 +255,15 @@ const SignLanguageLessons = (() => {
       retry: ['ابحث عن اليد المفتوحة فوق الرأس.', 'Look for the open hand above the head.'],
       feedback: ['أحسنت! اليد فوق الرأس في «قبّعة»، وحول العين في «نظّارة طبية».', 'Well done! The hand is above the head for “Hat” and around the eye for “Glasses”.'],
     },
-    { id: 'kite', title: ['الطائرة البعيدة', 'The faraway kite'], prompt: ['ترى طائرة ورقية بعيدة. كيف تُري صديقك أن مكانها «هناك»؟', 'You see a kite far away. How do you tell your friend it is “there”?'], choices: ['sleep','please','there'], answer: 'there' },
+    {
+      id: 'kite',
+      title: ['الطائرة البعيدة', 'The faraway kite'],
+      prompt: ['ترى طائرة ورقية بعيدة. أيّ رسم يمثّل «هناك»؟', 'You see a kite far away. Which drawing shows “There”?'],
+      choices: ['here', 'please', 'there'],
+      answer: 'there',
+      retry: ['ابحث عن السهم المتّجه إلى الأمام نحو المكان البعيد.', 'Look for the arrow that points forward towards the distant spot.'],
+      feedback: ['أحسنت! في «هناك» تتحرّك اليد إلى الأمام باتجاه السهم، وفي «هنا» تشير السبّابة إلى أسفل.', 'Well done! For “There”, the hand moves forward along the arrow. For “Here”, the index finger points down.'],
+    },
     { id: 'color', title: ['طائرة بلون جميل', 'A colourful kite'], prompt: ['طائرتكما لونها أحمر. أي رسم يعني «أحمر»؟', 'Your kite is red. Which drawing signs “red”?'], choices: ['green','red','yellow'], answer: 'red' },
     {
       id: 'nurse-game',
