@@ -1,0 +1,20 @@
+.year1-questions {
+  margin-block: 1rem;
+  padding: .85rem 1rem;
+  border: 1px solid #b5cfc3;
+  border-radius: .85rem;
+  background: #f5faf7;
+  color: #18352b;
+  scroll-margin-top: 6rem;
+}
+.year1-questions summary { cursor: pointer; font-weight: 700; }
+.year1-questions > summary { font-size: 1.1rem; }
+.year1-questions ol { padding-inline-start: 1.65rem; }
+.year1-questions li { padding-block: .6rem; }
+.year1-questions li + li { border-block-start: 1px solid #cdddd4; }
+.year1-questions li p { margin-block: .35rem; overflow-wrap: anywhere; }
+.year1-questions li p[lang="en"] { text-align: left; }
+.year1-questions li p[lang="ar"] { text-align: right; }
+.year1-questions li details { margin-block: .5rem; }
+.year1-questions nav { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
+.year1-questions nav a { color: #185a42; text-decoration: underline; }

@@ -144,7 +144,7 @@ details.q{border:1px solid var(--line);border-radius:15px;padding:11px 13px;marg
 
 <div class="notice"><b>المسار الدراسي:</b> أنت الآن في السنة الأولى – الفصل الأول. <a href="year1-sem2.html" style="color:var(--green);font-weight:900">الفصل الثاني ←</a> · <a href="year2.html" style="color:var(--green);font-weight:900">السنة الثانية ←</a> · <a href="../english-ii/?v=5" style="color:var(--green);font-weight:900">📖 إنجليزي 2: خمسة دروس تفاعلية ↗</a></div>
 <section id="course-home">
- <div class="sectionTitle">مقررات السنة الأولى · الفصل الأول</div>
+ <div class="sectionTitle">مقررات السنة الأولى · الفصل الأول (7)</div>
  <div class="courseDashboard">
   <button class="courseCard" data-open-course="arabic"><div class="ccNum">01</div><h3>اللغة العربية</h3><div class="ccEn">Arabic Language</div><div class="ccMeta"><span>LANG 100ly</span><span>3 ECTS</span></div></button>
   <button class="courseCard" data-open-course="english"><div class="ccNum">02</div><h3>اللغة الإنجليزية 1</h3><div class="ccEn">English Language 1</div><div class="ccMeta"><span>ENGL 101ly</span><span>3 ECTS</span></div></button>
@@ -153,7 +153,7 @@ details.q{border:1px solid var(--line);border-radius:15px;padding:11px 13px;marg
   <button class="courseCard" data-open-course="theory"><div class="ccNum">05</div><h3>الأسس النظرية في التمريض</h3><div class="ccEn">Theoretical Foundations of Nursing</div><div class="ccMeta"><span>NURS 101ly</span><span>4 ECTS</span></div></button>
   <button class="courseCard" data-open-course="biochem"><div class="ccNum">06</div><h3>الكيمياء الحيوية</h3><div class="ccEn">Biochemistry</div><div class="ccMeta"><span>CHEM 101ly</span><span>5 ECTS</span></div></button>
   <button class="courseCard" data-open-course="rle1"><div class="ccNum">07</div><h3>الخبرة التعليمية المرتبطة 1</h3><div class="ccEn">Related Learning Experience 1</div><div class="ccMeta"><span>NURS 102ly</span><span>4 ECTS</span></div></button>
-  <button class="courseCard" data-open-course="islamic"><div class="ccNum">08</div><h3>الدراسات الإسلامية</h3><div class="ccEn">Islamic Studies</div><div class="ccMeta"><span>LANG 102ly</span><span>2 ECTS</span></div></button>
+  </div><div class="sectionTitle">قراءة إضافية</div><div class="courseDashboard"><button class="courseCard" data-open-course="islamic"><h3>الدراسات الإسلامية</h3></button>
  </div>
 </section>
 
@@ -492,12 +492,10 @@ details.q{border:1px solid var(--line);border-radius:15px;padding:11px 13px;marg
 </section>
 
 <section class="course" id="islamic">
- <div class="courseHead"><div class="num">08</div><h2>الدراسات الإسلامية</h2><div class="en">Islamic Studies</div>
-  <div class="meta"><span><b>الرمز:</b> LANG 102ly</span><span><b>النوع:</b> عام</span><span><b>الوحدات:</b> 2</span><span><b>ساعات الاتصال:</b> 32</span><span><b>عبء التعلّم:</b> 56</span><span><b>ECTS:</b> 2</span><span><b>المتطلب السابق:</b> لا يوجد</span></div>
- </div>
+ <div class="courseHead"><h2>الدراسات الإسلامية · قراءة إضافية</h2><p>قراءة إضافية لدفعة 2026/2027.</p></div>
  <div class="courseBody">
   <div class="courseReturn"><button class="btn" type="button" data-course-home>← كل المقررات</button><div class="courseToolsInline"><button class="btn" type="button" data-open-notes="islamic">📝 ملاحظاتي في هذا المقرر</button></div>
-<div data-course-assessment="islamic"></div></div>
+</div>
   <div class="compactGrid">
    <div class="box"><h3>ما الذي يتناوله المقرر؟</h3><p>مدخل إلى القرآن والسنة والسيرة، وأسس الفقه، والثقافة والحضارة الإسلامية، وعلاقة الإسلام بالحياة الاجتماعية والعلم وغيرها من القضايا العامة.</p></div>
    <div class="scenario"><h3>🩺 صلة مفيدة بالممارسة</h3><p>العمل مع الناس يتطلب احترام معتقداتهم وقيمهم وخصوصيتهم. فهم الخلفية الدينية والثقافية يساعد على التواصل باحترام، مع الرجوع إلى المختصين عند وجود مسألة شرعية أو سريرية تحتاج حكمًا دقيقًا.</p></div>
@@ -534,7 +532,7 @@ details.q{border:1px solid var(--line);border-radius:15px;padding:11px 13px;marg
    <option value="theory">الأسس النظرية في التمريض</option>
    <option value="biochem">الكيمياء الحيوية</option>
    <option value="rle1">الخبرة التعليمية المرتبطة 1</option>
-   <option value="islamic">الدراسات الإسلامية</option>
+   <option value="islamic">الدراسات الإسلامية · قراءة إضافية</option>
   </select>
   <textarea class="noteArea" id="noteArea" placeholder="اكتب ملاحظاتك هنا..."></textarea>
   <div class="noteStatus" id="noteStatus">محفوظ تلقائيًا</div>
@@ -574,23 +572,15 @@ document.addEventListener("click",e=>{
  if(e.target.closest("[data-course-home]")){showCourseHome();return}
  const n=e.target.closest("[data-open-notes]"); if(n){openNotebook(n.dataset.openNotes);return}
 });
-const initial=location.hash.slice(1); if(courseNames[initial]) showCourse(initial,false);
-
-// Notebook
-const nb=document.getElementById("notebookDrawer"),shade=document.getElementById("drawerShade"),noteCourse=document.getElementById("noteCourse"),noteArea=document.getElementById("noteArea"),noteStatus=document.getElementById("noteStatus");
-const noteKey=id=>"rafeeq-note-v1-"+id;
-function loadNote(){noteArea.value=localStorage.getItem(noteKey(noteCourse.value))||"";noteStatus.textContent="محفوظ تلقائيًا"}
-function openNotebook(course){if(course&&courseNames[course])noteCourse.value=course;loadNote();nb.classList.add("open");shade.classList.add("open")}
-function closeNotebook(){nb.classList.remove("open");shade.classList.remove("open")}
-document.getElementById("notebookBtn").onclick=()=>openNotebook();
-document.getElementById("closeNotebook").onclick=closeNotebook; shade.onclick=closeNotebook; noteCourse.onchange=loadNote;
-let saveTimer; noteArea.addEventListener("input",()=>{noteStatus.textContent="جارٍ الحفظ…";clearTimeout(saveTimer);saveTimer=setTimeout(()=>{localStorage.setItem(noteKey(noteCourse.value),noteArea.value);noteStatus.textContent="تم الحفظ على هذا الجهاز ✓"},220)});
-document.getElementById("clearCurrentNote").onclick=()=>{if(confirm("مسح ملاحظات هذا المقرر؟")){localStorage.removeItem(noteKey(noteCourse.value));loadNote()}};
-document.getElementById("exportNotes").onclick=()=>{
- let txt="كشكول رفيق الدراسة\n\n";
- ["general",...Object.keys(courseNames)].forEach(id=>{const v=localStorage.getItem(noteKey(id));if(v&&v.trim())txt+=(id==="general"?"ملاحظات عامة":courseNames[id])+"\n"+"=".repeat(24)+"\n"+v.trim()+"\n\n"});
- const blob=new Blob([txt],{type:"text/plain;charset=utf-8"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="كشكول-رفيق-الدراسة.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
-};
+</script>
+<script src="year1-notebook.js?v=20261205"></script>
+<script>
+const openNotebook = initYearOneNotebook({
+  storagePrefix: "rafeeq-note-v1-",
+  downloadName: "كشكول-رفيق-الدراسة.txt",
+  currentCourse: () => document.querySelector(".course.active")?.id,
+  showCourse
+});
 
 // Study Companion assistant UI. Answering/search logic lives in qa-engine.js.
 </script>
@@ -600,6 +590,9 @@ document.getElementById("exportNotes").onclick=()=>{
 <link rel="stylesheet" href="../course-language/glossary.css?v=20261120">
 <script src="../course-language/glossary.js?v=20261120"></script>
 <script src="course-references.js?v=20261120"></script>
+<link rel="stylesheet" href="year1-questions.css?v=20261205">
+<script src="year1-question-stems.js?v=20261205"></script>
+<script src="year1-questions.js?v=20261205"></script>
 
 <script src="../student-learning-hub/data/assessment-weights.js?v=20261113-assessment-1"></script>
 <script src="course-assessment.js?v=20261113-assessment-1"></script>
