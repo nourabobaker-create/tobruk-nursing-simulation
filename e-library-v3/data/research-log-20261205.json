@@ -7977,6 +7977,15 @@
     "راجع نقص الكتب الجامعية المطابقة لمفردات السنة الأولى."
   ],
   "validation": {
-    "publication_status": "awaiting_public_verification"
+    "publication_status": "published",
+    "public_verification": {
+      "batch_commit": "2f3833c5b614f995e9eb5014a66a3b007ef22b9b",
+      "date": "2026-12-05",
+      "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "matched_files": 7,
+      "runtime_catalog_entries": 3830,
+      "primary_links_checked_successfully": 40,
+      "notes_ar": "طابقت الملفات العامة السبعة النسخ المعتمدة حرفيًا. تحققت صفحة البداية من استدعاء الدفعة الجديدة وظهر معرّف دليل إصابات الحبل الشوكي ومقطع التقرير بتاريخ 5 ديسمبر."
+    }
   }
 }
