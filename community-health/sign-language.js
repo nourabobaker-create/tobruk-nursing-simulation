@@ -50,7 +50,7 @@ const SignLanguageLessons = (() => {
   const vocabulary = [
     makeWords('greetings', ['التحية والأسئلة', 'Greetings and questions'], ['جرّب إشارة للتحية، ثم اختَر بطاقة مثل «شكرًا» أو «أين؟».', 'Try a greeting, then choose a card for “Thank you” or “Where?”'],
       [wordById.get('thank-you'), wordById.get('please'), ...speech]),
-    makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['جرّب إشارات الأسرة والطعام، ثم ابحث عن بطاقات الملابس في المجموعتين الأخيرتين.', 'Try the signs for family and food, then find the clothing cards in the last two sets.'],
+    makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['تدرّب على إشارات الأسرة والملابس والطعام. ابحث عن بطاقات الفاكهة في المجموعتين الرابعة والخامسة.', 'Practise signs for family, clothes and food. Look for the fruit cards in Sets 4 and 5.'],
       [...withArt(SignKidsHomeArt), wordById.get('water'), wordById.get('sleep')]),
     makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. ستجد بطاقات الرياضة في المجموعة الرابعة، وبطاقات المدرسة والصحّة في آخر مجموعتين.', 'Try a sign for how you feel or something you do during the day. Find sports cards in Set 4 and school and health cards in the last two sets.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد، ثم جرّبا بطاقات «يمين» و«يسار» وأماكن البيت في المجموعة الثالثة.', 'Show a friend something near or far, then try the right, left and home signs in Set 3.'],
@@ -238,6 +238,15 @@ const SignLanguageLessons = (() => {
       feedback: ['أحسنت! في «ماء» يمتدّ الإبهام وحده، وفي «يشرب» تكون اليد مقوّسة كالكوب ويتّجه السهم نحو الفم.', 'Well done! For “Water”, only the thumb sticks out. For “Drink”, the hand forms a cup shape and the arrow points towards the mouth.'],
     },
     {
+      id: 'fruit',
+      title: ['فاكهة في الاستراحة', 'Fruit at break time'],
+      prompt: ['اختار صديقك ثمرة برتقال لوجبة الاستراحة. أيّ رسم يمثّل «برتقال»؟', 'Your friend chose an orange for their snack. Which drawing shows “Orange” as a fruit?'],
+      choices: ['orange-colour', 'apple', 'orange-fruit'],
+      answer: 'orange-fruit',
+      retry: ['ابحث عن اليد الثابتة عند علامة ⊗ واليد الأخرى التي تتبع السهم إلى أسفل.', 'Look for one hand staying still at the ⊗ mark and the other following the arrow down.'],
+      feedback: ['أحسنت! لإشارة ثمرة «برتقال» تبقى اليسرى ثابتة وتتبع اليمنى السهم إلى أسفل. وإشارة اللون «برتقالي» تُؤدّى بيد واحدة قرب الخدّ.', 'Well done! For the fruit “Orange”, the left hand stays still and the right follows the arrow down. The colour “Orange” uses one hand beside the cheek.'],
+    },
+    {
       id: 'bench',
       title: ['المقعد القريب', 'The nearby bench'],
       prompt: ['وجدت مكانًا بجانبك لجلوس صديقك. أيّ رسم يمثّل «هنا»؟', 'There is a seat right beside you for your friend. Which drawing shows “Here”?'],
@@ -315,6 +324,7 @@ const SignLanguageLessons = (() => {
       'school-toilet': '<path d="M141 130V70h43v60z" fill="#c5dbf1" stroke="#486787" stroke-width="2.5"/><path d="M151 86h23v17h-23z" fill="#fff7d4" stroke="#486787" stroke-width="2"/><circle cx="175" cy="116" r="3" fill="#486787"/>',
       reading: '<path d="M126 85q19-7 35 2 16-9 35-2v36q-19-7-35 2-16-9-35-2z" fill="#fff7d4" stroke="#486787" stroke-width="2.5" stroke-linejoin="round"/><path d="M161 87v36m-28-26q10-3 21 2m14 0q12-5 21-2" fill="none" stroke="#486787" stroke-width="2" stroke-linecap="round"/>',
       snack: '<path d="M127 108h67v14h-67z" fill="#e5b78a"/><path d="M151 76h32l-5 31h-22z" fill="#fff" stroke="#486787" stroke-width="2"/><path d="M153 88q7 3 15 0t13 0l-3 18h-22z" fill="#76c3dd"/>',
+      fruit: '<path d="M126 110h73l-13 20h-47z" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><circle cx="162" cy="91" r="19" fill="#f4a64e" stroke="#9e542f" stroke-width="2.5"/><path d="M163 73q6-17 21-10-4 11-21 10z" fill="#6da471" stroke="#486e52" stroke-width="2"/>',
       bench: '<path d="M127 112h74v13h-74zM138 126v13m52-13v13M132 110V95h65v15" fill="#f3ba69" stroke="#946237" stroke-width="3"/>',
       sunny: '<path d="M140 103q0-25 24-25t24 25l-8 12h-34z" fill="#efa183" stroke="#663d50" stroke-width="2.5"/><ellipse cx="164" cy="111" rx="33" ry="8" fill="#ffd178" stroke="#663d50" stroke-width="2.5"/>',
       kite: '<path d="m257 27 24 22-22 30-21-32z" fill="#e58873" stroke="#694f5e" stroke-width="2"/><path d="m257 27 2 52m-21-32 43 2m-22 30q-3 12 7 15t10 12" fill="none" stroke="#694f5e" stroke-width="2"/>',

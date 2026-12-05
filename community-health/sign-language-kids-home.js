@@ -70,6 +70,21 @@ const SignKidsHomeArt = (() => {
     makeItem('hat', 'قبّعة', 'Hat', 73,
       'ارفع يدك اليمنى فوق رأسك. اجعل راحة اليد إلى أسفل، والأصابع متقاربة ومنحنية قليلًا فوق الرأس.',
       'Hold your right hand above the top of your head, palm down, with the fingers together and slightly curved over your head.'),
+    makeItem('dates', 'تمر', 'Dates', 61,
+      'قرّب قبضة يدك اليمنى من فمك واتبع السهم الدائري الصغير أمام شفتيك.',
+      'Bring your right fist near your mouth and follow the small circular arrow in front of your lips.'),
+    makeItem('banana', 'موز', 'Banana', 62,
+      'اجمع أطراف أصابع يدك اليسرى ووجّهها إلى أعلى، وأبقِ اليد ثابتة عند علامة ⊗. قرّب أصابع اليمنى من أطرافها ثم حرّك اليمنى إلى أسفل على القوس.',
+      'Bring your left fingertips together and point them up, keeping the hand still at the ⊗ mark. Bring the right fingertips to them, then move the right hand down along the curved arrow.'),
+    makeItem('lemon', 'ليمون', 'Lemon', 64,
+      'قوّس أصابع يدك اليمنى وقرّبها من جانب أنفك وفمك، كما في الرسم.',
+      'Curve the fingers of your right hand and bring them beside your nose and mouth, as shown.'),
+    makeItem('orange-fruit', 'برتقال', 'Orange (fruit)', 65,
+      'اجعل يدك اليسرى مفتوحة أمام صدرك وثبّتها عند علامة ⊗. ضع يدك اليمنى منحنية الأصابع أمامها، وحرّكها من النقطة إلى أسفل على القوس.',
+      'Keep your left hand open and still in front of your chest at the ⊗ mark. Hold your right hand in front of it with the fingers curved, then follow the arrow down from the dot.'),
+    makeItem('honey', 'عسل', 'Honey', 66,
+      'افتح كفّك اليسرى ووجّه راحتها إلى أعلى. مدّ إبهام اليمنى وخنصرها، وحرّك يدك اليمنى من فوق اليسرى إلى أعلى باتجاه السهم المتموّج.',
+      'Hold your left palm open and facing up. Extend your right thumb and little finger. Move your right hand up from above the left, following the wavy arrow.'),
   ];
 
   // Every path is an original drawing of a gesture seen in the cited reference.
@@ -143,6 +158,12 @@ const SignKidsHomeArt = (() => {
     return arrow(`M${x} ${fromY + 3}v${toY - fromY - 6}`, x, toY, 90, returnHead + ends);
   }
 
+  function stillHand(x, y) {
+    return `<g transform="translate(${x} ${y})" stroke="${ink}" stroke-width="2">
+      <circle r="8" fill="#fff2d8"/><path d="m-3.5-3.5 7 7m0-7-7 7"/>
+    </g>`;
+  }
+
   function temple(arc) {
     return `${front(164)}${arm(113, 151, 77, 141, 87, 82)}${hand('flatEdge', 88, 82, 74, 1, .81)}
       <circle cx="130" cy="64" r="4.6" fill="${motionColor}"/>${arc
@@ -210,6 +231,21 @@ const SignKidsHomeArt = (() => {
       ${arrow('M162 188v-47', 162, 142, -90)}<path d="M152 136h20" stroke="${motionColor}" stroke-width="3" stroke-linecap="round"/>`],
     hat: [() => `${front(165)}${arm(118, 149, 48, 59, 117, 22)}
       ${hand('curvedFlat', 117, 22, 99, 1, 1.03)}`],
+    dates: [() => `${profile(180)}${arm(133, 148, 84, 151, 103, 117)}
+      ${hand('fist', 103, 117, 45, 1, .83)}
+      ${arrow('M123 78a24 24 0 1 1-25 1', 98, 79, -47)}`],
+    banana: [() => `${front(154)}${arm(200, 148, 198, 197, 168, 182)}${hand('flatEdge', 168, 181, -12, -1, .77)}
+      ${arm(105, 144, 81, 115, 128, 125)}${hand('bite', 128, 124, 121, 1, .75)}
+      ${stillHand(173, 183)}${arrow('M143 146q-24 10-12 42', 131, 189, 72)}`],
+    lemon: [() => `${front(166)}${arm(119, 147, 75, 149, 115, 124)}
+      ${hand('round', 114, 123, 25, 1, .77)}`],
+    'orange-fruit': [() => `${front(151)}${arm(201, 150, 209, 194, 180, 167)}${hand('round', 181, 166, -9, -1, .86)}
+      ${arm(104, 147, 82, 194, 130, 166)}${hand('bite', 131, 165, -9, 1, .84)}
+      ${stillHand(184, 171)}${arrow('M126 136q-26-14-42 29', 84, 165, 110)}
+      <circle cx="126" cy="136" r="4" fill="${motionColor}"/>`],
+    honey: [() => `${front(157)}${arm(205, 148, 207, 193, 156, 180)}${hand('flatEdge', 156, 179, -88, -1, .89)}
+      ${arm(108, 146, 66, 163, 97, 132)}${hand('thumbLittle', 98, 131, 91, -1, .91)}
+      ${arrow('M149 174q-12-7-3-15t-1-14q-7-6 5-12', 150, 133, -43)}`],
   };
 
   function render(id, frameIndex) {
