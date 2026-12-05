@@ -22,6 +22,8 @@ const SignKidsMoreNumbers = (() => {
     ['eighteen', 18, 242, 'ثبّت يدك اليسرى مفتوحة على جانبها. مدّ الإبهام والسبابة والوسطى في اليمنى، ثم حرّك اليمنى إلى يمينك.', 'Keep your left hand open and edge-on. Extend your right thumb, index and middle fingers, then move your right hand towards your right.'],
     ['nineteen', 19, 242, 'ثبّت يدك اليسرى مفتوحة على جانبها. مدّ الإبهام والسبابة والوسطى والبنصر في اليمنى، ثم حرّك اليمنى إلى يمينك.', 'Keep your left hand open and edge-on. Extend your right thumb, index, middle and ring fingers, then move your right hand towards your right.'],
     ['twenty', 20, 242, 'افتح السبابة والوسطى في يمناك واثنِ بقية الأصابع. حرّك اليد في قوس إلى يمينك كما يوضح السهم.', 'Spread your right index and middle fingers and curl the others. Move your hand in an arc towards your right, following the arrow.'],
+    ['forty', 40, 242, 'افتح أربعة أصابع في يدك اليمنى مع إبقاء الإبهام مثنيًا. حرّك اليد في قوس إلى يمينك كما يوضّح السهم.', 'Spread four fingers on your right hand with the thumb folded. Move the hand in an arc to your right as shown by the arrow.'],
+    ['fifty', 50, 242, 'افتح أصابع يدك اليمنى الخمسة، بما فيها الإبهام. حرّك اليد في قوس إلى يمينك كما يوضّح السهم.', 'Spread all five fingers on your right hand, including the thumb. Move the hand in an arc to your right as shown by the arrow.'],
   ];
   const items = records.map(([id, value, sourcePage, ar, en]) => ({
     id, ar: String(value), en: String(value), group: 'numbers', sourcePage, describe: [ar, en],
@@ -132,9 +134,9 @@ const SignKidsMoreNumbers = (() => {
       <path d="M135 183v18" stroke="${movement}" stroke-width="3.5" stroke-linecap="round"/>`;
   }
 
-  function twenty() {
+  function tens(fingers, thumbOpen = false) {
     return `${sleeve('M176 207l15-26-27-30-24 13 10 43z')}
-      <g transform="translate(149 122) rotate(-47) scale(1.03)">${spreadHand(2, false, true)}</g>
+      <g transform="translate(149 122) rotate(-47) scale(1.03)">${spreadHand(fingers, thumbOpen, true)}</g>
       ${arrow('M175 167Q145 199 106 187Q85 181 70 167', 'M63 161l21 4-10 14z')}`;
   }
 
@@ -143,7 +145,8 @@ const SignKidsMoreNumbers = (() => {
     if (!item) return '';
     const value = Number(item.ar);
     const shapes = {
-      0: zero, 6: () => downHand(false), 8: () => downHand(true), 9: nine, 20: twenty,
+      0: zero, 6: () => downHand(false), 8: () => downHand(true), 9: nine,
+      20: () => tens(2), 40: () => tens(4), 50: () => tens(4, true),
     };
     const shape = shapes[value] ? shapes[value]() : value < 16 ? upAndBack(value) : moveRight(value - 16);
     return `<svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
