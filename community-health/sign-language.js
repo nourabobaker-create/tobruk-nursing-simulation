@@ -52,7 +52,7 @@ const SignLanguageLessons = (() => {
       [wordById.get('thank-you'), wordById.get('please'), ...speech]),
     makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['تدرّب على إشارات الأسرة والملابس والطعام. ابحث عن بطاقات الفاكهة في المجموعتين الرابعة والخامسة.', 'Practise signs for family, clothes and food. Look for the fruit cards in Sets 4 and 5.'],
       [...withArt(SignKidsHomeArt), wordById.get('water'), wordById.get('sleep')]),
-    makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. ستجد بطاقات الرياضة في المجموعة الرابعة، وبطاقات المدرسة والصحّة في آخر مجموعتين.', 'Try a sign for how you feel or something you do during the day. Find sports cards in Set 4 and school and health cards in the last two sets.'], daily),
+    makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. وابحث عن بطاقات الحيوانات في آخر مجموعتين.', 'Try a sign for how you feel or something you do during the day. Look for the animal cards in the last two sets.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد، ثم جرّبا بطاقات «يمين» و«يسار» وأماكن البيت في المجموعة الثالثة.', 'Show a friend something near or far, then try the right, left and home signs in Set 3.'],
       [wordById.get('here'), wordById.get('there'), ...community.filter(item => item.topic === 'place')]),
     makeWords('time', ['الوقت', 'Time'], ['اختر يومًا من التقويم، وابحث عن بطاقته. ثم جرّب إشارة «اليوم» أو «أمس» أو «غدًا».', 'Choose a day on the calendar and find its card. Then try the sign for “Today”, “Yesterday” or “Tomorrow”.'], community.filter(item => item.topic === 'time')),
@@ -279,6 +279,15 @@ const SignLanguageLessons = (() => {
     },
     { id: 'color', title: ['طائرة بلون جميل', 'A colourful kite'], prompt: ['طائرتكما لونها أحمر. أي رسم يعني «أحمر»؟', 'Your kite is red. Which drawing signs “red”?'], choices: ['green','red','yellow'], answer: 'red' },
     {
+      id: 'garden-cat',
+      title: ['قطّة في الحديقة', 'A cat in the garden'],
+      prompt: ['رأيت قطّة في الحديقة. أيّ رسم يمثّل كلمة «قطّة»؟', 'You see a cat in the garden. Which drawing shows “Cat”?'],
+      choices: ['dog', 'cat', 'bird'],
+      answer: 'cat',
+      retry: ['ابحث عن حلقة قرب الفم وسهم يشير إلى الجانب.', 'Look for the ring beside the mouth and the arrow pointing to the side.'],
+      feedback: ['أحسنت! في «قطّة» تتلامس السبّابة والإبهام، ثم تتبع اليد السهم إلى الجانب. في «عصفور» تبدو السبّابة والإبهام مثل منقار صغير.', 'Well done! For “Cat”, the index finger and thumb touch, then the hand follows the arrow to the side. For “Bird”, those two fingers look like a small beak.'],
+    },
+    {
       id: 'nurse-game',
       title: ['لعبة عيادة المدرسة', 'The school clinic game'],
       prompt: ['في لعبة عيادة المدرسة، سحب صديقك بطاقة كُتِب عليها «حمّى». أيّ رسم يمثّل هذه الكلمة؟', 'In a school clinic game, your friend draws a card that says “Fever”. Which drawing shows that sign?'],
@@ -333,6 +342,7 @@ const SignLanguageLessons = (() => {
       sunny: '<path d="M140 103q0-25 24-25t24 25l-8 12h-34z" fill="#efa183" stroke="#663d50" stroke-width="2.5"/><ellipse cx="164" cy="111" rx="33" ry="8" fill="#ffd178" stroke="#663d50" stroke-width="2.5"/>',
       kite: '<path d="m257 27 24 22-22 30-21-32z" fill="#e58873" stroke="#694f5e" stroke-width="2"/><path d="m257 27 2 52m-21-32 43 2m-22 30q-3 12 7 15t10 12" fill="none" stroke="#694f5e" stroke-width="2"/>',
       color: '<path d="m162 71 25 23-25 36-24-36z" fill="#d95e57" stroke="#71394b" stroke-width="2"/><path d="M162 71v60m-24-37h49m-25 36q17 0 25 12" fill="none" stroke="#823848" stroke-width="2"/>',
+      'garden-cat': '<path d="M144 106V83l13 10a17 17 0 0 1 14 0l13-10v23q0 17-20 17t-20-17z" fill="#f4b271" stroke="#774a36" stroke-width="2.5" stroke-linejoin="round"/><path d="M153 106h2m18 0h2m-11 5v3m-11 0-15 2m37-2 15 2" stroke="#774a36" stroke-width="2.5" stroke-linecap="round"/>',
       'nurse-game': '<rect x="139" y="78" width="47" height="49" rx="7" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><path d="M157 91h11v7h7v10h-7v7h-11v-7h-7V98h7z" fill="#487c70"/>',
       goodnight: '<path d="M168 29a17 17 0 1 0 8 32 17 17 0 0 1-8-32z" fill="#ffe085" stroke="#b08137" stroke-width="2"/><path d="M143 41v12m-6-6h12m44-13v10m-5-5h10" stroke="#eeb357" stroke-width="2.4" stroke-linecap="round"/>',
     };

@@ -38,6 +38,9 @@ const SignKidsDailyArt = (() => {
 
   // Each hand starts at its wrist and points right in local coordinates. Rotation and reflection set the pictured pose.
   const shape = {
+    ring: ['M0-9l10-6 15-11q4-3 6 0 2 3-1 6l-7 7 21-6q5-1 6 3 1 4-4 5l-16 4 25 1q5 0 5 4 0 4-5 4l-22-1 9 4q5-3 10 0 8 4 3 12-4 5-12 5-11 0-17-8L0 8z M39 10q0 4 5 4 5 0 7-3 0-4-5-4-5 0-7 3z', 'M17-8q5 3 8 6m-14 6q5 4 10 3'],
+    outerFingers: ['M0-9l12-5 12-6 20-7q5-2 7 2 1 3-4 6l-15 7q8 0 9 5 1 4-3 7l17 3q6 1 5 5-1 5-6 4l-23-3q3 4-1 8-7 4-17-1L0 8z', 'M17-9q4 4 10 2m-8 0q3 9 12 10m-17 3q6 4 10 3'],
+    beak: ['M0-9l11-6q8-6 16-5l21-1q6 0 6 4 0 4-5 4l-16 1-6 5q0 3 8 2l9-2q6-1 6 3 1 4-5 6l-15 3q1 5-6 8-10 3-17-4L0 8z', 'M12-9q6 1 10 5m-10 4q6 4 10 3'],
     flat: ['M0-8Q12-14 20-12l16-2q4 0 4 3 3 1 1 4 3 2 0 5 2 2 0 5l-17 2-6 5q-6 3-9-1L0 8z', 'M23-7l15-2m-15 7 16-2M22 3l13-1'],
     flatThumb: ['M0-8q10-5 20-5l20-2q5 0 5 4 0 3-4 4l-15 1 18-1q5 0 5 4t-5 4l-19 1 18-1q5 0 5 4 0 3-5 4l-18 1 12 0q5 0 5 4t-6 4l-16-1q0 8-6 11-4 2-6-2l2-9q-5 1-9-2L0 8z', 'M25-8l12-1m-12 7 15-1m-14 7 13-1m-23 9q-2-6 2-10'],
     point: ['M0-8l9-4 10 1 19-3q5 0 5 3 0 4-5 5l-14 3q8 0 5 6 4 4 0 7-6 6-16 2L0 8z', 'M18 0q4 5 9 4m-12 1q4 4 9 4'],
@@ -174,6 +177,20 @@ const SignKidsDailyArt = (() => {
       ${hand('flatThumb', 168, 178, -37, true)}`,
     fever: () => `${person(167)}${arms('120 144', '65 105', '117 68')}
       ${hand('flatThumb', 117, 68, -11, false, true)}`,
+    cat: () => `${person(172)}${arms('124 145', '80 166', '95 123')}
+      ${hand('ring', 95, 123, -61, false, true)}
+      ${arrow('M159 105h-41', [[118,105,180]])}`,
+    dog: () => `${person(179, 'left')}${arms('135 145', '70 193', '94 119')}
+      ${hand('outerFingers', 94, 119, -91, true, true)}`,
+    fish: () => `${person(183, 'left')}${arms('141 144', '102 167', '105 152')}
+      ${arms('221 148', '216 194', '157 173')}${hand('flat', 157, 173, 197, true)}
+      ${hand('flatThumb', 105, 152, 183, false, true)}
+      ${arrow('M130 115q-10-9-20 0t-20 0-20 0', [[70,115,185]])}`,
+    bird: () => `${person(166, 'left')}${arms('124 145', '83 169', '109 136')}
+      ${hand('beak', 109, 136, -95, true)}`,
+    turtle: () => `${person()}${arms('195 146', '213 168', '151 149')}${arms('105 145', '82 164', '147 155')}
+      <path d="M151 154q-13 2-18 11l-6 11-9 3q-5 3-2 7 2 4 8 1l10-3q5 11 16 14l14-14-4-28z" fill="${palette.skin}" stroke="${palette.outline}" stroke-width="2.6" stroke-linejoin="round"/>
+      ${hand('flatThumb', 147, 155, 87, true)}`,
   };
 
   const entries = [
@@ -211,6 +228,11 @@ const SignKidsDailyArt = (() => {
     ['heart', 'health', 'قلب', 'Heart', 105, 'ضع يدك اليمنى على الجهة اليسرى من صدرك، مع ثني أصابعك قليلًا كما في الرسم.', 'Place your right hand on the left side of your chest, with the fingers slightly curved as shown.'],
     ['muscle', 'health', 'عضلة', 'Muscle', 106, 'اثنِ مرفقك الأيسر وارفع قبضتك اليسرى. ضع راحة يدك اليمنى على الجزء العلوي من ذراعك اليسرى.', 'Bend your left elbow and raise your left fist. Place your right palm against your left upper arm.'],
     ['fever', 'health', 'حمّى', 'Fever', 110, 'ضع يدك اليمنى مفتوحة أمام جبهتك. وجّه راحة اليد نحو من أمامك وأبقِ الأصابع متقاربة.', 'Hold your open right hand across your forehead. Face the palm towards your partner and keep the fingers together.'],
+    ['cat', 'animals', 'قطّة', 'Cat', 131, 'المس طرف السبّابة بطرف الإبهام في يدك اليمنى لتصنع حلقة قرب فمك. فرّق بين الأصابع الباقية، وحرّك يدك إلى يمينك كما يبيّن السهم.', 'Touch your right index fingertip to your thumb to make a ring beside your mouth. Spread the other fingers and move the hand to your right along the arrow.'],
+    ['dog', 'animals', 'كلب', 'Dog', 136, 'ارفع سبّابة يدك اليمنى وخنصرها بجانب وجهك. اثنِ الوسطى والبنصر تحت الإبهام كما في الرسم.', 'Raise the index and little fingers of your right hand beside your face. Fold your middle and ring fingers under your thumb as shown.'],
+    ['fish', 'animals', 'سمك', 'Fish', 135, 'ضع يديك أمام صدرك بحيث تكون اليمنى أمام اليسرى والأصابع متقاربة. حرّك اليمنى إلى الأمام بحركة متموّجة كما يبيّن السهم.', 'Hold your hands in front of your chest with the right hand ahead of the left, fingers together. Move your right hand forward along the wavy arrow.'],
+    ['bird', 'animals', 'عصفور', 'Bird', 136, 'قرّب يدك اليمنى من فمك. وجّه السبّابة والإبهام إلى أعلى وأمامك مثل منقار صغير.', 'Bring your right hand near your mouth. Point your index finger and thumb forwards and up like a small beak.'],
+    ['turtle', 'animals', 'سلحفاة', 'Turtle', 136, 'ضع اليمنى فوق اليسرى أمامك والراحتان إلى أسفل. اجعل الأصابع متقاربة والإبهامين بارزين على الجانبين كما في الرسم.', 'Place your right hand on top of your left in front of you, with both palms down. Keep the fingers together and let the thumbs stick out at the sides as shown.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
