@@ -23,3 +23,6 @@ Core pages use only these local files, without external libraries, fonts or imag
 
 ## Content rights
 Original educational text, schematic illustrations and original teaching forms are shared under CC BY-NC-SA 4.0. References and official external tools keep their respective rights and conditions. Citation is not endorsement. Preserve Faculty of Nursing, Tobruk University attribution. Do not remove the educational/review status.
+
+## Release notes
+- 2026-12-06 · 0.3.1 · Added `chart-daily-weight`, an original fictional adult daily weight record with bilingual field explanations and a worked comparison of morning and afternoon readings. Source: American Heart Association, *Physical Changes to Report for Heart Failure*. Uses the existing atlas chart illustration and educational review status.
