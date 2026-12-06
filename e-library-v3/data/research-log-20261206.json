@@ -8819,7 +8819,119 @@
     "توسيع مصادر المحاكاة والتوثيق السريري في فهارس جامعية جديدة."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "curriculum_mapping": "partial course support; existing modules and matches retained"
+    "publication_status": "published",
+    "curriculum_mapping": "partial course support; existing modules and matches retained",
+    "public_verification": {
+      "batch_commit": "6d242cea51a0e82ca7e346bcaf877d743c907c7d",
+      "pages_run_id": 47657836966,
+      "checked_at": "2026-12-06",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "checks": [
+        "GitHub Pages deployment succeeded",
+        "All seven public batch files matched the prepared batch byte-for-byte",
+        "Public HTML loads resources-44.js, which contains 40 new distinct records and reports the new catalog totals",
+        "Rendered public catalog showed 3870 entries and the WHO nursing/midwifery curriculum assessment tool in search results"
+      ]
+    }
+  },
+  "post_selection_screening": {
+    "note_ar": "استُكمل التحقق من هؤلاء المرشحين بعد تثبيت الدفعة. تُستعمل النتائج عند بدء الجولة التالية ولا تدخل في إحصاء الدفعة المنشورة.",
+    "candidates": [
+      {
+        "id": "bch-pediatric-transplant-family-care-education-ar-2024",
+        "title": "الاعتناء بطفلك بعد عملية الزراعة",
+        "url": "https://www.childrenshospital.org/sites/default/files/2024-09/transplant-center-caregiver-class-arabic.pdf#page=1",
+        "status": "accepted",
+        "full_text_opened": true,
+        "reason": "فُتح ملف PDF الكامل لمركز زراعة الأعضاء للأطفال عبر الفهرسة، وفُحصت شرائح إعادة الشرح ومسؤوليات الأسرة وملفات متابعة تناول السوائل وتعليمات الاتصال. سنة الإتاحة من مسار ملف الناشر، ولم يظهر تاريخ إصدار مطبوع أو ترخيص مفتوح."
+      },
+      {
+        "id": "nmc-adult-nursing-osce-marking-criteria-2026",
+        "title": "Test of Competence: Marking Criteria — Adult Nursing",
+        "url": "https://www.nmc.org.uk/contentassets/01447f02aa1d4a4581bcc66360450d0c/rn1-adult-nursing-marking-criteria.pdf",
+        "status": "duplicate",
+        "full_text_opened": true,
+        "reason": "فُتح PDF الرسمي الكامل في 71 صفحة، وطابقت معايير محطات OSCE وإصدار يناير 2026 السجل الحالي نفسه."
+      },
+      {
+        "id": "tmu-ippa-physical-examination-techniques-2021",
+        "title": "Physical Examination Techniques: A Nurse’s Guide",
+        "url": "https://pressbooks.library.torontomu.ca/ippa/",
+        "status": "duplicate",
+        "full_text_opened": true,
+        "reason": "فُتحت فصول المعاينة والمقدمة. يحيل الناشر صراحةً إلى الفصول المحدّثة في كتاب التقييم الصحي الكامل المسجل tmu-health-assessment-2024، لذا لم يُحسب إصدار أقدم وفصول متداخلة."
+      },
+      {
+        "id": "sidra-ar-health-literacy-workshop-2026",
+        "title": "ورشة عمل تعليم التثقيف الصحي",
+        "url": "https://www.sidra.org/ar/events/health-literacy-education-workshop-nov-2026/",
+        "status": "excluded",
+        "full_text_opened": false,
+        "reason": "صفحة فعالية تعلن برنامج ورشة إعادة الشرح، ولا تتضمن دليل النشاط أو محتواه التعليمي الكامل."
+      },
+      {
+        "id": "ehc-gi-nursing-guide-ar-2025",
+        "title": "دليل الرعايه التمريضية لمرضي الجهاز الهضمي",
+        "url": "https://lms.ehc.gov.eg/lms/mod/book/tool/print/index.php?id=428",
+        "status": "deferred",
+        "full_text_opened": false,
+        "reason": "فُتحت صفحة الناشر ثُم ظهرت شاشة دخول عند طلب الفصل. توفر مقتطفات PDF مفهرسة، لكن الفتح المستقل للنص الكامل فشل؛ يُبحث عن توزيع رسمي مجاني."
+      }
+    ],
+    "sources_for_followup": [
+      {
+        "language": "ar",
+        "level": "clinical",
+        "access": "free",
+        "access_note_ar": "قراءة مجانية عبر الرابط الرسمي؛ تحققت إتاحة النص الكامل. أُدرجت الروابط دون رفع نسخة.",
+        "license": "Free official full text; open redistribution licence unverified.",
+        "verified_at": "2026-12-06",
+        "verification": "full_text_checked",
+        "coverage_reviewed_at": "2026-12-06",
+        "study_type_ar": "",
+        "certificate_ar": "",
+        "doi": "",
+        "isbn": "",
+        "edition": "2024 upload; date not printed in the PDF",
+        "download_url": "https://www.childrenshospital.org/sites/default/files/2024-09/transplant-center-caregiver-class-arabic.pdf",
+        "alternate_urls": [
+          "https://www.childrenshospital.org/sites/default/files/2024-09/transplant-center-caregiver-class.pdf#page=1"
+        ],
+        "edition_note_ar": "",
+        "source_collection": "dec06_f_educational_practice",
+        "id": "bch-pediatric-transplant-family-care-education-ar-2024",
+        "title_original": "الاعتناء بطفلك بعد عملية الزراعة",
+        "title_ar": "الاعتناء بطفلك بعد عملية الزراعة",
+        "url": "https://www.childrenshospital.org/sites/default/files/2024-09/transplant-center-caregiver-class-arabic.pdf#page=1",
+        "evidence_url": "https://www.childrenshospital.org/sites/default/files/2024-09/transplant-center-caregiver-class-arabic.pdf#page=5",
+        "provider": "Boston Children’s Hospital, Pediatric Transplant Center",
+        "authors": "Boston Children’s Hospital, Pediatric Transplant Center",
+        "year": 2024,
+        "type": "guide",
+        "topics": [
+          "تثقيف الأسرة",
+          "إعادة الشرح",
+          "الخروج من المستشفى",
+          "مراقبة الأدوية والسوائل"
+        ],
+        "description_ar": "مواد تعليمية عربية للأسر عن الرعاية المنزلية بعد زراعة عضو لدى الطفل. تبدأ بطريقة إعادة الشرح، وتشتمل على متابعة الأدوية والسوائل وتسجيل الملاحظات والتواصل عند تغير الحالة.",
+        "description_en": "Arabic caregiver teaching materials for home care after pediatric transplantation, with teach-back, medicines and fluids monitoring, sample records and guidance on when to contact the care team.",
+        "coverage_note_ar": "مثال عربي لتدريب الممرض على شرح تعليمات الخروج والتحقق من الفهم بطريقة إعادة الشرح والتواصل مع أسرة طفل. أرقام الاتصال وتعليمات زراعة العضو خاصة بالمركز وتعليمات فريق الطفل المختص.",
+        "coverage_note_en": "Supports rehearsal of Arabic discharge education and teach-back with a child’s family. Contact details and transplant-care procedures are specific to this centre and the child’s clinical team.",
+        "review_note_ar": "فُتح ملف PDF الكامل لمركز زراعة الأعضاء للأطفال عبر الفهرسة، وفُحصت شرائح إعادة الشرح ومسؤوليات الأسرة وملفات متابعة تناول السوائل وتعليمات الاتصال. سنة الإتاحة من مسار ملف الناشر، ولم يظهر تاريخ إصدار مطبوع أو ترخيص مفتوح.",
+        "course_ids": [
+          "CRS-027",
+          "CRS-030",
+          "CRS-032",
+          "CRS-046"
+        ],
+        "reviewed_module_ids": [
+          "CRS-027-M11",
+          "CRS-030-M01",
+          "CRS-032-M12",
+          "CRS-046-M12"
+        ]
+      }
+    ]
   }
 }
