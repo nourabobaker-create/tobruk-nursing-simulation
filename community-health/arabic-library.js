@@ -2009,6 +2009,22 @@ window.CommunityArabicLibrary=[
     "age": "للأسر ومقدمي الرعاية وكبار السن",
     "level": "صحيفة معلومات عملية",
     "tip": "اقرؤوا قسم الأعراض ثم تدربوا على ملاحظة التنفس والرضاعة واليقظة؛ لا تنتظروا الحمى عند ظهور صعوبة التنفس."
+  },
+  {
+    "id": "polio-who-ar",
+    "title": "شلل الأطفال: أسئلة وأجوبة للأسرة",
+    "url": "https://www.who.int/ar/news-room/questions-and-answers/item/poliomyelitis",
+    "publisher": "منظمة الصحة العالمية",
+    "language": "العربية",
+    "checked": "2026-12-06",
+    "category": "عدوى ووقاية",
+    "description": "شرح عربي للوقاية من شلل الأطفال والفرق بين اللقاح الفموي واللقاح المعطّل ومعنى الفيروس الدائر المشتق من اللقاح.",
+    "topic": "vaccines",
+    "audiences": ["public", "teacher"],
+    "kind": "article",
+    "age": "للأسر ومقدمي الرعاية والمعلمين",
+    "level": "أسئلة وأجوبة عملية",
+    "tip": "راجعوا بطاقة التطعيم مع مركز رسمي، واتبعوا جدول ليبيا وإعلانات المركز الوطني؛ لا تضيفوا جرعة أو تغيروا نوع اللقاح اعتمادًا على خبر عام."
   }
 ];
 
@@ -2050,5 +2066,10 @@ window.CommunityLibraryUpdatesEnglish = {
   "صحيفة عربية تشرح انتقال RSV وأعراضه لدى الرضع وكبار السن والرعاية الداعمة ووسائل الوقاية من المرض الشديد.": "An Arabic fact sheet explaining how RSV spreads, its symptoms in babies and older adults, supportive care and prevention of severe illness.",
   "للأسر ومقدمي الرعاية وكبار السن": "For families, caregivers and older adults",
   "صحيفة معلومات عملية": "Practical fact sheet",
-  "اقرؤوا قسم الأعراض ثم تدربوا على ملاحظة التنفس والرضاعة واليقظة؛ لا تنتظروا الحمى عند ظهور صعوبة التنفس.": "Read the symptoms section, then practise watching breathing, feeding and alertness. Do not wait for fever when breathing becomes difficult."
+  "اقرؤوا قسم الأعراض ثم تدربوا على ملاحظة التنفس والرضاعة واليقظة؛ لا تنتظروا الحمى عند ظهور صعوبة التنفس.": "Read the symptoms section, then practise watching breathing, feeding and alertness. Do not wait for fever when breathing becomes difficult.",
+  "شلل الأطفال: أسئلة وأجوبة للأسرة": "Polio: questions and answers for families",
+  "شرح عربي للوقاية من شلل الأطفال والفرق بين اللقاح الفموي واللقاح المعطّل ومعنى الفيروس الدائر المشتق من اللقاح.": "An Arabic explanation of polio prevention, the difference between oral and inactivated vaccines, and circulating vaccine-derived poliovirus.",
+  "للأسر ومقدمي الرعاية والمعلمين": "For families, caregivers and teachers",
+  "أسئلة وأجوبة عملية": "Practical questions and answers",
+  "راجعوا بطاقة التطعيم مع مركز رسمي، واتبعوا جدول ليبيا وإعلانات المركز الوطني؛ لا تضيفوا جرعة أو تغيروا نوع اللقاح اعتمادًا على خبر عام.": "Review the vaccination card with an official centre and follow Libya's schedule and NCDC announcements. Do not add a dose or change vaccine type based on a general news report."
 };

@@ -1,6 +1,13 @@
 # تمريض من أجل المجتمع
 
-Faculty of Nursing, Tobruk University — community health education prototype, release 0.20.0, updated 25 November 2026. The initiative has its own Google Form embedded in a contextual in-app dialog; the earlier portal-form handoff has been removed.
+Faculty of Nursing, Tobruk University — community health education prototype, release 0.21.0, updated 6 December 2026. The initiative has its own Google Form embedded in a contextual in-app dialog; the earlier portal-form handoff has been removed.
+
+## Release 0.21.0 — contextualized polio surveillance update
+
+- Added a bilingual dated update on WHO's 20 November 2026 report of a cVDPV2 environmental detection in Libya. The wording explicitly states that the report lists no human case for Libya, names no city and does not establish a case in Tobruk.
+- Placed the 2026 environmental finding beside the Libyan NCDC's 3 November announcement about acceptance of the 2025 annual certification report, so surveillance dates are not collapsed into a false contradiction or a local outbreak claim.
+- The practical action is limited to checking the child's vaccination record, asking an official vaccination centre about missed routine doses and following authorized NCDC campaign notices. The site does not infer an extra dose, campaign, phone number or service availability.
+- Added WHO's Arabic polio questions-and-answers page to the practical library after reading it and checking that the link was live. The update and resource remain awaiting documented faculty review.
 
 ## Release 0.20.0 — A greeting in accessible formats
 

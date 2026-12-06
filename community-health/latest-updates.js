@@ -1,12 +1,41 @@
 /* Selected official developments; source publication dates are separate from the date checked.
    This is a dated educational snapshot, not a live feed or a Libyan vaccination schedule. */
 window.CommunityLatestUpdates = {
-  checked: '2026-10-18',
+  checked: '2026-12-06',
   title: 'مستجدات صحية مبسطة',
   titleEn: 'Health updates, simply explained',
   intro: 'ما الجديد فعلًا؟ مستجدات مختارة من المصادر الرسمية، مع توضيح ما تعنيه لك. تاريخ الخبر يختلف عن تاريخ تحققنا من المصدر؛ لا تعني التوصية العالمية توفر الخدمة محليًا أو تغيير جدول التطعيم الليبي.',
   introEn: 'What has actually changed? Selected developments from official sources, with their practical meaning. The publication date is separate from our source-check date. Global guidance does not establish local availability or replace Libya’s vaccination schedule.',
   items: [
+    {
+      id: 'polio-environment-libya-2026',
+      topic: 'vaccines',
+      relatedTopics: ['communicable-diseases'],
+      category: 'prevention',
+      title: 'شلل الأطفال في ليبيا: رصد بيئي لا يعني حالة بشرية',
+      titleEn: 'Polio in Libya: an environmental detection is not a human case',
+      summary: 'ذكرت منظمة الصحة العالمية في 20 نوفمبر 2026 أن فيروس شلل الأطفال الدائر المشتق من اللقاح من النمط 2 كُشف في عينة بيئية بليبيا خلال 2026، مع عدم الإبلاغ عن حالة بشرية في ليبيا في ذلك التقرير. لا يحدد التقرير مدينة أو يثبت حالة في طبرق.',
+      summaryEn: 'On 20 November 2026, WHO reported that circulating vaccine-derived poliovirus type 2 had been detected in an environmental sample in Libya during 2026, with no human case reported for Libya in that report. The report does not name a city or establish a case in Tobruk.',
+      changes: [
+        'الرصد البيئي إنذار مبكر يبحث عن الفيروس في البيئة؛ لا يعني أن شخصًا بعينه شُخّص بالمرض.',
+        'إعلان المركز الوطني في 3 نوفمبر 2026 تناول قبول تقرير ليبيا السنوي لعام 2025 ضمن مسار الإشهاد. أما سجل WHO المنشور في 20 نوفمبر فيعرض رصدًا بيئيًا خلال 2026؛ لذلك نعرض التاريخين ولا نحوّل أيًّا منهما إلى ادعاء عن حالة محلية.',
+        'الفيروس المشتق من اللقاح ظاهرة نادرة قد تظهر بعد دوران طويل لفيروس لقاح فموي ضعيف في مجتمع منخفض التمنيع؛ الحماية العملية هي اكتمال التطعيم وارتفاع التغطية، لا تجنب اللقاح.'
+      ],
+      changesEn: [
+        'Environmental surveillance is an early-warning system that looks for virus in the environment; it does not mean a named person has been diagnosed.',
+        'The Libyan NCDC announcement on 3 November 2026 concerned acceptance of Libya’s 2025 annual certification report. WHO’s record published on 20 November describes an environmental detection during 2026; both dates are shown without turning either into a claim about a local case.',
+        'Vaccine-derived virus is a rare phenomenon that can emerge after prolonged circulation of weakened oral-vaccine virus in an under-immunized community. The practical protection is complete vaccination and high coverage, not avoiding vaccination.'
+      ],
+      action: 'راجع بطاقة تطعيم الطفل واسأل مركز التطعيم الرسمي عن الجرعات الروتينية الناقصة، واتبع إعلانات المركز الوطني لأي حملة معتمدة. لا تعطِ جرعة إضافية من نفسك بناءً على الخبر وحده. اطلب تقييمًا عاجلًا عند ضعف مفاجئ أو رخاوة في طرف.',
+      actionEn: 'Check your child’s vaccination card and ask an official vaccination centre about missed routine doses. Follow NCDC announcements for any authorized campaign. Do not arrange an extra dose based on this report alone. Seek urgent assessment for sudden weakness or a floppy limb.',
+      sourceDate: '2026-11-20',
+      checked: '2026-12-06',
+      sources: [
+        {title: 'WHO — السجل الوبائي الأسبوعي 101(46)، 20 نوفمبر 2026', titleEn: 'WHO — Weekly Epidemiological Record 101(46), 20 November 2026', url: 'https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-46/'},
+        {title: 'المركز الوطني لمكافحة الأمراض — قبول تقرير ليبيا السنوي لعام 2025، 3 نوفمبر 2026', titleEn: 'Libyan NCDC — Acceptance of Libya’s 2025 annual report, 3 November 2026', url: 'https://ncdc.org.ly/Ar/3_11_2026/'},
+        {title: 'WHO بالعربية — شلل الأطفال: الوقاية واللقاحات، 8 أبريل 2025', titleEn: 'WHO in Arabic — Polio prevention and vaccines, 8 April 2025', url: 'https://www.who.int/ar/news-room/questions-and-answers/item/poliomyelitis'}
+      ]
+    },
     {
       id: 'rsv-maternal-2026',
       topic: 'vaccines',
