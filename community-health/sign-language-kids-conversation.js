@@ -13,11 +13,11 @@ const SignKidsConversationArt = (() => {
       'قرّب يديك أمام خصرك وبينهما فراغ، والأصابع منحنية كأنك تمسك شيئًا. ادفع اليدين معًا قليلًا إلى الأمام.',
       'Hold your hands apart in front of your waist, fingers curved as if holding something. Move both hands a little forward together.'],
     ['me', 'أنا', 'I / me', 208,
-      'مدّ سبابة يدك اليمنى واجعلها تشير إلى منتصف صدرك. اثنِ الأصابع الأخرى.',
-      'Extend your right index finger, pointing it at the middle of your own chest. Curl the other fingers.'],
+      'اثنِ أصابع اليمنى واترك السبّابة ممدودة. اتّبع السهم نحو منتصف صدرك.',
+      'Curl the fingers of your right hand and leave your index finger extended. Follow the arrow towards the middle of your chest.'],
     ['you', 'أنتَ', 'You (masculine)', 208,
-      'مدّ ذراعك اليمنى قليلًا إلى الأمام. أشِر بسبابتك نحو الشخص الذي تخاطبه واثنِ بقية الأصابع.',
-      'Extend your right arm a little in front of you. Point with your index finger towards the person you are addressing and curl the other fingers.'],
+      'اثنِ أصابع اليمنى واترك السبّابة ممدودة. اتّبع السهم إلى الأمام نحو الشخص الذي تخاطبه.',
+      'Curl the fingers of your right hand and leave your index finger extended. Follow the arrow forward towards the person you are addressing.'],
     ['we', 'نحن', 'We', 208,
       'باعد بين سبابتك اليمنى وإبهامك واثنِ بقية الأصابع. ابدأ من يمين صدرك، ومرّر يدك في قوس يهبط في الوسط ويرتفع نحو يسارك.',
       'Keep your right index finger and thumb apart and curl the other fingers. From the right side of your chest sweep your hand down in an arc, then up towards your left.'],
@@ -28,8 +28,11 @@ const SignKidsConversationArt = (() => {
       'في اللقطة الأولى، أشِر بسبابة اليمنى إلى معصمك الأيسر. في اللقطة الثانية، ارفع اليمنى وراحتها إلى الأمام وأصابعها متباعدة، واتبع السهم المقوّس.',
       'In the first panel, point your right index finger at your left wrist. In the second panel, lift your right hand with its palm forward and fingers spread, then follow the curved arrow.'],
     ['no', 'لا', 'No', 215,
-      'وجّه كفك اليمنى إلى الأمام. ارفع السبابة والخنصر واثنِ الوسطى والبنصر والإبهام، ثم حرّك اليد مسافة قصيرة نحو يمينك.',
-      'Face your right palm forward. Raise the index and little fingers, fold the middle and ring fingers and thumb, then move the hand a short way to your right.'],
+      'وجّه راحة اليمنى إلى الأمام وارفع السبّابة والخنصر. حرّك اليد نحو يمينك على السهم القصير بين الخطّين.',
+      'Face your right palm forward and raise your index and little fingers. Move the hand to your right along the short arrow between the two lines.'],
+    ['what', 'ماذا؟', 'What?', 214,
+      'في اللقطة الأولى، ارفع خنصر اليمنى واثنِ بقية الأصابع. في اللقطة الثانية، افتح الأصابع ووجّه راحة اليد إلى الأمام، واتّبع القوس المتقطّع.',
+      'In the first panel, raise your right little finger and curl the other fingers. In the second, open your fingers with the palm facing forward and follow the dashed arc.'],
   ].map(([id, ar, en, page, arDescription, enDescription]) => ({
     id, group: 'conversation', ar, en, page, describe: [arDescription, enDescription],
   }));
@@ -73,6 +76,7 @@ const SignKidsConversationArt = (() => {
     arcPoint: 'M-10 4v-8q-7-6-7-15l1-9q0-5 5-7 4-5 11-3 4-4 9-2l1-16q0-6 5-6 4 0 4 6l-1 28 7-7q4-4 7-1 3 3 0 7l-8 11q-3 10-13 15v7z',
     bent: 'M-10 3V-7q-6-7-6-16v-6q0-5 4-6 4 0 5 4v-9q0-5 5-5 4 0 5 5v-4q0-5 4-5 5 0 5 5v5q1-3 5-2 4 1 4 5l-1 11q5-3 8 0 3 3-1 7l-9 7-6 6v9z',
     horns: 'M-10 5v-9q-6-8-8-18l-5-18q-1-5 3-7 5-1 6 4l5 16q2-7 7-7 3-4 8-3 3-3 6-3l1-14q0-5 5-5 5 0 5 5l-1 31q0 14-9 21v7Z',
+    little: 'M-9 5v-10q-7-7-9-17l-3-22q-1-5 4-6 5-1 6 4l4 18q3-6 8-5 3-4 8-2 4-3 10 1 5 3 4 10l-1 7q1 9-9 14v8z',
   };
   const palmLines = {
     flat: 'M-6-13q9-7 17-4m-11 6q8-2 10-7',
@@ -82,6 +86,7 @@ const SignKidsConversationArt = (() => {
     arcPoint: 'M-9-29v8m6-12v9m6-10v8m0 12q8-6 18-8',
     bent: 'M-9-30l1 9m6-15 1 11m6-16 1 12m6-12v11m-6 12q8 0 11-4',
     horns: 'M-6-27q6 0 5 7m5-11q6 0 5 8m-13 8q10-1 15-7',
+    little: 'M-6-27q5 0 5 8m4-13q5 0 6 7m5-8q4 2 4 7m-14 13q-7-4-9-1',
   };
 
   function hand(kind, x, y, angle = 0, scale = 1, mirror = false, palm = true) {
@@ -136,7 +141,11 @@ const SignKidsConversationArt = (() => {
       spreadPalmQuestion,
     ],
     no: () => `${child(178, 79)}${sleeve('M136 142Q91 184 81 141')}${hand('horns', 80, 143, -5, 1.08)}
-      ${arrow('M108 72H56', [[56, 72, 180]])}`,
+      ${arrow('M108 72H56m0-7v14m52-14v14', [[56, 72, 180]])}`,
+    what: [
+      () => `${child(103, 80, .78)}${sleeve('M77 125Q58 167 39 145', 19)}${hand('little', 40, 145, 5, .83)}`,
+      spreadPalmQuestion,
+    ],
   };
 
   function render(id) {

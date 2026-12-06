@@ -131,6 +131,8 @@ const SignLanguageLessons = (() => {
           correct: 'أحسنت! في «رمادي» يتحرّك الخنصر وحده وتبقى اليد ثابتة. في «بني» تتحرّك اليد بين الخطّين.',
         },
       },
+      greetingsPracticeTitle: 'من أين يبدأ السؤال؟',
+      greetingsPractice: 'افتح بطاقة «ماذا؟» في المجموعة الثالثة. ابحث عن الخنصر المرفوع في اللقطة الأولى. قارنها ببداية «أين؟» عند راحة اليد و«متى؟» عند المعصم. غطِّ اللقطة الثانية وجرّب تمييز السؤال من بدايته.',
       placesPracticeTitle: 'لعبتان ومسافتان',
       placesPractice: 'ضع لعبة بجانبك وأخرى أبعد. اختَر «قريب» للأولى و«بعيد» للثانية، وقارن طول السهم في الرسمين. ثم دلّ صديقك على كل لعبة بإشارة «هنا» أو «هناك». بدّل موضعي اللعبتين وجرّب من جديد.',
       dailyPracticeTitle: 'صندوق الألعاب',
@@ -196,6 +198,8 @@ const SignLanguageLessons = (() => {
           correct: 'Well done! For “Grey”, only the little finger moves and the hand stays still. For “Brown”, the hand moves between the two lines.',
         },
       },
+      greetingsPracticeTitle: 'How does the question start?',
+      greetingsPractice: 'Open “What?” in Set 3. Find the raised little finger in the first panel. Compare it with “Where?”, which starts at the palm, and “When?”, which starts at the wrist. Cover the second panel and try to recognise each question from its first panel.',
       placesPracticeTitle: 'Two toys, two distances',
       placesPractice: 'Put one toy beside you and another farther away. Choose “Near” for the first and “Far” for the second. Compare the lengths of the arrows. Then show your partner where each toy is by signing “Here” or “There”. Swap the toys and try again.',
       dailyPracticeTitle: 'The toy box',
@@ -430,6 +434,7 @@ const SignLanguageLessons = (() => {
     const language = english ? 1 : 0;
     const after = unit.kind === 'words' ? vocabulary[vocabulary.indexOf(unit) + 1] : units[units.indexOf(unit) + 1];
     const practice = {
+      greetings: [text.greetingsPracticeTitle, text.greetingsPractice],
       places: [text.placesPracticeTitle, text.placesPractice],
       daily: [text.dailyPracticeTitle, text.dailyPractice],
       numbers: [text.numberPracticeTitle, text.numberPractice],
