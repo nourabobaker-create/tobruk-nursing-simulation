@@ -26,3 +26,4 @@ Original educational text, schematic illustrations and original teaching forms a
 
 ## Release notes
 - 2026-12-06 · 0.3.1 · Added `chart-daily-weight`, an original fictional adult daily weight record with bilingual field explanations and a worked comparison of morning and afternoon readings. Source: American Heart Association, *Physical Changes to Report for Heart Failure*. Uses the existing atlas chart illustration and educational review status.
+- 2026-12-07 · 0.3.2 · Added `peak-flow-meter` in Medical devices, with an original Faculty schematic under the atlas CC BY-NC-SA 4.0 licence, a fictional three-reading example, and a link to the inhaler card. Clinical reference: NHS, *Peak flow test*. No third-party artwork used.
