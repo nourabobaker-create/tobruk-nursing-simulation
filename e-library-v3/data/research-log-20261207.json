@@ -9830,8 +9830,20 @@
     "مواصلة البحث عن أدوات تدقيق ترشيد المضادات ودراسات تقييم التدخلات في ليبيا والإقليم."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "curriculum_mapping": "partial course support; legacy modules and matches preserved"
+    "publication_status": "published",
+    "curriculum_mapping": "partial course support; legacy modules and matches preserved",
+    "public_verification": {
+      "batch_commit": "e4315465d4727e7e0cb4c1dff60b610e136c79d9",
+      "pages_run_id": 47836667293,
+      "checked_at": "2026-12-07",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "checks": [
+        "Github Pages deployment succeeded",
+        "Eight public batch files match the locally verified files, including the edition replacement",
+        "Public index loads the new records bundle",
+        "Public rendered total 3910 and WHO point prevalence survey appears via visitor search"
+      ]
+    }
   },
   "edition_updates": [
     {
@@ -9848,5 +9860,20 @@
         "CRS-027"
       ]
     }
-  ]
+  ],
+  "post_selection_screening": {
+    "note_ar": "مراجعة إضافية استُكملت بعد تثبيت الدفعة. تحفظ لمتابعة الإتاحة دون إدخالها في إحصاء الدفعة.",
+    "candidates": [
+      {
+        "id": "acsqhc-emergency-triage-education-kit-2024",
+        "title": "Emergency Triage Education Kit, second edition: A Resource for Emergency Triage Nurses and Educators",
+        "url": "https://www.safetyandquality.gov.au/resources/emergency-triage-education-kit-etek-second-edition",
+        "status": "accepted",
+        "full_text_opened": true,
+        "reason": "أعيد فتح دليل PDF الرسمي الكامل (250 صفحة) وصفحة الجهة من القائمة الحالية؛ فُحصت صفحة الحقوق وISBN ومواضع من حالات الفرز وأسئلة التقويم في الفصل العاشر. تدرج الجهة هذه الطبعة الثانية الحالية ويحل محتواها محل حقيبة 2009.",
+        "isbn": "978-1-922880-65-9",
+        "evidence_url": "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/emergency_triage_education_kit_-_second_edition.pdf"
+      }
+    ]
+  }
 }
