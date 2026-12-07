@@ -137,6 +137,8 @@ const SignLanguageLessons = (() => {
       placesPractice: 'ضع لعبة بجانبك وأخرى أبعد. اختَر «قريب» للأولى و«بعيد» للثانية، وقارن طول السهم في الرسمين. ثم دلّ صديقك على كل لعبة بإشارة «هنا» أو «هناك». بدّل موضعي اللعبتين وجرّب من جديد.',
       dailyPracticeTitle: 'صندوق الألعاب',
       dailyPractice: 'تخيّل صندوق ألعاب مغلقًا. أي بطاقة تختار لتفتحه؟ وبعد وضع اللعبة داخله، أي بطاقة تختار؟ راجع «يفتح» و«يغلق» في المجموعة الثانية. أشر بإصبعك إلى نقطتي البداية في «يفتح»، وإلى مكان التقاء الأصابع في «يغلق».',
+      feelingsPracticeTitle: 'قرب الصدر أم الرأس؟',
+      feelingsPractice: 'افتح المجموعة السابعة وقارن «قلق» و«مرتبك». حدّد موضع اليدين في كلّ رسم، ثم تتبّع السهمين بإصبعك. جرّبا الأدوار مع صديق: يعرض أحدكما إشارة، ويختار الآخر البطاقة المطابقة.',
       numberPracticeTitle: 'أيّ يد تبقى ثابتة؟',
       numberPractice: 'اختَر 16 من المجموعة الثالثة. حدّد اليد القريبة من علامة ⊗، ثم تتبَّع السهم. جرّب مع 17. في الإشارتين تبقى اليد اليسرى مفتوحة وثابتة على جانبها، وتتحرّك اليد اليمنى نحو يمينك.',
       tensPracticeTitle: 'أربعون أم خمسون؟',
@@ -204,6 +206,8 @@ const SignLanguageLessons = (() => {
       placesPractice: 'Put one toy beside you and another farther away. Choose “Near” for the first and “Far” for the second. Compare the lengths of the arrows. Then show your partner where each toy is by signing “Here” or “There”. Swap the toys and try again.',
       dailyPracticeTitle: 'The toy box',
       dailyPractice: 'Imagine a closed toy box. Which card would you choose to open it? Which card would you choose after putting the toy inside? Check “Open” and “Close” in Set 2. Point to the two starting dots for “Open” and where the fingertips meet for “Close”.',
+      feelingsPracticeTitle: 'Near the chest or the head?',
+      feelingsPractice: 'Open Set 7 and compare “Worried” and “Confused”. Find where the hands are in each picture, then trace both arrows with a finger. Take turns with a friend: one of you shows a sign and the other chooses the matching card.',
       numberPracticeTitle: 'Which hand stays still?',
       numberPractice: 'Choose 16 in Set 3. Find the hand beside the ⊗ mark, then follow the arrow. Try it with 17. In both signs, the open left hand stays still on its side and the right hand moves to your right.',
       tensPracticeTitle: 'Forty or fifty?',
@@ -453,6 +457,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'alphabet' ? spelling(text) : ''}
       ${comparisons[unit.id] ? contrast(comparisons[unit.id].choices, english, text.compare[unit.id]) : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
+      ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? `<details class="sign-kids-note"><summary>${text.tensPracticeTitle}</summary><p>${text.tensPractice}</p></details>` : ''}
       <div class="sign-kids-actions">${after ? `<a href="#sign-language=${after.id}">${text.nextLesson} · ${after.titles[language]}</a>` : ''}<a href="#sign-language=game">${text.playNow}</a></div>
     </section>`;

@@ -80,7 +80,8 @@ const SignKidsDailyArt = (() => {
       ${hand('spread', 98, 166, -30)}${hand('spread', 202, 166, 210, true)}
       ${arrow('M147 184h-30m36 0h30', [[117,184,180],[183,184,0]])}`,
     sad: () => `${person(158, 'left', 'sad')}${arms('117 150', '88 166', '96 137')}
-      ${hand('point', 96, 137, -52)}${arrow('M110 99l-20 18', [[90,117,138]])}`,
+      ${hand('point', 96, 137, -52)}${arrow('M110 99l-20 18', [[90,117,138]])}
+      <path d="M86 113l8 8" stroke="${palette.arrow}" stroke-width="3" stroke-linecap="round"/>`,
     afraid: () => `${person(150, 'front', 'afraid')}
       ${arms('105 148', '77 151', '103 156')}${arms('195 151', '202 198', '157 190')}
       ${hand('flat', 159, 190, 179, true, true)}${hand('pair', 103, 151, 72)}
@@ -191,11 +192,20 @@ const SignKidsDailyArt = (() => {
     turtle: () => `${person()}${arms('195 146', '213 168', '151 149')}${arms('105 145', '82 164', '147 155')}
       <path d="M151 154q-13 2-18 11l-6 11-9 3q-5 3-2 7 2 4 8 1l10-3q5 11 16 14l14-14-4-28z" fill="${palette.skin}" stroke="${palette.outline}" stroke-width="2.6" stroke-linejoin="round"/>
       ${hand('flatThumb', 147, 155, 87, true)}`,
+    worried: () => `${person()}${arms('106 146', '76 181', '100 151')}${arms('194 145', '231 205', '203 185')}
+      ${hand('cupped', 100, 151, -14, true)}${hand('cupped', 203, 185, 194, false)}
+      ${arrow('M124 189v-24m50-30v29', [[124,164,-90],[174,165,90]], true)}`,
+    confused: () => `${person()}${arms('105 144', '64 137', '79 90')}${arms('195 145', '240 150', '210 112')}
+      ${hand('spread', 79, 90, -53, true)}${hand('flatThumb', 210, 112, -98, true)}
+      ${arrow('M73 46l33-8m112 62 25 21', [[73,46,166],[106,38,-14],[218,100,-140],[243,121,40]], true)}`,
+    crying: () => `${person(155, 'front', 'sad')}${arms('108 148', '96 183', '125 138')}
+      ${hand('hook', 125, 138, -56, true)}
+      ${arrow('M151 80v36', [[151,80,-90],[151,116,90]], true)}`,
   };
 
   const entries = [
     ['happy', 'feelings', 'سعيد', 'Happy', 95, 'قرّب يديك المفتوحتين من صدرك وباعِد بين أصابعك. حرّك اليدين إلى الجانبين كما في السهمين.', 'Hold both open hands near your chest with the fingers spread. Move your hands out to the sides as shown.'],
-    ['sad', 'feelings', 'حزين', 'Sad', 95, 'قرّب سبابة اليد اليمنى من جانب أنفك. حرّكها قليلًا إلى أسفل وبعيدًا عن الأنف.', 'Bring your right index finger beside your nose. Move it a little down and away.'],
+    ['sad', 'feelings', 'حزين', 'Sad', 95, 'قرّب سبابة اليد اليمنى من جانب أنفك. حرّكها قليلًا إلى أسفل وبعيدًا عن الأنف حتى الخطّ القصير.', 'Bring your right index finger beside your nose. Move it a little down and away, as far as the short line.'],
     ['afraid', 'feelings', 'خائف', 'Afraid', 95, 'ثبّت يدك اليسرى عند علامة ⊗، وراحتها إلى أعلى. وجّه السبابة والوسطى اليمنيين إلى الكف، وحرّكهما قليلًا ذهابًا وإيابًا.', 'Keep your left hand still at the ⊗ mark, palm up. Point your right index and middle fingers down towards it and move them a little back and forth.'],
     ['tired', 'feelings', 'تعبان', 'Tired', 98, 'ضع ساعدك الأيسر أمامك. اجعل يدك اليمنى فوقه على شكل قبضة خفيفة، واتبع السهم المتموّج نحو جسمك.', 'Hold your left forearm across your body. Place your loosely closed right hand above it. Follow the wavy arrow towards your body.'],
     ['hear', 'actions', 'يسمع', 'Hear', 219, 'قرّب يدك اليمنى المفتوحة والمقوّسة قليلًا من أذنك اليمنى. دع الأصابع تشير لأعلى.', 'Cup your open right hand beside your right ear, with the fingers pointing up.'],
@@ -233,6 +243,9 @@ const SignKidsDailyArt = (() => {
     ['fish', 'animals', 'سمك', 'Fish', 135, 'ضع يديك أمام صدرك بحيث تكون اليمنى أمام اليسرى والأصابع متقاربة. حرّك اليمنى إلى الأمام بحركة متموّجة كما يبيّن السهم.', 'Hold your hands in front of your chest with the right hand ahead of the left, fingers together. Move your right hand forward along the wavy arrow.'],
     ['bird', 'animals', 'عصفور', 'Bird', 136, 'قرّب يدك اليمنى من فمك. وجّه السبّابة والإبهام إلى أعلى وأمامك مثل منقار صغير.', 'Bring your right hand near your mouth. Point your index finger and thumb forwards and up like a small beak.'],
     ['turtle', 'animals', 'سلحفاة', 'Turtle', 136, 'ضع اليمنى فوق اليسرى أمامك والراحتان إلى أسفل. اجعل الأصابع متقاربة والإبهامين بارزين على الجانبين كما في الرسم.', 'Place your right hand on top of your left in front of you, with both palms down. Keep the fingers together and let the thumbs stick out at the sides as shown.'],
+    ['worried', 'feelings', 'قلق', 'Worried', 94, 'قرّب يديك من صدرك وأصابعك منحنية قليلًا. حرّك اليمنى إلى أعلى واليسرى إلى أسفل وفق السهمين المتقطّعين.', 'Hold your hands near your chest with the fingers slightly curved. Move your right hand up and your left hand down, following the two dashed arrows.'],
+    ['confused', 'feelings', 'مرتبك', 'Confused', 94, 'افتح أصابع يديك، وقرّب اليسرى من جانب رأسك وارفع اليمنى قرب الجبهة. حرّك كلّ يد ذهابًا وإيابًا بحسب سهمها المتقطّع.', 'Open your fingers, bringing your left hand beside your head and raising your right near your forehead. Move each hand back and forth along its dashed arrow.'],
+    ['crying', 'feelings', 'بكاء', 'Crying', 98, 'قرّب يدك اليمنى من وجهك مع ترك فراغ بين السبّابة والإبهام. حرّك اليد صعودًا ونزولًا باتجاه السهم المتقطّع.', 'Bring your right hand near your face with a gap between your index finger and thumb. Move the hand up and down along the dashed arrow.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
