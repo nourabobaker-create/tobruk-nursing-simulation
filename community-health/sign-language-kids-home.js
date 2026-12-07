@@ -85,11 +85,15 @@ const SignKidsHomeArt = (() => {
     makeItem('honey', 'عسل', 'Honey', 66,
       'افتح كفّك اليسرى ووجّه راحتها إلى أعلى. مدّ إبهام اليمنى وخنصرها، وحرّك يدك اليمنى من فوق اليسرى إلى أعلى باتجاه السهم المتموّج.',
       'Hold your left palm open and facing up. Extend your right thumb and little finger. Move your right hand up from above the left, following the wavy arrow.'),
+    makeItem('drinking-cup', 'كوب', 'Cup', 48,
+      'ارفع يدك اليمنى أمامك. مدّ الإبهام وقوّس السبّابة فوقه مع ترك فراغ بين طرفيهما. اثنِ الأصابع الثلاثة الباقية.',
+      'Raise your right hand in front of you. Extend the thumb and curve the index finger above it, leaving a gap between their tips. Curl the other three fingers.'),
   ];
 
   // Every path is an original drawing of a gesture seen in the cited reference.
   // The origin of each hand is its wrist. Transforms position it in the viewer's space.
   const shapes = {
+    cupIndex: ['M-10 6v-12q-7-7-6-17 0-6 5-7 2-7 9-7l5-12q4-8 12-9l10-1q5-1 6 4 1 4-4 5l-8 1-5 10q4 5 2 12l10-3 13-2q5-1 7 4 1 4-4 6l-16 4q-2 9-10 15L8 6z', 'M-12-26q5 0 7 7m2-12q5 2 7 8m-1-14q5 1 8 6m2 10q2 4 8 5'],
     curvedFlat: ['M-8 5l-4-15q-4-9-2-18 0-5 3-9l5-11q2-4 6-2 2 2 1 5l3-7q2-4 6-2 3 2 1 6l2-4q3-4 6-2 3 2 1 6 3-3 6-1 3 2 0 7l-7 20q-2 10-10 15L8 5z', 'M0-44l-5 13m15-17-7 19m15-19-6 20'],
     spectacle: ['M-9 6l-2-17q-7-4-8-14 0-6 5-7 1-4 7-4 5-8 9-11 6-4 14 0l8 5q4 3 1 7-2 2-6 0l-9-4-5 6q-3 5 0 9 3 5 10 3l9-4q5-2 7 2 2 3-3 6l-11 6-7 7-3 10z', 'M-13-29l7 4m-4-9 7 5m-1 10q5 4 10 3'],
     index: ['M-10 6v-15q-4-7-3-13 0-4 4-4 1-5 6-4 1-5 6-3l2-16q0-4 4-4t4 4l-2 27 4-4q4-2 5 2l-4 12q-1 6-6 10v8z', 'M-9-26q1 4 5 5m3-8q0 5 4 6m4-4v7m-9 5q7 2 11-4'],
@@ -246,6 +250,8 @@ const SignKidsHomeArt = (() => {
     honey: [() => `${front(157)}${arm(205, 148, 207, 193, 156, 180)}${hand('flatEdge', 156, 179, -88, -1, .89)}
       ${arm(108, 146, 66, 163, 97, 132)}${hand('thumbLittle', 98, 131, 91, -1, .91)}
       ${arrow('M149 174q-12-7-3-15t-1-14q-7-6 5-12', 150, 133, -43)}`],
+    'drinking-cup': [() => `${front(171)}${arm(123, 150, 76, 155, 88, 129)}
+      ${hand('cupIndex', 89, 130, 14, 1, .94)}`],
   };
 
   function render(id, frameIndex) {

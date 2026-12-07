@@ -55,6 +55,15 @@ const SignKidsCommunityArt = (() => {
     card('restroom', 'place', 49, 'دورة مياه', 'Toilet',
       'المس طرف سبّابة اليمنى بطرف الإبهام لتصنع حلقة. ارفع الأصابع الثلاثة الباقية وفرّق بينها، ووجّه راحة اليد إلى الأمام.',
       'Touch your right index fingertip to your thumb to make a ring. Raise and spread the other three fingers, with the palm facing forward.'),
+    card('room', 'place', 45, 'غرفة', 'Room',
+      'اقبض يديك أمام صدرك. ابدأ عند النقطتين، ثم باعد بين قبضتيك وأنزلهما على امتداد الخطّين.',
+      'Hold both hands in fists in front of your chest. Start at the two dots, move your fists apart and then lower them along the two lines.'),
+    card('chair', 'place', 49, 'كرسي', 'Chair',
+      'افتح يدك اليسرى واجعل أصابعها تتّجه إلى أعلى. اثنِ معصم اليمنى واجعل أطراف أصابعها تلامس أسفل راحة اليسرى.',
+      'Hold your left hand open with its fingers pointing up. Bend your right wrist so the right fingertips touch the lower part of your left palm.'),
+    card('pillow', 'place', 46, 'وسادة', 'Pillow',
+      'افتح يديك والأصابع متقاربة. قرّب يدك اليسرى من خدّك الأيمن، وضع اليمنى بمحاذاتها مع ترك فراغ بينهما. أمل رأسك نحو اليسرى.',
+      'Open both hands with their fingers together. Bring your left hand beside your right cheek and hold the right hand parallel to it, leaving a gap. Tilt your head towards the left hand.'),
     card('today', 'time', 179, 'اليوم', 'Today',
       'مدّ إبهام اليمنى وخنصرها، واثنِ الأصابع الثلاثة الباقية، ثم حرّك اليد إلى الأسفل.',
       'Extend the thumb and little finger of your right hand, fold the three middle fingers, then lower the hand.'),
@@ -270,6 +279,26 @@ const SignKidsCommunityArt = (() => {
       ${hand('openRing', 99, 131, -8, false, .95)}`;
   }
 
+  function room() {
+    return `${body(150)}${face(150)}
+      ${sleeve('117 144', '84 170', '89 180')}${hand('fist', 89, 179, 5, false, .85)}
+      ${sleeve('183 144', '216 170', '211 180')}${hand('fist', 211, 179, -5, true, .85)}
+      <path d="M142 131H90v33m68-33h52v33" fill="none" stroke="${palette.motion}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="142" cy="131" r="4" fill="${palette.motion}"/><circle cx="158" cy="131" r="4" fill="${palette.motion}"/>`;
+  }
+
+  function chair() {
+    return `${body(150)}${face(150)}
+      ${sleeve('183 143', '212 188', '188 161')}${hand('flat', 188, 161, 14, true, .9)}
+      ${sleeve('119 145', '83 195', '140 166')}${hand('flat', 140, 166, 76, false, .78, .61)}`;
+  }
+
+  function pillow() {
+    return `${body(161)}<g transform="rotate(-16 161 94)">${face(161)}</g>
+      ${sleeve('120 147', '88 198', '91 151')}${hand('flat', 91, 151, -35, false, .9, .64)}
+      ${sleeve('194 144', '187 201', '133 120')}${hand('flat', 133, 120, -35, true, .88, .64)}`;
+  }
+
   function today() {
     return `${body(164)}${face(164)}${sleeve('127 139', '90 162', '91 128')}${hand('shaka', 91, 128, -2, false, .83)}
       ${move('M89 96v57', 89, 153, 90)}`;
@@ -394,7 +423,7 @@ const SignKidsCommunityArt = (() => {
     near: () => distance(false), far: () => distance(true), above: () => aboveBelow(true), below: () => aboveBelow(false),
     'in-front': () => frontBack(true), behind: () => frontBack(false),
     inside: () => insideOutside(true), outside: () => insideOutside(false),
-    'right-side': () => directionSide(false), 'left-side': () => directionSide(true), house, window, restroom,
+    'right-side': () => directionSide(false), 'left-side': () => directionSide(true), house, window, restroom, room, chair, pillow,
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
     saturday, sunday, monday, tuesday, wednesday, thursday, friday,
     black, brown, blue, red, white, green, yellow, pink, grey, 'orange-colour': orange, silver,
