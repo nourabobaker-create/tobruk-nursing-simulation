@@ -9549,7 +9549,19 @@
     "الاستمرار في البحث عن تطبيقات الكيمياء الحيوية والمصطلحات وبرامج متابعة ترشيد المضادات."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "curriculum_mapping": "partial support; prior courses and matches preserved"
+    "publication_status": "published",
+    "curriculum_mapping": "partial support; prior courses and matches preserved",
+    "public_verification": {
+      "batch_commit": "48c5632515a0aeed5a24f0fc8c94b819b848c599",
+      "pages_run_id": 48076881642,
+      "checked_at": "2026-12-08",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "checks": [
+        "GitHub Pages completed successfully",
+        "All seven public batch files matched the prepared files",
+        "The public index loads resources-46.js and the source report includes the 8 December section",
+        "Rendered public catalog showed 3950 entries and the Arabic UNICEF caregiver curriculum appeared in search results"
+      ]
+    }
   }
 }
