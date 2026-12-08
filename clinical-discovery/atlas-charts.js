@@ -25,3 +25,33 @@ window.ATLAS_CHARTS.push({
   pitfalls: "Do not subtract a guessed shoe weight. Use the reporting threshold agreed with the care team. Report new or worsening symptoms promptly, even if the next morning’s weight is not yet available.|تجنّب طرح وزن تقديري للحذاء. اتبع مقدار التغيّر الذي حدّده فريق الرعاية للإبلاغ، وأبلغ الفريق سريعًا بأي أعراض جديدة أو متفاقمة حتى لو لم يحن موعد الوزن في الصباح التالي.",
   refs: ["aha-daily-weight"]
 });
+
+window.ATLAS_SOURCES.bladderDiary = [
+  "NIDDK · Your Daily Bladder Diary (PDF)",
+  "https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/diary_508.pdf"
+];
+window.ATLAS_CHARTS.push({
+  id: "chart-bladder-diary",
+  cat: "charts",
+  art: "chart",
+  title: "Bladder diary|يوميات المثانة",
+  checked: "8 Dec 2026|8 ديسمبر 2026",
+  about: "Read four entries from one fictional morning. How many times did the person pass urine in the toilet? How many leaks did they report?|اقرأ أربعة أحداث من صباح افتراضي واحد. كم مرة تبوّل الشخص في المرحاض؟ وكم مرة أبلغ عن تسرّب البول؟",
+  fields: [
+    {label: "Time|الوقت", help: "Each row describes one event, even when two events are only minutes apart.|يصف كل صف حدثًا واحدًا، حتى إذا فصلت دقائق قليلة بين حدثين."},
+    {label: "Event|الحدث", help: "Look for the activity: drinking, using the toilet or an activity during which a leak occurred.|حدّد ما فعله الشخص: شرب سائل، أو تبوّل في المرحاض، أو مارس نشاطًا حدث خلاله تسرّب."},
+    {label: "Urine passed in toilet (mL)|حجم البول في المرحاض (مل)", help: "Only a measured toilet void goes in this column. A drink volume belongs with the drink entry.|تُكتب هنا كمية البول المقاسة في المرحاض فقط. تُكتب كمية الشراب مع حدث الشرب."},
+    {label: "Strong urge?|هل شعر بإلحاح بولي؟", help: "This is the person’s report of a sudden strong need to urinate. Read it separately from whether urine leaked.|يصف الشخص هنا شعورًا مفاجئًا بحاجة شديدة إلى التبوّل. اقرأ هذا الوصف مستقلًا عن تسجيل حدوث التسرّب."},
+    {label: "Leak reported|التسرّب المُبلَغ عنه", help: "A leak can be described even if its volume was not measured. A dash means the field does not apply to that entry.|يمكن وصف التسرّب وإن لم يُقَس حجمه. تعني الشرطة أن الخانة لا تنطبق على هذا الحدث."}
+  ],
+  rows: [
+    ["07:00", "Used toilet|تبوّل في المرحاض", "220", "No|لا", "None|لم يحدث"],
+    ["07:30", "Drank 200 mL of water|شرب 200 مل من الماء", "—", "—", "—"],
+    ["09:10", "Unlocking the door|أثناء فتح قفل الباب", "—", "Yes|نعم", "A few drops|بضع قطرات"],
+    ["09:12", "Used toilet|تبوّل في المرحاض", "160", "Yes|نعم", "None|لم يحدث"]
+  ],
+  read: "Two toilet voids were measured: 220 + 160 = 380 mL. One leak occurred at 09:10. Two minutes later the person still felt urgency but reported no further leak. The 200 mL at 07:30 was water consumed.|قِيس حجم البول في مرتي التبوّل في المرحاض: 220 + 160 = 380 مل. حدث تسرّب واحد عند 09:10. وبعد دقيقتين ظلّ الشعور بالإلحاح قائمًا، وسجّل الشخص أنه لم يحدث تسرّب آخر. أمّا 200 مل عند 07:30 فهي كمية الماء التي شربها.",
+  pitfalls: "The drops have no measured volume. Keep their description alongside the 380 mL measured in the toilet. This morning excerpt cannot establish 24-hour output or a diagnosis.|لم يُقَس حجم القطرات. احتفظ بوصفها إلى جانب مجموع البول المقاس في المرحاض، وهو 380 مل. لا تكفي أحداث هذا الصباح لحساب حجم البول خلال 24 ساعة أو لتحديد تشخيص.",
+  refs: ["bladderDiary"],
+  related: ["chart-fluid"]
+});
