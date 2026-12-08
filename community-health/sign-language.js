@@ -259,6 +259,15 @@ const SignLanguageLessons = (() => {
       feedback: ['أحسنت! لإشارة ثمرة «برتقال» تبقى اليسرى ثابتة وتتبع اليمنى السهم إلى أسفل. وإشارة اللون «برتقالي» تُؤدّى بيد واحدة قرب الخدّ.', 'Well done! For the fruit “Orange”, the left hand stays still and the right follows the arrow down. The colour “Orange” uses one hand beside the cheek.'],
     },
     {
+      id: 'set-the-table',
+      title: ['نجهّز المائدة', 'Let’s set the table'],
+      prompt: ['وضع صديقك الطبق والشوكة على المائدة. بقيت الملعقة. أيّ رسم يُظهر إشارة «ملعقة»؟', 'Your friend has put a plate and a fork on the table. The spoon is missing. Which drawing shows the sign for “Spoon”?'],
+      choices: ['table-fork', 'plate', 'spoon'],
+      answer: 'spoon',
+      retry: ['ابحث عن القبضة والسهم المقوّس نحو الفم.', 'Look for a fist and a curved arrow towards the mouth.'],
+      feedback: ['أحسنت! في «ملعقة» تتّجه القبضة نحو الفم. في «شوكة» تشير الأصابع إلى راحة اليد الأخرى، وفي «طبق» يتقابل الإبهامان عند الخصر.', 'Well done! For “Spoon”, the fist moves towards the mouth. For “Fork”, the fingers point down towards the other palm. For “Plate”, the thumbs point towards each other at waist level.'],
+    },
+    {
       id: 'bench',
       title: ['المقعد القريب', 'The nearby bench'],
       prompt: ['وجدت مكانًا بجانبك لجلوس صديقك. أيّ رسم يمثّل «هنا»؟', 'There is a seat right beside you for your friend. Which drawing shows “Here”?'],
@@ -355,6 +364,7 @@ const SignLanguageLessons = (() => {
       reading: '<path d="M126 85q19-7 35 2 16-9 35-2v36q-19-7-35 2-16-9-35-2z" fill="#fff7d4" stroke="#486787" stroke-width="2.5" stroke-linejoin="round"/><path d="M161 87v36m-28-26q10-3 21 2m14 0q12-5 21-2" fill="none" stroke="#486787" stroke-width="2" stroke-linecap="round"/>',
       snack: '<path d="M127 108h67v14h-67z" fill="#e5b78a"/><path d="M151 76h32l-5 31h-22z" fill="#fff" stroke="#486787" stroke-width="2"/><path d="M153 88q7 3 15 0t13 0l-3 18h-22z" fill="#76c3dd"/>',
       fruit: '<path d="M126 110h73l-13 20h-47z" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><circle cx="162" cy="91" r="19" fill="#f4a64e" stroke="#9e542f" stroke-width="2.5"/><path d="M163 73q6-17 21-10-4 11-21 10z" fill="#6da471" stroke="#486e52" stroke-width="2"/>',
+      'set-the-table': '<path d="M122 117h83" stroke="#946237" stroke-width="4" stroke-linecap="round"/><ellipse cx="164" cy="109" rx="24" ry="7" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><path d="M133 89v23m-6-23v8q6 8 12 0v-8" fill="none" stroke="#486787" stroke-width="2.5" stroke-linecap="round"/>',
       bench: '<path d="M127 112h74v13h-74zM138 126v13m52-13v13M132 110V95h65v15" fill="#f3ba69" stroke="#946237" stroke-width="3"/>',
       sunny: '<path d="M140 103q0-25 24-25t24 25l-8 12h-34z" fill="#efa183" stroke="#663d50" stroke-width="2.5"/><ellipse cx="164" cy="111" rx="33" ry="8" fill="#ffd178" stroke="#663d50" stroke-width="2.5"/>',
       kite: '<path d="m257 27 24 22-22 30-21-32z" fill="#e58873" stroke="#694f5e" stroke-width="2"/><path d="m257 27 2 52m-21-32 43 2m-22 30q-3 12 7 15t10 12" fill="none" stroke="#694f5e" stroke-width="2"/>',

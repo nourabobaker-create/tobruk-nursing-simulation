@@ -88,11 +88,22 @@ const SignKidsHomeArt = (() => {
     makeItem('drinking-cup', 'كوب', 'Cup', 48,
       'ارفع يدك اليمنى أمامك. مدّ الإبهام وقوّس السبّابة فوقه مع ترك فراغ بين طرفيهما. اثنِ الأصابع الثلاثة الباقية.',
       'Raise your right hand in front of you. Extend the thumb and curve the index finger above it, leaving a gap between their tips. Curl the other three fingers.'),
+    makeItem('plate', 'طبق', 'Plate', 47,
+      'ضع يديك عند مستوى الخصر وظهراهما إلى الأمام. وجّه الإبهامين نحو بعضهما والسبّابتين إلى الداخل ومائلتين إلى أسفل. اثنِ بقية الأصابع.',
+      'Hold your hands at waist level with their backs facing forward. Point your thumbs towards each other and your index fingers inwards and slightly down. Curl the other fingers.'),
+    makeItem('table-fork', 'شوكة', 'Fork', 48,
+      'افتح يدك اليسرى ووجّه راحتها إلى أعلى. اثنِ معصم اليمنى ومدّ السبّابة والوسطى والبنصر إلى أسفل باتّجاه راحة اليسرى، كما في الرسم.',
+      'Hold your left hand open, palm up. Bend your right wrist and point the index, middle and ring fingers down towards your left palm as shown.'),
+    makeItem('spoon', 'ملعقة', 'Spoon', 48,
+      'اقبض يدك اليمنى أمامك. اتّبع السهم المقوّس حتى تقرّب القبضة من فمك.',
+      'Make a fist with your right hand in front of you. Follow the curved arrow to bring the fist towards your mouth.'),
   ];
 
   // Every path is an original drawing of a gesture seen in the cited reference.
   // The origin of each hand is its wrist. Transforms position it in the viewer's space.
   const shapes = {
+    plateEdge: ['M-5-11q12-6 25-4l18 1q6 0 6 4 0 5-7 6l-14 1 18 14q5 4 2 8-3 4-9 1L21 11q-2 6-8 5-2 5-8 3-5 3-9-2l-4-7z', 'M1 13l7 4m1-10 7 6m-2-22q5 5 10 6'],
+    forkTines: ['M-11-5h22l2 15q8 8 8 20l-1 25q0 6-5 6-4 0-4-6l-2-18-2 29q0 6-5 6-5-1-5-7l-1-27-4 25q-1 5-5 5-5-1-4-7l2-25-5 3q-5 2-6-4l2-13 9-11z', 'M-13 31q5-4 6-10m3 13 1-10m11 11 1-13'],
     cupIndex: ['M-10 6v-12q-7-7-6-17 0-6 5-7 2-7 9-7l5-12q4-8 12-9l10-1q5-1 6 4 1 4-4 5l-8 1-5 10q4 5 2 12l10-3 13-2q5-1 7 4 1 4-4 6l-16 4q-2 9-10 15L8 6z', 'M-12-26q5 0 7 7m2-12q5 2 7 8m-1-14q5 1 8 6m2 10q2 4 8 5'],
     curvedFlat: ['M-8 5l-4-15q-4-9-2-18 0-5 3-9l5-11q2-4 6-2 2 2 1 5l3-7q2-4 6-2 3 2 1 6l2-4q3-4 6-2 3 2 1 6 3-3 6-1 3 2 0 7l-7 20q-2 10-10 15L8 5z', 'M0-44l-5 13m15-17-7 19m15-19-6 20'],
     spectacle: ['M-9 6l-2-17q-7-4-8-14 0-6 5-7 1-4 7-4 5-8 9-11 6-4 14 0l8 5q4 3 1 7-2 2-6 0l-9-4-5 6q-3 5 0 9 3 5 10 3l9-4q5-2 7 2 2 3-3 6l-11 6-7 7-3 10z', 'M-13-29l7 4m-4-9 7 5m-1 10q5 4 10 3'],
@@ -252,6 +263,13 @@ const SignKidsHomeArt = (() => {
       ${arrow('M149 174q-12-7-3-15t-1-14q-7-6 5-12', 150, 133, -43)}`],
     'drinking-cup': [() => `${front(171)}${arm(123, 150, 76, 155, 88, 129)}
       ${hand('cupIndex', 89, 130, 14, 1, .94)}`],
+    plate: [() => `${front(150)}${arm(103, 148, 64, 177, 84, 185)}${arm(197, 148, 236, 177, 216, 185)}
+      ${hand('plateEdge', 84, 185, 1, 1, 1.04)}${hand('plateEdge', 216, 185, -1, -1, 1.04)}`],
+    'table-fork': [() => `${front(158)}${arm(206, 150, 217, 186, 144, 185)}
+      ${hand('flat', 144, 185, -104, -1, .92)}
+      ${arm(110, 146, 63, 112, 95, 115)}${hand('forkTines', 95, 115, -5, 1, .91)}`],
+    spoon: [() => `${profile(185)}${arm(135, 150, 63, 179, 90, 125)}${hand('fist', 90, 124, -9, 1, .95)}
+      ${arrow('M85 150q38-2 60-49', 146, 99, -61)}`],
   };
 
   function render(id, frameIndex) {
