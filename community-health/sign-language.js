@@ -55,7 +55,7 @@ const SignLanguageLessons = (() => {
     makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. وابحث عن بطاقات الحيوانات في آخر مجموعتين.', 'Try a sign for how you feel or something you do during the day. Look for the animal cards in the last two sets.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد. جرّبا «يمين» و«يسار» في المجموعة الثالثة، ثم ابحثا عن أشياء في البيت في المجموعة الرابعة.', 'Show a friend something near or far. Try “Right” and “Left” in Set 3, then look for things around the house in Set 4.'],
       [wordById.get('here'), wordById.get('there'), ...community.filter(item => item.topic === 'place')]),
-    makeWords('time', ['الوقت', 'Time'], ['اختر يومًا من التقويم، وابحث عن بطاقته. ثم جرّب إشارة «اليوم» أو «أمس» أو «غدًا».', 'Choose a day on the calendar and find its card. Then try the sign for “Today”, “Yesterday” or “Tomorrow”.'], community.filter(item => item.topic === 'time')),
+    makeWords('time', ['الوقت', 'Time'], ['اختر يومًا من التقويم وابحث عن بطاقته. ثم قارن «الوقت» في المجموعة الثانية بـ«دقيقة» و«سنة» في الثالثة.', 'Choose a day on the calendar and find its card. Then compare “Time” in Set 2 with “Minute” and “Year” in Set 3.'], community.filter(item => item.topic === 'time')),
     makeWords('colors', ['الألوان', 'Colours'], ['ابحث عن لون في الغرفة وجرّب إشارته.', 'Find a colour in the room and try its sign.'], community.filter(item => item.topic === 'colors')),
   ];
   const units = [
@@ -304,6 +304,15 @@ const SignLanguageLessons = (() => {
       retry: ['ابحث عن اليد المفتوحة أمام الجبهة.', 'Look for the open hand across the forehead.'],
       feedback: ['أحسنت! اليد مفتوحة أمام الجبهة في «حمّى»، والسبّابة تتبع السهم حول الوجه في «وجه».', 'Well done! An open hand is held across the forehead for “Fever”. The index finger follows the arrow around the face for “Face”.'],
     },
+    {
+      id: 'before-play',
+      title: ['دقيقة قبل اللعب', 'A minute before play'],
+      prompt: ['بقيت دقيقة قبل أن تبدأ اللعبة. أيّ رسم يُظهر إشارة كلمة «دقيقة»؟', 'There’s one minute until the game starts. Which drawing shows the sign for “Minute”?'],
+      choices: ['clock-time', 'minute', 'year'],
+      answer: 'minute',
+      retry: ['ابحث عن السبّابة المثنيّة قرب الفم في الرسم الذي لا يظهر فيه سهم.', 'Look for a bent index finger near the mouth in the drawing without an arrow.'],
+      feedback: ['أحسنت! في «دقيقة» تظهر السبّابة قرب الفم، وفي «سنة» يُظهر السهم ابتعاد اليد عن الوجه.', 'Well done! The index finger is shown near the mouth for “Minute”. For “Year”, the arrow shows the hand moving away from the face.'],
+    },
     { id: 'goodnight', title: ['حان وقت الراحة', 'Time to rest'], prompt: ['عاد صديقك إلى البيت وأراد أن ينام. ما إشارة «ينام»؟', 'Your friend came home and wanted to sleep. How do you sign “sleep”?'], choices: ['sleep','here','water'], answer: 'sleep' },
   ];
 
@@ -352,6 +361,7 @@ const SignLanguageLessons = (() => {
       color: '<path d="m162 71 25 23-25 36-24-36z" fill="#d95e57" stroke="#71394b" stroke-width="2"/><path d="M162 71v60m-24-37h49m-25 36q17 0 25 12" fill="none" stroke="#823848" stroke-width="2"/>',
       'garden-cat': '<path d="M144 106V83l13 10a17 17 0 0 1 14 0l13-10v23q0 17-20 17t-20-17z" fill="#f4b271" stroke="#774a36" stroke-width="2.5" stroke-linejoin="round"/><path d="M153 106h2m18 0h2m-11 5v3m-11 0-15 2m37-2 15 2" stroke="#774a36" stroke-width="2.5" stroke-linecap="round"/>',
       'nurse-game': '<rect x="139" y="78" width="47" height="49" rx="7" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><path d="M157 91h11v7h7v10h-7v7h-11v-7h-7V98h7z" fill="#487c70"/>',
+      'before-play': '<circle cx="163" cy="101" r="22" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><path d="M163 87v14l8 5" fill="none" stroke="#486787" stroke-width="3" stroke-linecap="round"/>',
       goodnight: '<path d="M168 29a17 17 0 1 0 8 32 17 17 0 0 1-8-32z" fill="#ffe085" stroke="#b08137" stroke-width="2"/><path d="M143 41v12m-6-6h12m44-13v10m-5-5h10" stroke="#eeb357" stroke-width="2.4" stroke-linecap="round"/>',
     };
     return `<svg viewBox="0 0 324 154" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">

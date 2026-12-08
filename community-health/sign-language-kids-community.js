@@ -97,6 +97,15 @@ const SignKidsCommunityArt = (() => {
     card('friday', 'time', 181, 'الجمعة', 'Friday',
       'قرّب طرفَي السبّابة والإبهام في يدك اليمنى. ارفع اليد حتى يصبح الطرفان تحت ذقنك، كما في الرسم.',
       'Bring the tips of your right index finger and thumb together. Raise your hand so the two tips are just below your chin, as shown.'),
+    card('clock-time', 'time', 180, 'الوقت', 'Time',
+      'اثنِ أصابع يدك اليسرى واجعل ظهرها إلى أعلى. ضع طرف سبّابة اليمنى المثنيّ على ظهر المعصم الأيسر.',
+      'Curl the fingers of your left hand with the back of that hand facing up. Rest the bent tip of your right index finger on the back of your left wrist.'),
+    card('minute', 'time', 184, 'دقيقة', 'Minute',
+      'اثنِ سبّابة اليمنى كخطّاف صغير وقرّبها من فمك مع ترك فراغ. أبقِ بقية الأصابع مثنيّة كما في الرسم.',
+      'Curve your right index finger like a small hook. Hold it near your mouth with a gap. Keep the other fingers curled as shown.'),
+    card('year', 'time', 178, 'سنة', 'Year',
+      'ابدأ بسبّابة اليمنى مثنيّة قرب فمك عند النقطة، وبقية الأصابع مثنيّة. أبعد اليد عن وجهك باتّجاه السهم.',
+      'Start with your right index finger curved near your mouth at the dot, with the other fingers curled. Move your hand away from your face along the arrow.'),
     card('black', 'colors', 227, 'أسود', 'Black',
       'قرّب قبضة يدك اليمنى من جانب الوجه وحرّكها حوله في دائرة باتجاه السهم.',
       'Bring your right fist beside your face and move it in a circle in the direction of the arrow.'),
@@ -352,6 +361,19 @@ const SignKidsCommunityArt = (() => {
       ${hand('chinPinch', 133, 151, 10, false, .79)}`;
   }
 
+  function clockTime() {
+    return `${body(150)}${face(150)}
+      ${sleeve('186 140', '212 182', '145 177')}${hand('fist', 145, 177, -82, true, .84)}
+      ${sleeve('114 140', '81 173', '101 150')}${hand('bentPoint', 100, 150, 111, false, .84)}`;
+  }
+
+  function timeByMouth(isYear) {
+    const wrist = isYear ? 91 : 123;
+    return `${body(187)}${face(181, 'side')}${sleeve('150 142', '104 199', `${wrist} 153`)}
+      ${hand('bentPoint', wrist, 153, 12, false, .86)}
+      ${isYear ? `${move('M149 101l-36 7', 113, 108, 169)}<circle cx="149" cy="101" r="3.4" fill="${palette.motion}"/>` : ''}`;
+  }
+
   function black() {
     return `${body(158)}${face(158)}${sleeve('118 140', '79 167', '87 133')}${hand('fist', 86, 131, -14, false, .76)}
       ${move('M110 103C92 79 105 37 146 33c74-7 83 80 9 81', 155, 114, 178)}`;
@@ -426,6 +448,7 @@ const SignKidsCommunityArt = (() => {
     'right-side': () => directionSide(false), 'left-side': () => directionSide(true), house, window, restroom, room, chair, pillow,
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
     saturday, sunday, monday, tuesday, wednesday, thursday, friday,
+    'clock-time': clockTime, minute: () => timeByMouth(false), year: () => timeByMouth(true),
     black, brown, blue, red, white, green, yellow, pink, grey, 'orange-colour': orange, silver,
   };
 
