@@ -6,7 +6,7 @@ const SignKidsMoreNumbers = (() => {
   const nail = '#ffe1cd';
   const movement = '#a83e28';
 
-  // PDF viewer pages 239–242, with movement conventions on page 11.
+  // PDF viewer pages 239–243, with movement conventions on page 11.
   const records = [
     ['zero', 0, 239, 'قرّب طرف السبابة من طرف الإبهام. اثنِ الأصابع الثلاثة الباقية نحو الكف.', 'Bring the tips of your index finger and thumb together. Curl the other three fingers towards your palm.'],
     ['six', 6, 240, 'اثنِ رسغك بحيث تتجه السبابة إلى أسفل، ومدّ الإبهام جانبًا. اثنِ الأصابع الثلاثة الباقية.', 'Bend your wrist so your index finger points down. Extend your thumb to the side and curl the remaining three fingers.'],
@@ -24,6 +24,9 @@ const SignKidsMoreNumbers = (() => {
     ['twenty', 20, 242, 'افتح السبابة والوسطى في يمناك واثنِ بقية الأصابع. حرّك اليد في قوس إلى يمينك كما يوضح السهم.', 'Spread your right index and middle fingers and curl the others. Move your hand in an arc towards your right, following the arrow.'],
     ['forty', 40, 242, 'افتح أربعة أصابع في يدك اليمنى مع إبقاء الإبهام مثنيًا. حرّك اليد في قوس إلى يمينك كما يوضّح السهم.', 'Spread four fingers on your right hand with the thumb folded. Move the hand in an arc to your right as shown by the arrow.'],
     ['fifty', 50, 242, 'افتح أصابع يدك اليمنى الخمسة، بما فيها الإبهام. حرّك اليد في قوس إلى يمينك كما يوضّح السهم.', 'Spread all five fingers on your right hand, including the thumb. Move the hand in an arc to your right as shown by the arrow.'],
+    ['sixty', 60, 243, 'وجّه سبّابة اليمنى إلى أسفل ومدّ الإبهام جانبًا. في اللقطة الثانية، اثنِ السبّابة مع إبقاء الإبهام ممدودًا.', 'Point your right index finger down and extend the thumb to the side. In panel 2, curl the index finger and keep the thumb extended.'],
+    ['seventy', 70, 243, 'ارفع سبّابة اليمنى ووسطاها، ووجّه راحة اليد نحو من أمامك. في اللقطة الثانية، اثنِ الإصبعين كما في الرسم.', 'Raise your right index and middle fingers with the palm facing your partner. In panel 2, curl both fingers as shown.'],
+    ['eighty', 80, 243, 'أمِل معصم يدك اليمنى إلى أسفل، ومدّ السبّابة والوسطى متباعدتين نحو الأرض. في اللقطة الثانية، اثنِ الإصبعين كما في الرسم.', 'Bend your right wrist, then point your index and middle fingers down and apart. In panel 2, curl both fingers as shown.'],
   ];
   const items = records.map(([id, value, sourcePage, ar, en]) => ({
     id, ar: String(value), en: String(value), group: 'numbers', sourcePage, describe: [ar, en],
@@ -140,6 +143,40 @@ const SignKidsMoreNumbers = (() => {
       ${arrow('M175 167Q145 199 106 187Q85 181 70 167', 'M63 161l21 4-10 14z')}`;
   }
 
+  function curledDown(twoFingers) {
+    const thumb = twoFingers ? 'Q197 99 197 113' : 'q14 2 23-6 6-6 10-4 8 4 1 13-10 12-24 12';
+    const fingers = twoFingers
+      ? 'q12 14 15 27 3 11-6 15-7 3-13-6l-4-8v10q0 9-9 10-8 0-9-10l-2-11'
+      : 'l4 21q2 12-7 14-8 2-11-9l-5-15';
+    return `${sleeve('M39 158l-2-37 65-24 21 33-38 24z')}
+      ${skinPath(`M94 101q9-22 34-24 17-1 32 4l25 6 ${thumb} ${fingers}
+        q-4 7-11 5-6-1-8-8-4 8-12 5-6-2-9-10-5 5-11 1-6-4-9-14Q113 115 102 114Q96 108 94 101z`)}
+      ${lines('M116 96q12-8 26-7m-6 30q4 10 9 13m8-19q6 9 11 11')}`;
+  }
+
+  function curledUp() {
+    return `${sleeve('M128 198l3-41h38l8 41z')}
+      ${skinPath('M134 158q-2-13-12-23-10-10-12-24-1-9 6-11 5-2 10 3-1-12 8-14 5-1 10 4-1-12 7-15 8-3 13 6 3-10 12-8 9 1 10 12l-1 20q-1 24-16 42l-4 12z')}
+      ${skinPath('M124 128q-9-7-7-15 2-7 10-6l21 3q10 2 9 10-1 7-11 7l-11-2-5 8',lighterSkin)}
+      ${lines('M145 90q1 10 9 11 9 0 10-13 0 11 9 12 8 0 12-8m-57 11 4 7m9 32q12 2 20-4')}`;
+  }
+
+  function sequencedTens(value) {
+    const fingersUp = value === 70;
+    const twoFingers = value === 80;
+    const first = fingersUp
+      ? `<g transform="translate(151 133) scale(1.1)">${spreadHand(2, false, true)}</g>`
+      : downHand(twoFingers);
+    const second = fingersUp ? curledUp() : curledDown(twoFingers);
+    return [first, second].map((frame, i) => {
+      const left = 24 + 130 * i;
+      return `<rect x="${left}" y="25" width="122" height="172" rx="16" fill="#fffaf0"/>
+        <g transform="translate(${left - 13} ${fingersUp ? 43 : 51}) scale(.52)">${frame}</g>
+        <circle cx="${left + 18}" cy="44" r="12" fill="#247f7a"/>
+        <text x="${left + 18}" y="49" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${i + 1}</text>`;
+    }).join('');
+  }
+
   function render(id) {
     const item = items.find(entry => entry.id === id);
     if (!item) return '';
@@ -147,6 +184,7 @@ const SignKidsMoreNumbers = (() => {
     const shapes = {
       0: zero, 6: () => downHand(false), 8: () => downHand(true), 9: nine,
       20: () => tens(2), 40: () => tens(4), 50: () => tens(4, true),
+      60: () => sequencedTens(60), 70: () => sequencedTens(70), 80: () => sequencedTens(80),
     };
     const shape = shapes[value] ? shapes[value]() : value < 16 ? upAndBack(value) : moveRight(value - 16);
     return `<svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">

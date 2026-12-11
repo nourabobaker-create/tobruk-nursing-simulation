@@ -60,7 +60,7 @@ const SignLanguageLessons = (() => {
   ];
   const units = [
     { id: 'alphabet', titles: ['الحروف', 'Letters'], lead: ['تعلّم الحروف العربية الـ28 في أربع مجموعات. شاهد الرسمة، ثم استخدم الحروف لتهجئة كلمة.', 'Learn all 28 Arabic letters in four sets. Watch each drawing, then use the letters to fingerspell a word.'], items: letters },
-    { id: 'numbers', titles: ['الأرقام', 'Numbers'], lead: ['تدرّب على الأرقام من 0 إلى 20، ثم جرّب 40 و50 في المجموعة الرابعة. اتبع الأسهم أو ترتيب اللقطات.', 'Practise the numbers from 0 to 20, then try 40 and 50 in Set 4. Follow the arrows or panels.'], items: numberCards },
+    { id: 'numbers', titles: ['الأرقام', 'Numbers'], lead: ['تدرّب على الأرقام من 0 إلى 20، ثم جرّب العشرات في المجموعتين الرابعة والخامسة. اتبع الأسهم أو ترتيب اللقطات.', 'Practise the numbers from 0 to 20, then try the tens in Sets 4 and 5. Follow the arrows or the numbered panels.'], items: numberCards },
     { id: 'greetings', titles: ['الكلمات', 'Words'] },
     { id: 'game', titles: ['لعبة الإشارات', 'Sign game'] },
     { id: 'conversations', titles: ['محاكاة يوم مع الأصدقاء', 'A day with friends'] },
@@ -143,6 +143,8 @@ const SignLanguageLessons = (() => {
       numberPractice: 'اختَر 16 من المجموعة الثالثة. حدّد اليد القريبة من علامة ⊗، ثم تتبَّع السهم. جرّب مع 17. في الإشارتين تبقى اليد اليسرى مفتوحة وثابتة على جانبها، وتتحرّك اليد اليمنى نحو يمينك.',
       tensPracticeTitle: 'أربعون أم خمسون؟',
       tensPractice: 'افتح المجموعة الرابعة وقارن 40 و50. في الرسمين تتبع اليد القوس نفسه. عدّ الأصابع الممدودة في كل رسم، ثم جرّب مع صديق أن يتعرّف على الرقم من وضع الإبهام.',
+      pairedTensTitle: 'سبعون أم ثمانون؟',
+      pairedTens: 'افتح المجموعة الخامسة وقارن اللقطة الأولى للعددين 70 و80. في أيّ رسم تتجه الإصبعان إلى أعلى؟ وفي أيّ رسم تتجهان إلى أسفل؟ تحقّق من إجابتك بقراءة وصف البطاقتين، ثم لاحظ كيف تنثني الإصبعان في اللقطة الثانية.',
       familyPracticeTitle: 'من أين تبدأ إشارة «جدّة»؟',
       familyPractice: 'افتح بطاقة «جدّة» في المجموعة الأولى. ابحث عن نقطة البداية قرب الصدغ، ثم تتبّع السهم. قارن اللقطة الثانية ببطاقة «جدّ». ما شكل اليد تحت الذقن في الرسمين؟',
       simIntro: 'اختر صورة الإشارة التي تناسب الموقف. يمكنك المحاولة أكثر من مرة.', step: 'الموقف', choose: 'اختر الإشارة رقم', correct: 'أحسنت! الإشارة هي', retry: 'حاول مرة أخرى. انظر إلى موضع اليد.', nextScene: 'الموقف التالي', finish: 'أنهِ اللعبة',
@@ -212,6 +214,8 @@ const SignLanguageLessons = (() => {
       numberPractice: 'Choose 16 in Set 3. Find the hand beside the ⊗ mark, then follow the arrow. Try it with 17. In both signs, the open left hand stays still on its side and the right hand moves to your right.',
       tensPracticeTitle: 'Forty or fifty?',
       tensPractice: 'Open Set 4 and compare 40 and 50. The hand follows the same arc in both drawings. Count the extended fingers in each one, then see if a partner can tell which number you sign by looking at your thumb.',
+      pairedTensTitle: 'Seventy or eighty?',
+      pairedTens: 'Open Set 5 and compare panel 1 for 70 and 80. In which drawing do both fingers point up? In which do they point down? Check the card descriptions, then see how the fingers curl in panel 2.',
       familyPracticeTitle: 'Where does “Grandmother” start?',
       familyPractice: 'Open the “Grandmother” card in Set 1. Find the starting dot beside the temple and follow the arrow. Compare the second panel with the “Grandfather” card. Which handshape do you see under the chin in both drawings?',
       simIntro: 'Choose the picture that fits the situation. You can try again.', step: 'Scene', choose: 'Choose sign', correct: 'Great work! The sign is', retry: 'Try again. Look at the position of the hand.', nextScene: 'Next scene', finish: 'Finish',
@@ -478,7 +482,8 @@ const SignLanguageLessons = (() => {
       ${comparisons[unit.id] ? contrast(comparisons[unit.id].choices, english, text.compare[unit.id]) : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
-      ${unit.id === 'numbers' ? `<details class="sign-kids-note"><summary>${text.tensPracticeTitle}</summary><p>${text.tensPractice}</p></details>` : ''}
+      ${unit.id === 'numbers' ? `<details class="sign-kids-note"><summary>${text.tensPracticeTitle}</summary><p>${text.tensPractice}</p></details>
+        <details class="sign-kids-note"><summary>${text.pairedTensTitle}</summary><p>${text.pairedTens}</p></details>` : ''}
       <div class="sign-kids-actions">${after ? `<a href="#sign-language=${after.id}">${text.nextLesson} · ${after.titles[language]}</a>` : ''}<a href="#sign-language=game">${text.playNow}</a></div>
     </section>`;
   }
