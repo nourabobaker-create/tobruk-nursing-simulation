@@ -281,6 +281,15 @@ const SignLanguageLessons = (() => {
       feedback: ['أحسنت! في «يكسر» تتباعد قبضتان. في «يفتح» تبتعد اليدان وهما مفتوحتان، وفي «يغلق» تلتقي أطراف الأصابع.', 'Well done! For “Break”, two fists move apart. For “Open”, open hands move apart. For “Close”, the fingertips meet.'],
     },
     {
+      id: 'find-the-door',
+      title: ['باب الغرفة', 'The room door'],
+      prompt: ['وجدتَ مفتاحًا قرب باب الغرفة. أيّ رسم يُظهر إشارة «باب»؟', 'You found a key beside the room door. Which drawing shows the sign for “Door”?'],
+      choices: ['key', 'window', 'door'],
+      answer: 'door',
+      retry: ['ابحث عن يد ثابتة عند علامة ⊗ ويد مفتوحة تتّبع قوسًا إلى أسفل.', 'Look for one hand held still at the ⊗ mark and an open hand following a downward arc.'],
+      feedback: ['أحسنت! في «باب» تبقى اليسرى ثابتة، وفي «نافذة» تتحرّك اليدان إلى الجانبين، وفي «مفتاح» تتبّع قبضة واحدة القوس.', 'Well done! For “Door”, the left hand stays still. For “Window”, both hands move apart. For “Key”, one fist follows the arc.'],
+    },
+    {
       id: 'bench',
       title: ['المقعد القريب', 'The nearby bench'],
       prompt: ['وجدت مكانًا بجانبك لجلوس صديقك. أيّ رسم يمثّل «هنا»؟', 'There is a seat right beside you for your friend. Which drawing shows “Here”?'],
@@ -379,6 +388,7 @@ const SignLanguageLessons = (() => {
       fruit: '<path d="M126 110h73l-13 20h-47z" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><circle cx="162" cy="91" r="19" fill="#f4a64e" stroke="#9e542f" stroke-width="2.5"/><path d="M163 73q6-17 21-10-4 11-21 10z" fill="#6da471" stroke="#486e52" stroke-width="2"/>',
       'set-the-table': '<path d="M122 117h83" stroke="#946237" stroke-width="4" stroke-linecap="round"/><ellipse cx="164" cy="109" rx="24" ry="7" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><path d="M133 89v23m-6-23v8q6 8 12 0v-8" fill="none" stroke="#486787" stroke-width="2.5" stroke-linecap="round"/>',
       'share-a-biscuit': '<path d="M159 82a21 21 0 0 0 0 42l-3-10 5-7-4-10zM168 82l-2 14 5 11-6 8 3 9a21 21 0 0 0 0-42z" fill="#efbc7b" stroke="#946237" stroke-width="2.5" stroke-linejoin="round"/><path d="M151 95h1m-5 15h1m26-16h1m4 16h1" stroke="#946237" stroke-width="3.5" stroke-linecap="round"/>',
+      'find-the-door': '<path d="M139 130V71h49v59z" fill="#efc98e" stroke="#946237" stroke-width="2.5"/><path d="M146 123V79h35v44" fill="none" stroke="#946237" stroke-width="2"/><circle cx="174" cy="103" r="3" fill="#946237"/>',
       bench: '<path d="M127 112h74v13h-74zM138 126v13m52-13v13M132 110V95h65v15" fill="#f3ba69" stroke="#946237" stroke-width="3"/>',
       sunny: '<path d="M140 103q0-25 24-25t24 25l-8 12h-34z" fill="#efa183" stroke="#663d50" stroke-width="2.5"/><ellipse cx="164" cy="111" rx="33" ry="8" fill="#ffd178" stroke="#663d50" stroke-width="2.5"/>',
       kite: '<path d="m257 27 24 22-22 30-21-32z" fill="#e58873" stroke="#694f5e" stroke-width="2"/><path d="m257 27 2 52m-21-32 43 2m-22 30q-3 12 7 15t10 12" fill="none" stroke="#694f5e" stroke-width="2"/>',
