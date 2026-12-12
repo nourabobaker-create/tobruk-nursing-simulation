@@ -8,6 +8,22 @@ const wheel=(x,y,rad=17)=>c(x,y,rad,'#526c60')+c(x,y,rad-6,'#f7f7ee');
 const board=r(45,32,231,169,'#fdfcf3',4)+r(36,195,249,12,'#9eb6a5',2)+r(64,56,80,53,'#d8e9db',3)+r(168,56,82,53,'#eddbb4',3)+r(64,129,80,50,'#e8dfcf',3)+r(168,129,82,50,'#d5e5e8',3);
 const caseKit=r(66,83,192,128,'#507d67',15)+p('M120 81V56H198V81','fill="none" stroke-width="10"')+r(144,108,35,72,'#fcf8e7',2)+r(125,127,73,34,'#fcf8e7',2);
 const shapes={
+ 'volume-incentive-spirometer': `
+   <g direction="ltr">
+     ${p('M196 180C237 224 275 206 265 154L251 101','fill="none" stroke="#749c93" stroke-width="10"')}
+     ${p('M196 180C237 224 275 206 265 154L251 101','fill="none" stroke="#d3e7de" stroke-width="6"')}
+     ${p('M245 103L238 80L254 73L260 99Z','fill="#a8ccd0"')}
+     ${r(47,27,164,174,'#e3f0eb',13)}
+     ${r(67,43,63,143,'#fafaf0',5)}
+     ${r(68,120,61,13,'#649775',0)}
+     ${r(178,61,20,98,'#f4f5eb',7)}
+     ${c(188,108,6,'#7da8ae')}
+     ${p('M173 95h7 M173 122h7','fill="none"')}
+     ${[0,500,1000,1500,2000].map((value,i)=>p('M123 '+(180-30*i)+'h12')+t(155,184-30*i,value,12)).join('')}
+     ${t(154,43,'mL',13)}
+     ${p('M54 83L66 90L54 97Z','fill="#c36d32" stroke="#894820"')}
+     ${r(40,196,181,15,'#8eb3a0',6)}
+   </g>`,
  'peak-flow-meter': `
    <g direction="ltr">
      ${r(63,80,238,92,'#d4e7dc',26)}

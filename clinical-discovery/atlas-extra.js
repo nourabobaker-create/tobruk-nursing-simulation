@@ -94,3 +94,18 @@ add(
   'Mouthpiece at the narrow end · numbered scale · triangular pointer resting at 400 L/min. An inhaler delivers medicine, while this meter measures airflow.|قطعة الفم عند الطرف الضيق · تدريج مرقّم · مؤشر مثلث عند 400 لتر/دقيقة. يوصل جهاز الاستنشاق الدواء، أما هذا المقياس فيقيس تدفّق الهواء.',
   ['peakFlowNHS'], {checked: '7 Dec 2026|7 ديسمبر 2026', related: ['inhaler']}
 );
+
+window.ATLAS_SOURCES.incentiveSpirometryMSK = [
+  'Memorial Sloan Kettering Cancer Center · How to use your incentive spirometer',
+  'https://www.mskcc.org/cancer-care/patient-education/how-use-your-incentive-spirometer'
+];
+add(
+  'volume-incentive-spirometer', 'devices',
+  'Volume-oriented incentive spirometer|مقياس التنفس التحفيزي الحجمي', 'volume-incentive-spirometer',
+  'Follow the tube from the mouthpiece to the upright chamber. During a slow, deep breath in, the piston rises along a scale marked in millilitres (mL).|تتبّع الأنبوب من قطعة الفم إلى الحجرة القائمة. عند أخذ شهيق بطيء وعميق يرتفع المكبس على طول تدريج بالملليلتر (مل).',
+  'The device gives visual feedback during deep-breathing exercises, for example during recovery after surgery. The main scale shows the volume of air breathed in. The smaller side indicator gives feedback on the speed of inhalation.|يساعد الجهاز الشخص على متابعة شهيقه بصريًا أثناء تمارين التنفس العميق، مثل التمارين خلال التعافي بعد الجراحة. يُظهر التدريج الرئيسي حجم الهواء المستنشَق، ويبيّن المؤشر الجانبي الصغير سرعة الشهيق.',
+  'In the fictional example, which volume did the person reach? Follow the top edge of the green piston to the scale: 1000 mL. The orange triangular marker points to a practice goal of 1500 mL. The achieved volume for this breath is 1000 mL.|في المثال الافتراضي، ما الحجم الذي بلغه الشخص؟ تتبّع الحافة العليا للمكبس الأخضر حتى التدريج فتجد 1000 مل. تشير العلامة البرتقالية المثلثة إلى هدف التمرين في هذا المثال وهو 1500 مل. إذن الحجم الذي تحقق في هذا الشهيق هو 1000 مل.',
+  'Recognise the piston, adjustable marker and flow indicator. Compare the two devices by direction and unit: this spirometer shows inhaled volume in mL. A peak flow meter shows peak expiratory flow in L/min.|تعرّف إلى المكبس والعلامة القابلة للضبط ومؤشر التدفّق. وللتمييز بين الجهازين، لاحظ اتجاه النفس ووحدة القياس. يعرض هذا المقياس حجم الشهيق بالملليلتر، ويعرض مقياس ذروة جريان الزفير أقصى تدفّق أثناء الزفير باللتر في الدقيقة.',
+  ['incentiveSpirometryMSK', 'peakFlowNHS'],
+  {checked: '12 Dec 2026|12 ديسمبر 2026', related: ['peak-flow-meter']}
+);
