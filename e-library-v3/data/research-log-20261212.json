@@ -10272,7 +10272,19 @@
     "تعزيز التطبيق في السنة الأولى وبحث سلامة إعطاء الأدوية الوريدية ورعاية المصابين بالعربية والإنجليزية."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "curriculum_mapping": "Partial course-level support; prior mappings preserved."
+    "publication_status": "published",
+    "curriculum_mapping": "Partial course-level support; prior mappings preserved.",
+    "public_verification": {
+      "batch_commit": "0c7371289a0d0fd437d230c7bb8d41d81efe419f",
+      "pages_run_id": 48983185341,
+      "checked_at": "2026-12-12",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "checks": [
+        "GitHub Pages build and deployment completed successfully",
+        "Seven public library files matched the exact batch files",
+        "The public index includes the new JS bundle and the public source report contains the 12 December verification section",
+        "Rendered public catalogue showed 3990 entries and the Arabic public search returned the 12 December study on injection safety in Shahhat"
+      ]
+    }
   }
 }
