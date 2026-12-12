@@ -92,9 +92,10 @@ const SignKidsDailyArt = (() => {
       ${arrow('M111 155q7-11 14 0t14 0 14 0 14 0', [[167,155,45]])}`,
     hear: () => `${person(166, 'right')}${arms('119 146', '94 174', '113 140')}
       ${hand('cupped', 113, 140, -83, false, true)}`,
-    wake: () => `${person(171)}${arms('126 145', '89 147', '107 98')}
-      ${hand('hook', 107, 98, -12, false, true)}
-      ${arrow('M145 78l4 27', [[145,78,-99],[149,105,81]])}`,
+    wake: () => `${person(171)}${arms('126 145', '89 147', '101 98')}
+      ${hand('hook', 101, 98, -12, false, true)}
+      ${arrow('M145 78l4 27', [[145,78,-99],[149,105,81]])}
+      <path d="M141 92l12-2" stroke="${palette.arrow}" stroke-width="3" stroke-linecap="round"/>`,
     open: () => `${person()}${arms('108 145', '106 196', '73 173')}${arms('192 145', '194 196', '227 173')}
       ${hand('flat', 74, 171, 195, true, true)}${hand('flat', 226, 171, -15, false, true)}
       ${arrow('M142 182q-24 12-48-3m64 3q24 12 48-3', [[94,179,-148],[206,179,-32]])}
@@ -103,7 +104,13 @@ const SignKidsDailyArt = (() => {
       ${hand('flat', 109, 177, 0)}${hand('flat', 191, 177, 180, true)}`,
     help: () => `${person(196, 'left')}${arms('215 152', '191 202', '122 188')}${hand('flat', 122, 188, 187, true, true)}
       ${arms('161 141', '145 172', '122 173')}${hand('flat', 122, 173, 173)}
-      ${arrow('M119 152h-39', [[80,152,180]])}`,
+      ${arrow('M119 152h-39', [[80,152,180]])}
+      <path d="M119 145v14" stroke="${palette.arrow}" stroke-width="3" stroke-linecap="round"/>`,
+    'break-apart': () => `${person()}
+      ${arms('105 145', '76 182', '94 182')}${arms('195 145', '224 182', '206 182')}
+      ${hand('fist', 94, 184, -28)}${hand('fist', 206, 184, 208, true)}
+      ${arrow('M144 155q-19-20-29 9m41-9q19-20 29 9', [[115,164,110],[185,164,70]])}
+      <circle cx="144" cy="155" r="3.6" fill="${palette.arrow}"/><circle cx="156" cy="155" r="3.6" fill="${palette.arrow}"/>`,
     silent: () => `${person(143, 'right')}${arms('109 149', '140 189', '166 139')}
       ${hand('point', 166, 139, -78)}`,
     think: () => `${person(157, 'right')}${arms('112 145', '75 151', '92 116')}
@@ -209,10 +216,10 @@ const SignKidsDailyArt = (() => {
     ['afraid', 'feelings', 'خائف', 'Afraid', 95, 'ثبّت يدك اليسرى عند علامة ⊗، وراحتها إلى أعلى. وجّه السبابة والوسطى اليمنيين إلى الكف، وحرّكهما قليلًا ذهابًا وإيابًا.', 'Keep your left hand still at the ⊗ mark, palm up. Point your right index and middle fingers down towards it and move them a little back and forth.'],
     ['tired', 'feelings', 'تعبان', 'Tired', 98, 'ضع ساعدك الأيسر أمامك. اجعل يدك اليمنى فوقه على شكل قبضة خفيفة، واتبع السهم المتموّج نحو جسمك.', 'Hold your left forearm across your body. Place your loosely closed right hand above it. Follow the wavy arrow towards your body.'],
     ['hear', 'actions', 'يسمع', 'Hear', 219, 'قرّب يدك اليمنى المفتوحة والمقوّسة قليلًا من أذنك اليمنى. دع الأصابع تشير لأعلى.', 'Cup your open right hand beside your right ear, with the fingers pointing up.'],
-    ['wake', 'actions', 'يستيقظ', 'Wake up', 219, 'اجعل السبابة والإبهام في يدك اليمنى على شكل قوس صغير قرب طرف العين. لاحظ الحركة القصيرة أعلى وأسفل في الرسم.', 'Make a small C with your right thumb and index finger beside the outer corner of your eye. Follow the short up-and-down cue.'],
+    ['wake', 'actions', 'يستيقظ', 'Wake up', 219, 'اجعل السبّابة والإبهام في يدك اليمنى على شكل قوس صغير عند الزاوية الخارجية للعين. حرّك اليد قليلًا إلى أعلى وأسفل وفق السهم ذي الرأسين، ولاحظ الخطّ القصير في وسطه.', 'Make a small C with your right thumb and index finger beside the outer corner of your eye. Move your hand a little up and down along the two-headed arrow, and look for the short crossbar in the middle.'],
     ['open', 'actions', 'يفتح', 'Open', 220, 'ابدأ ويداك متقاربتان عند النقطتين، وراحتاهما نحو من أمامك. باعد بين يديك باتّباع السهمين المقوّسين.', 'Start with your hands close together at the two dots, palms facing forward. Follow the curved arrows to move your hands apart.'],
     ['close', 'actions', 'يغلق', 'Close', 220, 'ضع يديك أفقيّتين أمام الصدر بحيث تتلاقى أطراف الأصابع في الوسط، ويظهر ظهر اليدين.', 'Hold your hands horizontally in front of your chest. Bring the fingertips together at the middle, with the backs of your hands showing.'],
-    ['help', 'actions', 'يساعد', 'Help', 222, 'افتح يدك اليسرى والكفّ إلى أعلى. ضع يدك اليمنى فوقها والكفّ إلى أسفل، ثم ادفعهما معًا قليلًا نحو الأمام.', 'Hold your left palm facing up. Place your right hand on top, palm down, then move both hands a little forward.'],
+    ['help', 'actions', 'يساعد', 'Help', 222, 'افتح يدك اليسرى وراحتها إلى أعلى. ضع اليمنى فوقها وراحتها إلى أسفل. ابدأ عند الخطّ القصير وحرّكهما معًا إلى الأمام باتّجاه السهم.', 'Hold your left hand open, palm up. Place the right hand on top, palm down. Start at the short line and move both hands forward along the arrow.'],
     ['silent', 'actions', 'يسكت', 'Be quiet', 219, 'ارفع سبابة اليد اليمنى عموديًّا أمام شفتيك مع ثني باقي الأصابع.', 'Hold your right index finger upright in front of your lips. Curl the other fingers.'],
     ['think', 'actions', 'يفكّر', 'Think', 222, 'قرّب سبابة اليد اليمنى من جانب رأسك. حرّكها في دائرة صغيرة باتجاه السهم.', 'Bring your right index finger beside your temple. Move it in a small circle in the arrow’s direction.'],
     ['bathe', 'actions', 'يستحمّ', 'Bathe', 224, 'ضع راحة يدك اليمنى فوق رأسك وراحة يدك اليسرى على صدرك. حرّك كلّ يد في دائرة باتّجاه سهمها في الرسم.', 'Place your right palm on top of your head and your left palm on your chest. Move each hand in a circle in the direction of its arrow.'],
@@ -246,6 +253,7 @@ const SignKidsDailyArt = (() => {
     ['worried', 'feelings', 'قلق', 'Worried', 94, 'قرّب يديك من صدرك وأصابعك منحنية قليلًا. حرّك اليمنى إلى أعلى واليسرى إلى أسفل وفق السهمين المتقطّعين.', 'Hold your hands near your chest with the fingers slightly curved. Move your right hand up and your left hand down, following the two dashed arrows.'],
     ['confused', 'feelings', 'مرتبك', 'Confused', 94, 'افتح أصابع يديك، وقرّب اليسرى من جانب رأسك وارفع اليمنى قرب الجبهة. حرّك كلّ يد ذهابًا وإيابًا بحسب سهمها المتقطّع.', 'Open your fingers, bringing your left hand beside your head and raising your right near your forehead. Move each hand back and forth along its dashed arrow.'],
     ['crying', 'feelings', 'بكاء', 'Crying', 98, 'قرّب يدك اليمنى من وجهك مع ترك فراغ بين السبّابة والإبهام. حرّك اليد صعودًا ونزولًا باتجاه السهم المتقطّع.', 'Bring your right hand near your face with a gap between your index finger and thumb. Move the hand up and down along the dashed arrow.'],
+    ['break-apart', 'actions', 'يكسر', 'Break', 221, 'اقبض يديك أمامك. ابدأ عند النقطتين المتقاربتين، ثم باعد بين القبضتين باتّباع السهمين المقوّسين.', 'Make two fists in front of you. Start at the two dots close together, then move your fists apart along the curved arrows.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
