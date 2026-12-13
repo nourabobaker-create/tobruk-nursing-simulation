@@ -128,8 +128,8 @@ const SignKidsCommunityArt = (() => {
       'افتح الإبهام والسبّابة من يدك اليمنى على جانبي الذقن، مع ثني باقي الأصابع.',
       'Spread the right thumb and index finger on either side of your chin and curl the other fingers.'),
     card('green', 'colors', 228, 'أخضر', 'Green',
-      'مدّ سبّابة اليمنى أفقيًا تحت ذقنك وأبقِ باقي الأصابع مثنية.',
-      'Extend your right index finger horizontally just under your chin and curl the other fingers.'),
+      'مدّ السبّابة والوسطى من يدك اليمنى معًا بشكل أفقي تحت ذقنك، نحو يسارك. اثنِ باقي الأصابع.',
+      'Extend your right index and middle fingers together horizontally beneath your chin, pointing towards your left. Curl the other fingers.'),
     card('yellow', 'colors', 228, 'أصفر', 'Yellow',
       'قرّب طرفي الإبهام والسبّابة من بعضهما بجانب الخد الأيمن، ثم افتح الفرجة بينهما كما في اللقطة الثانية.',
       'Bring the right thumb and index finger tips close together beside your right cheek. Then open the gap between them as shown in the second drawing.'),
@@ -145,6 +145,9 @@ const SignKidsCommunityArt = (() => {
     card('silver', 'colors', 229, 'فضّي', 'Silver',
       'اثنِ أصابع يدك اليمنى واترك السبّابة أعلى اليد وطرفها منحنيًا. أبقِ اليد ثابتة وحرّك السبّابة وحدها صعودًا ونزولًا عند علامة F.',
       'Curl the fingers of your right hand, leaving the index finger above the hand with its tip bent. Keep the hand still and move only the index finger up and down at the F mark.'),
+    card('purple', 'colors', 227, 'بنفسجي', 'Purple',
+      'ضع طرفَي السبّابة والوسطى من يدك اليمنى عند خدّك الأيمن قرب الأنف. في اللقطة الثانية اجعل ساعدك أقرب إلى الأفقي، مع بقاء الطرفين عند الخدّ.',
+      'Place the tips of your right index and middle fingers at your right cheek near your nose. In panel 2, bring your forearm closer to horizontal, keeping the two fingertips at your cheek.'),
   ];
 
   function sleeve(start, elbow, wrist) {
@@ -422,7 +425,19 @@ const SignKidsCommunityArt = (() => {
   }
 
   function green() {
-    return `${body(151)}${face(151)}${sleeve('115 145', '91 150', '121 130')}${hand('point', 121, 130, 77, true, .87)}`;
+    return `${body(151)}${face(151)}${sleeve('115 145', '91 150', '117 119')}${hand('closePair', 117, 119, 74, false, .83)}`;
+  }
+
+  function purple() {
+    const frame = (shift, wristX, wristY, angle) => `<g transform="translate(${shift} 45) scale(.64)">
+      ${body(110)}${face(110)}
+      ${sleeve('74 143', '40 153', `${wristX} ${wristY}`)}
+      ${hand('closePair', wristX, wristY, angle, false, .87)}
+    </g>`;
+    return `${frame(15, 57, 128, 39)}${frame(155, 43, 113, 63)}
+      <circle cx="71" cy="32" r="13" fill="#e0ecde"/><circle cx="211" cy="32" r="13" fill="#e0ecde"/>
+      <text x="71" y="37" text-anchor="middle" font-size="14" font-weight="700" fill="${palette.ink}">1</text>
+      <text x="211" y="37" text-anchor="middle" font-size="14" font-weight="700" fill="${palette.ink}">2</text>`;
   }
 
   function yellow() {
@@ -470,7 +485,7 @@ const SignKidsCommunityArt = (() => {
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
     saturday, sunday, monday, tuesday, wednesday, thursday, friday,
     'clock-time': clockTime, minute: () => timeByMouth(false), year: () => timeByMouth(true),
-    black, brown, blue, red, white, green, yellow, pink, grey, 'orange-colour': orange, silver,
+    black, brown, blue, red, white, green, yellow, pink, grey, 'orange-colour': orange, silver, purple,
   };
 
   function render(id) {

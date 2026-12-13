@@ -145,6 +145,8 @@ const SignLanguageLessons = (() => {
       tensPractice: 'افتح المجموعة الرابعة وقارن 40 و50. في الرسمين تتبع اليد القوس نفسه. عدّ الأصابع الممدودة في كل رسم، ثم جرّب مع صديق أن يتعرّف على الرقم من وضع الإبهام.',
       pairedTensTitle: 'سبعون أم ثمانون؟',
       pairedTens: 'افتح المجموعة الخامسة وقارن اللقطة الأولى للعددين 70 و80. في أيّ رسم تتجه الإصبعان إلى أعلى؟ وفي أيّ رسم تتجهان إلى أسفل؟ تحقّق من إجابتك بقراءة وصف البطاقتين، ثم لاحظ كيف تنثني الإصبعان في اللقطة الثانية.',
+      colourPairTitle: 'عند الخدّ أم تحت الذقن؟',
+      colourPair: 'افتح «أخضر» في المجموعة الأولى و«بنفسجي» في المجموعة الثانية. ابحث عن السبّابة والوسطى في الرسمين. أيّ لون تُرى فيه الإصبعان عند الخدّ؟ اختر بطاقة ثم تحقّق من وصفها.',
       familyPracticeTitle: 'من أين تبدأ إشارة «جدّة»؟',
       familyPractice: 'افتح بطاقة «جدّة» في المجموعة الأولى. ابحث عن نقطة البداية قرب الصدغ، ثم تتبّع السهم. قارن اللقطة الثانية ببطاقة «جدّ». ما شكل اليد تحت الذقن في الرسمين؟',
       simIntro: 'اختر صورة الإشارة التي تناسب الموقف. يمكنك المحاولة أكثر من مرة.', step: 'الموقف', choose: 'اختر الإشارة رقم', correct: 'أحسنت! الإشارة هي', retry: 'حاول مرة أخرى. انظر إلى موضع اليد.', nextScene: 'الموقف التالي', finish: 'أنهِ اللعبة',
@@ -216,6 +218,8 @@ const SignLanguageLessons = (() => {
       tensPractice: 'Open Set 4 and compare 40 and 50. The hand follows the same arc in both drawings. Count the extended fingers in each one, then see if a partner can tell which number you sign by looking at your thumb.',
       pairedTensTitle: 'Seventy or eighty?',
       pairedTens: 'Open Set 5 and compare panel 1 for 70 and 80. In which drawing do both fingers point up? In which do they point down? Check the card descriptions, then see how the fingers curl in panel 2.',
+      colourPairTitle: 'At the cheek or beneath the chin?',
+      colourPair: 'Open “Green” in Set 1 and “Purple” in Set 2. Find the index and middle fingers in both drawings. Which colour has both fingers at the cheek? Choose a card and check its description.',
       familyPracticeTitle: 'Where does “Grandmother” start?',
       familyPractice: 'Open the “Grandmother” card in Set 1. Find the starting dot beside the temple and follow the arrow. Compare the second panel with the “Grandfather” card. Which handshape do you see under the chin in both drawings?',
       simIntro: 'Choose the picture that fits the situation. You can try again.', step: 'Scene', choose: 'Choose sign', correct: 'Great work! The sign is', retry: 'Try again. Look at the position of the hand.', nextScene: 'Next scene', finish: 'Finish',
@@ -316,7 +320,15 @@ const SignLanguageLessons = (() => {
       retry: ['ابحث عن السهم المتّجه إلى الأمام نحو المكان البعيد.', 'Look for the arrow that points forward towards the distant spot.'],
       feedback: ['أحسنت! في «هناك» تتحرّك اليد إلى الأمام باتجاه السهم، وفي «هنا» تشير السبّابة إلى أسفل.', 'Well done! For “There”, the hand moves forward along the arrow. For “Here”, the index finger points down.'],
     },
-    { id: 'color', title: ['طائرة بلون جميل', 'A colourful kite'], prompt: ['طائرتكما لونها أحمر. أي رسم يعني «أحمر»؟', 'Your kite is red. Which drawing signs “red”?'], choices: ['green','red','yellow'], answer: 'red' },
+    {
+      id: 'color',
+      title: ['طائرة بلون جميل', 'A colourful kite'],
+      prompt: ['طائرتكما لونها أحمر. أي رسم يعني «أحمر»؟', 'Your kite is red. Which drawing signs “red”?'],
+      choices: ['green', 'red', 'yellow'],
+      answer: 'red',
+      retry: ['ابحث عن سبّابة واحدة عند الشفتين وسهم متقطّع.', 'Look for one index finger at the lips and a dashed arrow.'],
+      feedback: ['أحسنت! في «أحمر» تظهر سبّابة واحدة عند الشفتين. في «أخضر» تظهر السبّابة والوسطى معًا تحت الذقن.', 'Well done! For “Red”, one index finger is at the lips. For “Green”, the index and middle fingers are together beneath the chin.'],
+    },
     {
       id: 'garden-cat',
       title: ['قطّة في الحديقة', 'A cat in the garden'],
@@ -487,6 +499,7 @@ const SignLanguageLessons = (() => {
       daily: [text.dailyPracticeTitle, text.dailyPractice],
       numbers: [text.numberPracticeTitle, text.numberPractice],
       family: [text.familyPracticeTitle, text.familyPractice],
+      colors: [text.colourPairTitle, text.colourPair],
     }[unit.id];
     return `${unit.kind === 'words' ? wordNav(unit, language, text) : ''}<section class="sign-kids-stage" id="signKidsStage" aria-labelledby="signKidsLessonHeading">
       <h2 id="signKidsLessonHeading">${unit.titles[language]}</h2><p class="sign-kids-instruction">${unit.lead[language]}</p>
