@@ -55,3 +55,31 @@ window.ATLAS_CHARTS.push({
   refs: ["bladderDiary"],
   related: ["chart-fluid"]
 });
+
+window.ATLAS_SOURCES.sleepDiaryNHLBI = [
+  "NHLBI · Sleep Diary",
+  "https://www.nhlbi.nih.gov/resources/sleep-diary"
+];
+window.ATLAS_CHARTS.push({
+  id: "chart-sleep-diary",
+  cat: "charts",
+  art: "chart",
+  title: "Sleep diary|مفكّرة النوم",
+  checked: "13 Dec 2026|13 ديسمبر 2026",
+  about: "An adult describes two fictional nights. Both lasted eight hours from bedtime to getting up. On which night does the diary suggest more sleep? In this example the person tried to sleep as soon as they went to bed and got up at their final awakening.|يصف شخص بالغ ليلتين افتراضيتين. في كلتيهما مرّت ثماني ساعات بين الذهاب إلى الفراش والنهوض منه. في أيّ ليلة تشير المفكّرة إلى نوم أطول؟ في هذا المثال بدأ الشخص محاولة النوم فور استلقائه ونهض فور استيقاظه الأخير.",
+  fields: [
+    {label: "Night|الليلة", help: "Read one row for each overnight period.|اقرأ صفًا واحدًا لكل ليلة."},
+    {label: "Bedtime|وقت الذهاب إلى الفراش", help: "Start counting time in bed here. The first minutes may be spent awake.|من هذا الوقت يبدأ حساب المدة في الفراش، وقد تمرّ الدقائق الأولى والشخص مستيقظ."},
+    {label: "Got up|وقت النهوض", help: "This clock time falls on the following morning.|يقع وقت النهوض في صباح اليوم التالي."},
+    {label: "Minutes to fall asleep|دقائق حتى بدء النوم", help: "This is the estimated wait before first falling asleep.|هي المدة التي يقدّر الشخص أنها انقضت قبل أن يغفو أول مرة."},
+    {label: "Awakenings during sleep|مرات الاستيقاظ أثناء النوم", help: "Count the awakenings between falling asleep and the final morning awakening.|احسب مرات الاستيقاظ بين بدء النوم والاستيقاظ الصباحي الأخير."},
+    {label: "Minutes awake across those awakenings|مجموع دقائق اليقظة خلال تلك المرات", help: "This is the combined duration of all the awakenings in this row. Subtract it once.|هذا مجموع مدد الاستيقاظ في تلك الليلة. اطرحه مرة واحدة عند تقدير مدة النوم."}
+  ],
+  rows: [
+    ["Night 1|الليلة الأولى", "22:45", "06:45", "20", "2", "30"],
+    ["Night 2|الليلة الثانية", "22:45", "06:45", "10", "3", "10"]
+  ],
+  read: "Each row spans 480 minutes across midnight. On night 1, subtract 20 minutes before sleep and 30 awake during the night: 430 minutes asleep (7 h 10 min). On night 2, subtract 10 minutes for each of those two periods: 460 minutes asleep (7 h 40 min). The second night had one more awakening, yet estimated sleep was 30 minutes longer.|تمتد كل ليلة عبر منتصف الليل وتغطي 480 دقيقة. في الليلة الأولى نطرح 20 دقيقة قبل بدء النوم و30 دقيقة يقظة أثناء الليل، فتبقى 430 دقيقة نوم (7 ساعات و10 دقائق). وفي الثانية نطرح 10 دقائق قبل النوم و10 دقائق يقظة أثناءه، فتبقى 460 دقيقة نوم (7 ساعات و40 دقيقة). زادت مرات الاستيقاظ في الليلة الثانية مرة واحدة، ومع ذلك زادت مدة النوم المقدّرة 30 دقيقة.",
+  pitfalls: "Keep counts and minutes in their own columns. On night 2, the 10 minutes awake already include all three awakenings. Record sleep duration as an estimate based on the person’s recollection.|انتبه لوحدة كل عمود. في الليلة الثانية تشمل دقائق اليقظة العشر مرات الاستيقاظ الثلاث مجتمعة. سجّل مدة النوم بوصفها تقديرًا مبنيًا على ما يتذكّره الشخص.",
+  refs: ["sleepDiaryNHLBI"]
+});
