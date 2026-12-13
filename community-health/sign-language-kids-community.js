@@ -70,6 +70,9 @@ const SignKidsCommunityArt = (() => {
     card('key', 'place', 52, 'مفتاح', 'Key',
       'اقبض يدك اليمنى قبضة خفيفة قرب الخصر. اتّبع القوس إلى يمينك حتى الخطّ القصير، كما في الرسم.',
       'Make a loose right fist near your waist. Follow the arc to your right until you reach the short line, as shown.'),
+    card('between', 'place', 232, 'بين', 'Between',
+      'ارفع الإبهام والخنصر في يدك اليسرى واثنِ الأصابع الثلاثة الباقية. ضع يدك اليمنى مثنيّة الأصابع قرب طرف الخنصر الأيسر، كما في الرسم.',
+      'Raise your left thumb and little finger and curl the other three fingers. Hold your right hand with the fingers curled beside the tip of your left little finger, as shown.'),
     card('today', 'time', 179, 'اليوم', 'Today',
       'مدّ إبهام اليمنى وخنصرها، واثنِ الأصابع الثلاثة الباقية، ثم حرّك اليد إلى الأسفل.',
       'Extend the thumb and little finger of your right hand, fold the three middle fingers, then lower the hand.'),
@@ -193,6 +196,7 @@ const SignKidsCommunityArt = (() => {
     fist: ['M-8 6l-4-17q-2-11 4-17l7-6q6-4 10 1 5-3 9 1 5-2 9 3 5 0 6 7 1 13-8 20l-7 8z', 'M-1-27q6 1 8 6m3-10 4 9m5-8 4 9m-27 3q7 6 14 3'],
     thumb: ['M-9 6l-3-16q-3-11 2-19 4-6 9-5 4-4 9-1 5-3 10 1l4-15q2-6 7-4 5 2 4 8l-3 22q-2 14-12 22l-3 7z', 'M-3-28l1 7m9-9 2 8m8-8 2 8m-26 4q7 4 14 3'],
     shaka: ['M-7 6l-7-16-10-14-5-12q-2-6 3-8 5-2 8 4l6 12 7-8q4-4 9 0 5-4 10 0 5-2 9 4l9-12q4-5 8-2 4 3 1 8l-9 20-14 17-2 6z', 'M-8-26q2 4 7 6m3-13q1 6 5 10m7-10q1 5 5 9m-25 6q8 8 17 10'],
+    uprightThumbLittle: ['M-8 6l-4-14q-8-6-11-15l-4-24q-1-5 3-6 5-1 6 5l4 17 4-6q5-6 11-2 4-6 10-1 6-4 11 0l1-12q1-6 6-5 5 1 4 7l-1 20q-1 14-12 21l-5 10z', 'M-10-33q2 7 8 7m4-12q2 6 8 6m4-10q2 6 7 6m-29 16q8 8 16 7'],
     split: ['M-9 6l-4-17-11-10q-4-4-1-8 3-4 8-2l9 7 9-31q2-5 7-4 5 1 3 7l-7 25q8-4 12 3 7-2 10 5 5 1 4 8-1 10-11 15l-5 4z', 'M-4-19q6-5 13-7m5 3 4 8m6-5 2 7'],
     pinch: ['M-8 6l-4-16q-3-11 3-20l10-12q4-3 10-2l10 3q5 3 4 7-2 4-7 2l-8-2-5 6 11 3q9 3 7 10-2 6-9 5l-5 10-1 6z', 'M8-15q-1-8 4-10m-12 7q1-7 6-11'],
     hook: ['M-9 6l-3-18q-2-10 3-18l7-12 13-11q4-4 8 0 3 4-1 8l-10 8-5 10 13-5q5-2 8 3 2 4-2 8l-7 5-1 11-4 11z', 'M3-22q3-5 9-6m-14 17 9-4'],
@@ -305,6 +309,12 @@ const SignKidsCommunityArt = (() => {
       ${hand('fist', 103, 171, -83, false, .83)}
       ${move('M106 153C103 122 53 118 53 157', 53, 157, 90)}
       <path d="M42 166h22" stroke="${palette.motion}" stroke-width="3" stroke-linecap="round"/>`;
+  }
+
+  function between() {
+    return `${body(150)}${face(150)}
+      ${sleeve('186 141', '206 193', '174 184')}${hand('uprightThumbLittle', 174, 182, 0, false, .90)}
+      ${sleeve('115 143', '89 177', '119 135')}${hand('fist', 119, 135, 104, false, .86)}`;
   }
 
   function restroom() {
@@ -481,7 +491,7 @@ const SignKidsCommunityArt = (() => {
     near: () => distance(false), far: () => distance(true), above: () => aboveBelow(true), below: () => aboveBelow(false),
     'in-front': () => frontBack(true), behind: () => frontBack(false),
     inside: () => insideOutside(true), outside: () => insideOutside(false),
-    'right-side': () => directionSide(false), 'left-side': () => directionSide(true), house, window, restroom, room, chair, pillow, door, key,
+    'right-side': () => directionSide(false), 'left-side': () => directionSide(true), house, window, restroom, room, chair, pillow, door, key, between,
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
     saturday, sunday, monday, tuesday, wednesday, thursday, friday,
     'clock-time': clockTime, minute: () => timeByMouth(false), year: () => timeByMouth(true),
