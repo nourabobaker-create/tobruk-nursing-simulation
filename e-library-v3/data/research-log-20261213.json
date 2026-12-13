@@ -8882,7 +8882,18 @@
     "تتبّع أدلة عربية لتعليم إعطاء الدواء والتواصل، ومواد تدريبية للمصطلحات والكيمياء الحيوية."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "curriculum_mapping": "Partial course-level support; prior mappings preserved."
+    "publication_status": "published",
+    "curriculum_mapping": "Partial course-level support; prior mappings preserved.",
+    "public_verification": {
+      "batch_commit": "54cb9f4fd30db3ced9b6af3d770030cb54a5676c",
+      "pages_run_id": 49118273550,
+      "checked_at": "2026-12-13",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "checks": [
+        "GitHub Pages build and deployment completed successfully",
+        "Seven public library files matched the batch, including the source report, active catalogue bundle, and both CSV exports",
+        "Rendered public catalogue showed 4,030 entries and the Libya NCDC annual report was found in public Arabic search"
+      ]
+    }
   }
 }
