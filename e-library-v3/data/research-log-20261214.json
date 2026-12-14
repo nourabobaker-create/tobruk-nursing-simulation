@@ -7801,7 +7801,18 @@
     "توسيع البحث عن الأدلة الليبية والعربية للتدريب السريري، وتمارين الكيمياء الحيوية والتواصل السريري."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "curriculum_mapping": "Partial course-level support; prior mappings preserved."
+    "publication_status": "published",
+    "curriculum_mapping": "Partial course-level support; prior mappings preserved.",
+    "public_verification": {
+      "batch_commit": "2e3da5c1a9dd0f24af4e0a30b13a76d9665c038f",
+      "pages_run_id": 49304769296,
+      "checked_at": "2026-12-14",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "checks": [
+        "GitHub Pages completed the public deployment successfully",
+        "Seven public batch files matched the committed versions, including the active JavaScript bundle, both CSV files and source report",
+        "Public interactive catalogue showed 4,070 entries and the Arabic cardiac recovery guide appeared in search"
+      ]
+    }
   }
 }
