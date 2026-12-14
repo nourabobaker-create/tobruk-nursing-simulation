@@ -60,7 +60,7 @@ const SignLanguageLessons = (() => {
   ];
   const units = [
     { id: 'alphabet', titles: ['الحروف', 'Letters'], lead: ['تعلّم الحروف العربية الـ28 في أربع مجموعات. شاهد الرسمة، ثم استخدم الحروف لتهجئة كلمة.', 'Learn all 28 Arabic letters in four sets. Watch each drawing, then use the letters to fingerspell a word.'], items: letters },
-    { id: 'numbers', titles: ['الأرقام', 'Numbers'], lead: ['تدرّب على الأرقام من 0 إلى 20، ثم جرّب العشرات في المجموعتين الرابعة والخامسة. اتبع الأسهم أو ترتيب اللقطات.', 'Practise the numbers from 0 to 20, then try the tens in Sets 4 and 5. Follow the arrows or the numbered panels.'], items: numberCards },
+    { id: 'numbers', titles: ['الأرقام', 'Numbers'], lead: ['تدرّب على الأرقام من 0 إلى 20. جرّب العشرات في المجموعتين الرابعة والخامسة، وابحث عن 100 و200 في المجموعة الخامسة. اتبع الأسهم أو ترتيب اللقطات.', 'Practise the numbers from 0 to 20. Try the tens in Sets 4 and 5, and find 100 and 200 in Set 5. Follow the arrows or the numbered panels.'], items: numberCards },
     { id: 'greetings', titles: ['الكلمات', 'Words'] },
     { id: 'game', titles: ['لعبة الإشارات', 'Sign game'] },
     { id: 'conversations', titles: ['محاكاة يوم مع الأصدقاء', 'A day with friends'] },
@@ -145,6 +145,8 @@ const SignLanguageLessons = (() => {
       tensPractice: 'افتح المجموعة الرابعة وقارن 40 و50. في الرسمين تتبع اليد القوس نفسه. عدّ الأصابع الممدودة في كل رسم، ثم جرّب مع صديق أن يتعرّف على الرقم من وضع الإبهام.',
       pairedTensTitle: 'سبعون أم ثمانون؟',
       pairedTens: 'افتح المجموعة الخامسة وقارن اللقطة الأولى للعددين 70 و80. في أيّ رسم تتجه الإصبعان إلى أعلى؟ وفي أيّ رسم تتجهان إلى أسفل؟ تحقّق من إجابتك بقراءة وصف البطاقتين، ثم لاحظ كيف تنثني الإصبعان في اللقطة الثانية.',
+      hundredsTitle: 'مئة أم مئتان؟',
+      hundredsPractice: 'افتح 100 و200 في المجموعة الخامسة. عدّ الأصابع المرفوعة قرب الخدّ في اللقطة الأولى من كل بطاقة. أيّ بطاقة تبدأ بإصبعين؟ اقرأ وصفها ثم لاحظ أين تنثني الأطراف في اللقطة الثانية.',
       colourPairTitle: 'عند الخدّ أم تحت الذقن؟',
       colourPair: 'افتح «أخضر» في المجموعة الأولى و«بنفسجي» في المجموعة الثانية. ابحث عن السبّابة والوسطى في الرسمين. أيّ لون تُرى فيه الإصبعان عند الخدّ؟ اختر بطاقة ثم تحقّق من وصفها.',
       familyPracticeTitle: 'من أين تبدأ إشارة «جدّة»؟',
@@ -218,6 +220,8 @@ const SignLanguageLessons = (() => {
       tensPractice: 'Open Set 4 and compare 40 and 50. The hand follows the same arc in both drawings. Count the extended fingers in each one, then see if a partner can tell which number you sign by looking at your thumb.',
       pairedTensTitle: 'Seventy or eighty?',
       pairedTens: 'Open Set 5 and compare panel 1 for 70 and 80. In which drawing do both fingers point up? In which do they point down? Check the card descriptions, then see how the fingers curl in panel 2.',
+      hundredsTitle: 'One hundred or two hundred?',
+      hundredsPractice: 'Open 100 and 200 in Set 5. Count the raised fingers beside the cheek in panel 1 of each card. Which card starts with two fingers? Read its description, then look at where the fingertips bend in panel 2.',
       colourPairTitle: 'At the cheek or beneath the chin?',
       colourPair: 'Open “Green” in Set 1 and “Purple” in Set 2. Find the index and middle fingers in both drawings. Which colour has both fingers at the cheek? Choose a card and check its description.',
       familyPracticeTitle: 'Where does “Grandmother” start?',
@@ -536,7 +540,8 @@ const SignLanguageLessons = (() => {
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? `<details class="sign-kids-note"><summary>${text.tensPracticeTitle}</summary><p>${text.tensPractice}</p></details>
-        <details class="sign-kids-note"><summary>${text.pairedTensTitle}</summary><p>${text.pairedTens}</p></details>` : ''}
+        <details class="sign-kids-note"><summary>${text.pairedTensTitle}</summary><p>${text.pairedTens}</p></details>
+        <details class="sign-kids-note"><summary>${text.hundredsTitle}</summary><p>${text.hundredsPractice}</p></details>` : ''}
       <div class="sign-kids-actions">${after ? `<a href="#sign-language=${after.id}">${text.nextLesson} · ${after.titles[language]}</a>` : ''}<a href="#sign-language=game">${text.playNow}</a></div>
     </section>`;
   }

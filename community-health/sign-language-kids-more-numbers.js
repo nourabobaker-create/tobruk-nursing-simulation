@@ -27,6 +27,8 @@ const SignKidsMoreNumbers = (() => {
     ['sixty', 60, 243, 'وجّه سبّابة اليمنى إلى أسفل ومدّ الإبهام جانبًا. في اللقطة الثانية، اثنِ السبّابة مع إبقاء الإبهام ممدودًا.', 'Point your right index finger down and extend the thumb to the side. In panel 2, curl the index finger and keep the thumb extended.'],
     ['seventy', 70, 243, 'ارفع سبّابة اليمنى ووسطاها، ووجّه راحة اليد نحو من أمامك. في اللقطة الثانية، اثنِ الإصبعين كما في الرسم.', 'Raise your right index and middle fingers with the palm facing your partner. In panel 2, curl both fingers as shown.'],
     ['eighty', 80, 243, 'أمِل معصم يدك اليمنى إلى أسفل، ومدّ السبّابة والوسطى متباعدتين نحو الأرض. في اللقطة الثانية، اثنِ الإصبعين كما في الرسم.', 'Bend your right wrist, then point your index and middle fingers down and apart. In panel 2, curl both fingers as shown.'],
+    ['hundred', 100, 243, 'ارفع سبّابة اليمنى إلى أعلى قرب خدّك الأيمن وأبقِ باقي الأصابع مثنيّة. في اللقطة الثانية، اثنِ طرف السبّابة كما في الرسم.', 'Raise your right index finger beside your right cheek and keep the other fingers curled. In panel 2, bend the tip of the index finger as shown.'],
+    ['two-hundred', 200, 243, 'ارفع السبّابة والوسطى من يدك اليمنى متقاربتين قرب خدّك الأيمن. في اللقطة الثانية، اثنِ طرفَي الإصبعين معًا كما في الرسم.', 'Raise your right index and middle fingers close together beside your right cheek. In panel 2, bend both fingertips together as shown.'],
   ];
   const items = records.map(([id, value, sourcePage, ar, en]) => ({
     id, ar: String(value), en: String(value), group: 'numbers', sourcePage, describe: [ar, en],
@@ -161,6 +163,16 @@ const SignKidsMoreNumbers = (() => {
       ${lines('M145 90q1 10 9 11 9 0 10-13 0 11 9 12 8 0 12-8m-57 11 4 7m9 32q12 2 20-4')}`;
   }
 
+  function numberedFrames(frames, top) {
+    return frames.map((frame, i) => {
+      const left = 24 + 130 * i;
+      return `<rect x="${left}" y="25" width="122" height="172" rx="16" fill="#fffaf0"/>
+        <g transform="translate(${left - 13} ${top}) scale(.52)">${frame}</g>
+        <circle cx="${left + 18}" cy="44" r="12" fill="#247f7a"/>
+        <text x="${left + 18}" y="49" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${i + 1}</text>`;
+    }).join('');
+  }
+
   function sequencedTens(value) {
     const fingersUp = value === 70;
     const twoFingers = value === 80;
@@ -168,13 +180,24 @@ const SignKidsMoreNumbers = (() => {
       ? `<g transform="translate(151 133) scale(1.1)">${spreadHand(2, false, true)}</g>`
       : downHand(twoFingers);
     const second = fingersUp ? curledUp() : curledDown(twoFingers);
-    return [first, second].map((frame, i) => {
-      const left = 24 + 130 * i;
-      return `<rect x="${left}" y="25" width="122" height="172" rx="16" fill="#fffaf0"/>
-        <g transform="translate(${left - 13} ${fingersUp ? 43 : 51}) scale(.52)">${frame}</g>
-        <circle cx="${left + 18}" cy="44" r="12" fill="#247f7a"/>
-        <text x="${left + 18}" y="49" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${i + 1}</text>`;
-    }).join('');
+    return numberedFrames([first, second], fingersUp ? 43 : 51);
+  }
+
+  function hundredsPose(twoFingers, bent) {
+    const fingerCount = twoFingers ? 2 : 1;
+    const tips = twoFingers ? 'M133 118q-1-13 12-15l12-1q9 0 9 6 0 5-7 6l-10 1-1 13' : '';
+    const hand = bent
+      ? `${skinPath('M112 170l5-16q-4-10-1-21l5-15q2-15 9-19l16-5q8-1 10 5 2 6-6 9l-12 4-1 17q8-3 12 3 7-2 10 5 3 9-4 18l-14 10-4 13z')}
+        ${tips ? skinPath(tips + 'q-6 1-12 0L133 118z', lighterSkin) : ''}
+        ${lines('M127 135q5-7 13-6m-13 12q7-5 13-3m-18 15q8 2 13-1')}`
+      : `<g transform="translate(148 129) rotate(12) scale(.97)">${spreadHand(fingerCount, false)}</g>`;
+    return `${sleeve('M90 223v-26q6-56 55-63h47q43 11 48 61l2 28z')}
+      ${skinPath('M166 128v15q12 9 26 0v-15z', lighterSkin)}
+      ${skinPath('M149 73q0-30 30-30t30 30v24q0 28-30 34-30-6-30-34z')}
+      <path d="M149 81q-12-25 10-43 21-15 44 3 13 10 7 36l-7-12q-15 3-28-12-10 11-20 14z" fill="#47363b"/>
+      <circle cx="169" cy="82" r="2.5" fill="#263b54"/><circle cx="190" cy="82" r="2.5" fill="#263b54"/>
+      ${lines('M179 88l-2 8h3m-8 12q7 6 14 0')}
+      ${sleeve('M119 215l-12-14 15-40 25 10-9 34z')}${hand}`;
   }
 
   function render(id) {
@@ -185,6 +208,8 @@ const SignKidsMoreNumbers = (() => {
       0: zero, 6: () => downHand(false), 8: () => downHand(true), 9: nine,
       20: () => tens(2), 40: () => tens(4), 50: () => tens(4, true),
       60: () => sequencedTens(60), 70: () => sequencedTens(70), 80: () => sequencedTens(80),
+      100: () => numberedFrames([hundredsPose(false, false), hundredsPose(false, true)], 47),
+      200: () => numberedFrames([hundredsPose(true, false), hundredsPose(true, true)], 47),
     };
     const shape = shapes[value] ? shapes[value]() : value < 16 ? upAndBack(value) : moveRight(value - 16);
     return `<svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
