@@ -8,6 +8,17 @@ const wheel=(x,y,rad=17)=>c(x,y,rad,'#526c60')+c(x,y,rad-6,'#f7f7ee');
 const board=r(45,32,231,169,'#fdfcf3',4)+r(36,195,249,12,'#9eb6a5',2)+r(64,56,80,53,'#d8e9db',3)+r(168,56,82,53,'#eddbb4',3)+r(64,129,80,50,'#e8dfcf',3)+r(168,129,82,50,'#d5e5e8',3);
 const caseKit=r(66,83,192,128,'#507d67',15)+p('M120 81V56H198V81','fill="none" stroke-width="10"')+r(144,108,35,72,'#fcf8e7',2)+r(125,127,73,34,'#fcf8e7',2);
 const shapes={
+ 'graduated-medicine-cup': `
+   <g direction="ltr">
+     ${p('M89 37H231V207Q231 216 222 216H98Q89 216 89 207Z','fill="#f4f7ed"')}
+     ${p('M92 118H228V206Q228 212 221 212H99Q92 212 92 206Z','fill="#afd9df" stroke="none"')}
+     ${p('M92 118H228','stroke="#337687" stroke-width="2"')}
+     ${[5,10,15,20].map((value,i)=>p('M136 '+(172-36*i)+'h34')+t(194,177-36*i,value,16)).join('')}
+     ${p('M151 190h19 M151 154h19 M151 118h19 M151 82h19','fill="none" stroke="#24483c" stroke-width="3"')}
+     ${t(195,53,'mL',14)}
+     ${r(84,32,152,8,'#c8d9cb',3)}
+     ${p('M61 218H259','stroke="#84998a"')}
+   </g>`,
  'volume-incentive-spirometer': `
    <g direction="ltr">
      ${p('M196 180C237 224 275 206 265 154L251 101','fill="none" stroke="#749c93" stroke-width="10"')}

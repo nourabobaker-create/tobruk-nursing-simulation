@@ -109,3 +109,16 @@ add(
   ['incentiveSpirometryMSK', 'peakFlowNHS'],
   {checked: '12 Dec 2026|12 ديسمبر 2026', related: ['peak-flow-meter']}
 );
+
+window.ATLAS_SOURCES.medicineCupAAP = [
+  'American Academy of Pediatrics · How to Use Liquid Medicines for Children',
+  'https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Using-Liquid-Medicines.aspx'
+];
+add(
+  'graduated-medicine-cup', 'tools', 'Graduated oral medicine cup|كوب قياس الدواء الفموي المدرّج', 'graduated-medicine-cup',
+  'Look for the mL symbol and the scale on the side of the small cup. Which line meets the surface of the water in the drawing?|ابحث عن رمز الملليلتر (mL) والتدريج على جانب الكوب الصغير. أيّ خط يلتقي بسطح الماء في الرسم؟',
+  'The cup measures a volume of liquid medicine for oral use. Match the measuring tool supplied with the medicine to the directions on its label. Set the cup on a flat surface to check the level.|يُستخدم الكوب لقياس حجم من دواء سائل يؤخذ عن طريق الفم. استخدم أداة القياس المرفقة بالدواء وتحقّق من وحدة القياس في تعليمات العبوة. ضع الكوب على سطح مستوٍ لتقرأ مستوى السائل.',
+  'In this practice example, water reaches the short line halfway between 10 and 15 mL. Those labelled lines are 5 mL apart. Half the interval is 2.5 mL, so the cup contains 12.5 mL of water.|في هذا المثال التدريبي يصل الماء إلى الخط القصير في منتصف المسافة بين علامتَي 10 و15 مل. الفرق بينهما 5 مل، ونصف الفرق 2.5 مل. إذن يحتوي الكوب على 12.5 مل من الماء.',
+  'Locate the numbered lines first, then count the spaces between them. This cup has two equal spaces between consecutive numbers. On a different cup, check its markings before reading the volume.|حدّد الخطوط المرقّمة أولًا، ثم عُدّ المسافات بينها. في الكوب المرسوم مسافتان متساويتان بين كل رقمين متتاليين. عند قراءة كوب آخر، تحقّق من تدريجه قبل تحديد الحجم.',
+  ['medicineCupAAP'], {checked: '14 Dec 2026|14 ديسمبر 2026', related: ['oral-liquid']}
+);
