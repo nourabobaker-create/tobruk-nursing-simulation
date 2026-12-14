@@ -33,6 +33,12 @@ const SignKidsConversationArt = (() => {
     ['what', 'ماذا؟', 'What?', 214,
       'في اللقطة الأولى، ارفع خنصر اليمنى واثنِ بقية الأصابع. في اللقطة الثانية، افتح الأصابع ووجّه راحة اليد إلى الأمام، واتّبع القوس المتقطّع.',
       'In the first panel, raise your right little finger and curl the other fingers. In the second, open your fingers with the palm facing forward and follow the dashed arc.'],
+    ['guest', 'ضيف', 'Guest', 235,
+      'افتح راحتيك إلى أعلى. مدّ اليسرى إلى جانبك الأيسر وأبقِ اليمنى أقرب إلى جسمك. حرّك اليدين نحو يسارك وفق السهمين.',
+      'Face both open palms up. Extend your left hand to your left and keep your right hand closer to your body. Move both hands to your left along the arrows.'],
+    ['neighbour', 'جار', 'Neighbour', 235,
+      'في اللقطة الأولى ثبّت اليسرى مفتوحة والأصابع إلى أعلى عند علامة ⊗. قرّب قبضة اليمنى منها في اتجاه السهم. في اللقطة الثانية تظهر اليدان مفتوحتين ومتباعدتين والأصابع إلى أعلى.',
+      'In panel 1, keep your open left hand still at the ⊗ mark with its fingers pointing up. Move your right fist towards it along the arrow. In panel 2, both hands are open and apart, with the fingers pointing up.'],
   ].map(([id, ar, en, page, arDescription, enDescription]) => ({
     id, group: 'conversation', ar, en, page, describe: [arDescription, enDescription],
   }));
@@ -89,8 +95,8 @@ const SignKidsConversationArt = (() => {
     little: 'M-6-27q5 0 5 8m4-13q5 0 6 7m5-8q4 2 4 7m-14 13q-7-4-9-1',
   };
 
-  function hand(kind, x, y, angle = 0, scale = 1, mirror = false, palm = true) {
-    return `<g transform="translate(${x} ${y}) rotate(${angle}) scale(${mirror ? -scale : scale} ${scale})">
+  function hand(kind, x, y, angle = 0, scale = 1, mirror = false, palm = true, width = 1) {
+    return `<g transform="translate(${x} ${y}) rotate(${angle}) scale(${(mirror ? -scale : scale) * width} ${scale})">
       <path d="${shapes[kind]}" ${handStyle}/>
       <path d="${palm ? palmLines[kind] : 'M-9-16q5-3 11-4m2 7 8-3'}" fill="none" stroke="${skinShade}" stroke-width="1.75" stroke-linecap="round"/>
     </g>`;
@@ -145,6 +151,19 @@ const SignKidsConversationArt = (() => {
     what: [
       () => `${child(103, 80, .78)}${sleeve('M77 125Q58 167 39 145', 19)}${hand('little', 40, 145, 5, .83)}`,
       spreadPalmQuestion,
+    ],
+    guest: () => `${child(117, 77)}${sleeve('M153 136Q160 179 216 154')}${sleeve('M82 138Q68 183 113 176')}
+      ${hand('flat', 216, 155, 66, .93, true, true, .64)}${hand('flat', 113, 177, 73, .91, false, true, .64)}
+      ${arrow('M123 147l31-7', [[154, 140, -13]])}${arrow('M219 116l33-7', [[252, 109, -12]])}`,
+    neighbour: [
+      () => `${child(72, 81, .8)}${sleeve('M100 129Q126 164 100 145', 19)}${hand('flat', 100, 144, 10, .85, true, false, .60)}
+        ${sleeve('M43 128Q29 163 51 143', 19)}${hand('fist', 51, 142, -7, .84)}
+        ${arrow('M61 127h24', [[85, 127, 0]])}
+        <g transform="translate(106 154)" stroke="${ink}" stroke-width="2">
+          <circle r="8" fill="#fff4df"/><path d="m-3-3 6 6m0-6-6 6"/>
+        </g>`,
+      () => `${child(72, 81, .8)}${sleeve('M42 130Q23 167 26 145', 19)}${sleeve('M102 130Q121 167 118 145', 19)}
+        ${hand('flat', 26, 144, -5, .78, false, false, .55)}${hand('flat', 118, 144, 5, .78, true, false, .55)}`,
     ],
   };
 

@@ -231,6 +231,15 @@ const SignLanguageLessons = (() => {
     { id: 'meet', title: ['بداية اليوم', 'The start of the day'], prompt: ['وصل صديقك. كيف تحيّيه بإشارة «السلام عليكم»؟', 'Your friend arrives. How do you sign “Peace be upon you”?'], choices: ['welcome', 'peace', 'thank-you'], answer: 'peace' },
     { id: 'picture', title: ['رسمة لك', 'A drawing for you'], prompt: ['قدّم لك صديقك رسمة جميلة. كيف تقول «شكرًا»؟', 'Your friend gives you a drawing. How do you say “thank you”?'], choices: ['here','thank-you','sleep'], answer: 'thank-you' },
     {
+      id: 'a-guest',
+      title: ['ضيف في البيت', 'A guest at home'],
+      prompt: ['جاء شخص لزيارتكم في البيت. أيّ رسم يُظهر إشارة كلمة «ضيف»؟', 'Someone has come to visit you at home. Which drawing shows the sign for “Guest”?'],
+      choices: ['neighbour', 'guest', 'gift'],
+      answer: 'guest',
+      retry: ['ابحث عن راحتين مفتوحتين إلى أعلى وسهمين نحو يسارك.', 'Look for two open palms facing up and two arrows pointing to your left.'],
+      feedback: ['أحسنت! في «ضيف» تتّجه الراحتان نحو اليسار. في «هدية» تتحرّك اليدان المنحنيتان إلى الأمام. تبدأ «جار» بقبضة تتجه إلى يد مفتوحة ثابتة.', 'Well done! For “Guest”, the palms move to the left. For “Gift”, the curved hands move forward. “Neighbour” starts with a fist moving towards a still open hand.'],
+    },
+    {
       id: 'school-toilet',
       title: ['أين دورة المياه؟', 'Where is the toilet?'],
       prompt: ['تريد أن تسأل عن مكان دورة المياه في المدرسة. أيّ رسم يمثّل كلمة «دورة مياه»؟', 'You want to ask where the toilet is at school. Which drawing shows the sign for “Toilet”?'],
@@ -403,6 +412,7 @@ const SignLanguageLessons = (() => {
     const props = {
       meet: '<path d="M125 103h56l18 9-17 11h-56z" fill="#f8c477" stroke="#925d45" stroke-width="2"/><path d="M126 84h42m-29-9h29" stroke="#e98776" stroke-width="3" stroke-linecap="round"/>',
       picture: '<path d="M137 87h53v40h-53z" fill="#fff7d4"/><path d="m141 120 12-15 11 12 9-13 13 16z" fill="#69ae9d"/><circle cx="173" cy="99" r="5" fill="#f3ab49"/>',
+      'a-guest': '<path d="M123 123h80m-63 0v13m47-13v13" fill="none" stroke="#946237" stroke-width="3" stroke-linecap="round"/><path d="M141 96h16l-2 22h-12zm29 0h16l-2 22h-12z" fill="#fff7d4" stroke="#486787" stroke-width="2"/>',
       'school-toilet': '<path d="M141 130V70h43v60z" fill="#c5dbf1" stroke="#486787" stroke-width="2.5"/><path d="M151 86h23v17h-23z" fill="#fff7d4" stroke="#486787" stroke-width="2"/><circle cx="175" cy="116" r="3" fill="#486787"/>',
       reading: '<path d="M126 85q19-7 35 2 16-9 35-2v36q-19-7-35 2-16-9-35-2z" fill="#fff7d4" stroke="#486787" stroke-width="2.5" stroke-linejoin="round"/><path d="M161 87v36m-28-26q10-3 21 2m14 0q12-5 21-2" fill="none" stroke="#486787" stroke-width="2" stroke-linecap="round"/>',
       snack: '<path d="M127 108h67v14h-67z" fill="#e5b78a"/><path d="M151 76h32l-5 31h-22z" fill="#fff" stroke="#486787" stroke-width="2"/><path d="M153 88q7 3 15 0t13 0l-3 18h-22z" fill="#76c3dd"/>',
