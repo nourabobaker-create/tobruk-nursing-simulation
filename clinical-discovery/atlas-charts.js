@@ -83,3 +83,31 @@ window.ATLAS_CHARTS.push({
   pitfalls: "Keep counts and minutes in their own columns. On night 2, the 10 minutes awake already include all three awakenings. Record sleep duration as an estimate based on the person’s recollection.|انتبه لوحدة كل عمود. في الليلة الثانية تشمل دقائق اليقظة العشر مرات الاستيقاظ الثلاث مجتمعة. سجّل مدة النوم بوصفها تقديرًا مبنيًا على ما يتذكّره الشخص.",
   refs: ["sleepDiaryNHLBI"]
 });
+
+window.ATLAS_SOURCES.salisburyFoodRecord = [
+  "Salisbury NHS Foundation Trust · Food Record Chart (PDF)",
+  "https://mg.salisbury.nhs.uk/media/3781/food-record-chart-new.pdf"
+];
+window.ATLAS_CHARTS.push({
+  id: "chart-food-intake",
+  cat: "charts",
+  art: "chart",
+  title: "Food intake record|سجل تناول الطعام",
+  checked: "15 Dec 2026|15 ديسمبر 2026",
+  about: "A fictional adult was offered bread at breakfast and again at lunch. The slices were the same size. At which meal did the person eat more bread? Read the portion offered alongside the fraction eaten.|قُدّم الخبز لشخص بالغ افتراضي في الإفطار ثم في الغداء، وكانت الشرائح متساوية الحجم. في أيّ الوجبتين أكل خبزًا أكثر؟ اقرأ الحصة المقدَّمة مع النسبة التي أكلها منها.",
+  fields: [
+    {label: "Meal or snack|الوجبة", help: "Each row follows one food item at one eating occasion.|يتتبّع كل صف صنفًا واحدًا قُدّم في وجبة محددة."},
+    {label: "Food|الصنف", help: "Identify the food before comparing portions across rows.|حدّد صنف الطعام قبل مقارنة الحصص بين الصفوف."},
+    {label: "Portion offered|الكمية المقدَّمة", help: "Read the quantity and its unit. Here the bread is counted in slices.|اقرأ الكمية ووحدتها. في هذا المثال تُعدّ كمية الخبز بالشرائح."},
+    {label: "Fraction eaten|النسبة المأكولة من الحصة", help: "This fraction belongs to the portion on the same row. An unknown intake stays unknown until clarified.|تخصّ هذه النسبة الكمية المقدَّمة في الصف نفسه. إذا كانت الكمية المأكولة مجهولة فتبقى كذلك إلى أن تتضح."}
+  ],
+  rows: [
+    ["Breakfast|الإفطار", "Bread|خبز", "2 slices|شريحتان", "Half (50%)|النصف (50%)"],
+    ["Lunch|الغداء", "Bread|خبز", "1 slice|شريحة واحدة", "All (100%)|كامل الحصة (100%)"],
+    ["Afternoon snack|وجبة خفيفة بعد الظهر", "Yogurt|زبادي", "1 pot|عبوة واحدة", "Unknown|غير معلوم"]
+  ],
+  read: "Half of two slices at breakfast is one slice. All of one slice at lunch is also one slice. The person ate the same amount of bread at both meals, two slices altogether. The yogurt was offered, but the amount eaten was not recorded.|أكل الشخص في الإفطار نصف شريحتين، أي شريحة واحدة. وفي الغداء أكل الشريحة المقدَّمة كاملة. تساوت كمية الخبز في الوجبتين، وكان مجموع ما أكله شريحتين. وقُدّمت عبوة الزبادي، لكن السجل لا يبيّن كم أكل منها.",
+  pitfalls: "Keep the original portion beside each percentage. A simple average of 50% and 100% gives equal weight to two unequal portions. For the snack, enter zero only when it is known that none was eaten.|اقرأ كل نسبة مع حجم حصتها الأصلية. فالمتوسط البسيط لنسبتَي 50% و100% يعطي حصتين مختلفتين في الحجم الوزن نفسه. وفي سجل الوجبة الخفيفة يُكتب صفر فقط عند التأكد من أن الشخص لم يأكل شيئًا منها.",
+  refs: ["salisburyFoodRecord"],
+  related: ["chart-fluid"]
+});
