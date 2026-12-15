@@ -111,6 +111,13 @@ const SignKidsDailyArt = (() => {
       ${hand('fist', 94, 184, -28)}${hand('fist', 206, 184, 208, true)}
       ${arrow('M144 155q-19-20-29 9m41-9q19-20 29 9', [[115,164,110],[185,164,70]])}
       <circle cx="144" cy="155" r="3.6" fill="${palette.arrow}"/><circle cx="156" cy="155" r="3.6" fill="${palette.arrow}"/>`,
+    eraser: () => `${person()}
+      ${arms('195 143', '226 194', '143 166')}${hand('flatThumb', 143, 166, -12, true, true)}
+      ${arms('106 145', '83 189', '107 175')}${hand('point', 107, 175, -13)}
+      ${arrow('M150 140l38 9', [[150,140,193],[188,149,13]], true)}`,
+    'school-question': () => `${person(174)}${arms('136 139', '88 178', '91 122')}
+      ${hand('point', 91, 122, -85, false, true)}
+      <text x="88" y="60" fill="${palette.outline}" font-size="27" font-weight="700" text-anchor="middle">؟</text>`,
     silent: () => `${person(143, 'right')}${arms('109 149', '140 189', '166 139')}
       ${hand('point', 166, 139, -78)}`,
     think: () => `${person(157, 'right')}${arms('112 145', '75 151', '92 116')}
@@ -254,6 +261,8 @@ const SignKidsDailyArt = (() => {
     ['confused', 'feelings', 'مرتبك', 'Confused', 94, 'افتح أصابع يديك، وقرّب اليسرى من جانب رأسك وارفع اليمنى قرب الجبهة. حرّك كلّ يد ذهابًا وإيابًا بحسب سهمها المتقطّع.', 'Open your fingers, bringing your left hand beside your head and raising your right near your forehead. Move each hand back and forth along its dashed arrow.'],
     ['crying', 'feelings', 'بكاء', 'Crying', 98, 'قرّب يدك اليمنى من وجهك مع ترك فراغ بين السبّابة والإبهام. حرّك اليد صعودًا ونزولًا باتجاه السهم المتقطّع.', 'Bring your right hand near your face with a gap between your index finger and thumb. Move the hand up and down along the dashed arrow.'],
     ['break-apart', 'actions', 'يكسر', 'Break', 221, 'اقبض يديك أمامك. ابدأ عند النقطتين المتقاربتين، ثم باعد بين القبضتين باتّباع السهمين المقوّسين.', 'Make two fists in front of you. Start at the two dots close together, then move your fists apart along the curved arrows.'],
+    ['eraser', 'school', 'ممحاة', 'Eraser', 77, 'افتح راحة يدك اليسرى أمامك. ضع سبّابة اليمنى على راحة اليسرى، ثم اتّبع السهم المتقطّع ذهابًا وإيابًا.', 'Hold your left palm open in front of you. Place your right index finger on the left palm and follow the dashed arrow back and forth.'],
+    ['school-question', 'school', 'سؤال', 'Question', 80, 'ارفع سبّابة اليمنى أمامك واثنِ بقية الأصابع. حرّك اليد كما يوضّح رمز القاموس على شكل علامة استفهام.', 'Raise your right index finger in front of you and curl the other fingers. Move your hand in the shape of a question mark, as shown by the dictionary symbol.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({

@@ -262,6 +262,15 @@ const SignLanguageLessons = (() => {
       feedback: ['أحسنت! في «كتاب» تظهر يد واحدة بجانب الفم، وفي «كرّاسة» تظهر الراحتان مفتوحتين إلى أعلى.', 'Well done! For “Book”, one hand is beside the mouth. For “Notebook”, both palms face up.'],
     },
     {
+      id: 'eraser-at-school',
+      title: ['ممحاة للكرّاسة', 'An eraser for the notebook'],
+      prompt: ['رسمتَ خطًّا بقلم الرصاص وتريد مسحه. أيّ رسم يُظهر إشارة «ممحاة»؟', 'You want to rub out a pencil line. Which drawing shows the sign for “Eraser”?'],
+      choices: ['ruler', 'eraser', 'notebook'],
+      answer: 'eraser',
+      retry: ['ابحث عن السبّابة على راحة اليد الأخرى والسهم المتقطّع ذا الرأسين.', 'Look for the index finger on the other palm and a dashed arrow with two heads.'],
+      feedback: ['أحسنت! في «ممحاة» تتّبع السبّابة سهمًا متقطّعًا على راحة اليد. في «مسطرة» تشير السبّابة إلى أسفل فوق السبّابة الأخرى، وفي «كرّاسة» تظهر راحَتان مفتوحتان.', 'Well done! For “Eraser”, the index finger follows a dashed arrow on the palm. For “Ruler”, the index finger points down above the other index finger. For “Notebook”, both palms are open.'],
+    },
+    {
       id: 'snack',
       title: ['استراحة صغيرة', 'A short break'],
       prompt: ['عطشت بعد اللعب ورأيت كوبًا. أيّ رسم يمثّل كلمة «ماء»؟', 'You are thirsty after playing and see a cup. Which drawing shows the sign for “Water”?'],
@@ -414,6 +423,7 @@ const SignLanguageLessons = (() => {
 
   function sceneArt(id) {
     const props = {
+      'eraser-at-school': '<path d="M137 84h45v43h-45z" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><path d="M145 98h29m-29 8h29m-29 8h16" stroke="#946237" stroke-width="2" stroke-linecap="round"/><rect x="168" y="108" width="19" height="12" rx="3" transform="rotate(-18 178 114)" fill="#efa183" stroke="#946237" stroke-width="2"/>',
       meet: '<path d="M125 103h56l18 9-17 11h-56z" fill="#f8c477" stroke="#925d45" stroke-width="2"/><path d="M126 84h42m-29-9h29" stroke="#e98776" stroke-width="3" stroke-linecap="round"/>',
       picture: '<path d="M137 87h53v40h-53z" fill="#fff7d4"/><path d="m141 120 12-15 11 12 9-13 13 16z" fill="#69ae9d"/><circle cx="173" cy="99" r="5" fill="#f3ab49"/>',
       'a-guest': '<path d="M123 123h80m-63 0v13m47-13v13" fill="none" stroke="#946237" stroke-width="3" stroke-linecap="round"/><path d="M141 96h16l-2 22h-12zm29 0h16l-2 22h-12z" fill="#fff7d4" stroke="#486787" stroke-width="2"/>',
