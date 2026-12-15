@@ -7462,7 +7462,75 @@
     "استقصاء المصادر الليبية والعربية لتثقيف الأسر ورعاية الأم والطفل، ومواد تطبيقية لمقررات السنة الأولى."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "curriculum_mapping": "Partial course-level support; prior mappings preserved."
+    "publication_status": "published",
+    "curriculum_mapping": "Partial course-level support; prior mappings preserved.",
+    "public_verification": {
+      "commit": "346b26dc63d5915652dfc99171242391acb007e6",
+      "workflow_run_id": "49558893958",
+      "deployment_url": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/49558893958",
+      "checked_at": "2026-12-15T16:08:45+02:00",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "published_files": [
+        {
+          "path": "index.html",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/index.html",
+          "http": "200",
+          "same": true,
+          "size": 28662,
+          "sha256": "16e6d4123acf7de0d0e99a871df3724a3ff928e085b89320619644ad35191727"
+        },
+        {
+          "path": "README.md",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "http": "200",
+          "same": true,
+          "size": 41009,
+          "sha256": "4de65547185eb62a7adf619b178ec01f219486609fb939ac1994f5da074130d8"
+        },
+        {
+          "path": "data/catalog.csv",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "http": "200",
+          "same": true,
+          "size": 5361233,
+          "sha256": "6095abac69139af74eeabe8908119ac8ef527a3bb8f42bacac5e9b8cfae3cc91"
+        },
+        {
+          "path": "data/research-papers.csv",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "http": "200",
+          "same": true,
+          "size": 369040,
+          "sha256": "3b6e537baebbea8ec946e862f3145d69bc483a976a4f7149f2c8d3d1ede673e4"
+        },
+        {
+          "path": "data/source-report.html",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "http": "200",
+          "same": true,
+          "size": 2848874,
+          "sha256": "2c7dbeebcb9514e2a632d4ab104f230be5b6b85424b41c254af7942a053ba9ce"
+        },
+        {
+          "path": "data/resources-50.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-50.js",
+          "http": "200",
+          "same": true,
+          "size": 110738,
+          "sha256": "cc1c55633d7b219903dfd5da14e02335941553fb960644a7b22d9f1593d7ff6f"
+        },
+        {
+          "path": "data/research-log-20261215.json",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261215.json",
+          "http": "200",
+          "same": true,
+          "size": 431093,
+          "sha256": "59da9ed93b2541f5929270d8a616b5596521b6533bf7d995a3ba231778883ec8"
+        }
+      ],
+      "browser_check": "Public browser displayed 4,110 entries and 1,450 Arabic resources. Searching BIOL 2251K returned the new anatomy and physiology lab manual, with its publisher link.",
+      "catalog_total": 4110,
+      "entries_added": 40
+    }
   }
 }
