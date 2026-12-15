@@ -387,6 +387,15 @@ const SignLanguageLessons = (() => {
       retry: ['ابحث عن السبّابة المثنيّة قرب الفم في الرسم الذي لا يظهر فيه سهم.', 'Look for a bent index finger near the mouth in the drawing without an arrow.'],
       feedback: ['أحسنت! في «دقيقة» تظهر السبّابة قرب الفم، وفي «سنة» يُظهر السهم ابتعاد اليد عن الوجه.', 'Well done! The index finger is shown near the mouth for “Minute”. For “Year”, the arrow shows the hand moving away from the face.'],
     },
+    {
+      id: 'sunset-time',
+      title: ['وقت المغرب', 'At sunset'],
+      prompt: ['ترى الشمس تقترب من الأفق. أيّ رسم يُظهر إشارة «المغرب»؟', 'The sun is dropping towards the horizon. Which drawing shows the sign for “Sunset”?'],
+      choices: ['noon', 'sunset', 'afternoon'],
+      answer: 'sunset',
+      retry: ['ابحث عن الرسم الذي تظهر فيه اليسرى شبه أفقيّة فوق اليمنى.', 'Look for the drawing with the left hand held almost horizontal above the right.'],
+      feedback: ['أحسنت! في «المغرب» تكون اليسرى شبه أفقيّة. في «الظهر» تتجه أصابعها إلى أعلى، وفي «العصر» تميل نحو الوسط.', 'Well done! For “Sunset”, the left hand is almost horizontal. For “Noon”, its fingers point up. For “Afternoon”, they slant inwards.'],
+    },
     { id: 'goodnight', title: ['حان وقت الراحة', 'Time to rest'], prompt: ['عاد صديقك إلى البيت وأراد أن ينام. ما إشارة «ينام»؟', 'Your friend came home and wanted to sleep. How do you sign “sleep”?'], choices: ['sleep','here','water'], answer: 'sleep' },
   ];
 
@@ -423,6 +432,7 @@ const SignLanguageLessons = (() => {
 
   function sceneArt(id) {
     const props = {
+      'sunset-time': '<path d="M143 103a20 20 0 0 1 40 0z" fill="#efa183" stroke="#946237" stroke-width="2.5"/><path d="M128 104h70m-62 10h54m-42 10h31" fill="none" stroke="#946237" stroke-width="2.5" stroke-linecap="round"/>',
       'eraser-at-school': '<path d="M137 84h45v43h-45z" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><path d="M145 98h29m-29 8h29m-29 8h16" stroke="#946237" stroke-width="2" stroke-linecap="round"/><rect x="168" y="108" width="19" height="12" rx="3" transform="rotate(-18 178 114)" fill="#efa183" stroke="#946237" stroke-width="2"/>',
       meet: '<path d="M125 103h56l18 9-17 11h-56z" fill="#f8c477" stroke="#925d45" stroke-width="2"/><path d="M126 84h42m-29-9h29" stroke="#e98776" stroke-width="3" stroke-linecap="round"/>',
       picture: '<path d="M137 87h53v40h-53z" fill="#fff7d4"/><path d="m141 120 12-15 11 12 9-13 13 16z" fill="#69ae9d"/><circle cx="173" cy="99" r="5" fill="#f3ab49"/>',

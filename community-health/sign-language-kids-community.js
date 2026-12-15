@@ -115,6 +115,15 @@ const SignKidsCommunityArt = (() => {
     card('year', 'time', 178, 'سنة', 'Year',
       'ابدأ بسبّابة اليمنى مثنيّة قرب فمك عند النقطة، وبقية الأصابع مثنيّة. أبعد اليد عن وجهك باتّجاه السهم.',
       'Start with your right index finger curved near your mouth at the dot, with the other fingers curled. Move your hand away from your face along the arrow.'),
+    card('noon', 'time', 177, 'الظهر', 'Noon',
+      'ارفع يدك اليسرى مفتوحة والأصابع إلى أعلى وراحتها نحو من أمامك. ضع أطراف أصابع اليمنى المتقاربة عند قاعدة راحة اليسرى.',
+      'Hold your left hand open, fingers up and palm facing your partner. Place your right fingertips together at the base of your left palm.'),
+    card('afternoon', 'time', 177, 'العصر', 'Afternoon',
+      'ضع أطراف أصابع اليمنى عند قاعدة اليسرى كما في الرسم. أمِل أصابع اليسرى نحو الوسط، بحيث تكون يدك اليسرى مائلة فوق اليمنى.',
+      'Place your right fingertips at the base of your left hand as shown. Angle the left fingers inwards so the left hand slants above the right.'),
+    card('sunset', 'time', 177, 'المغرب', 'Sunset',
+      'اجعل يدك اليسرى مفتوحة وشبه أفقيّة فوق اليمنى. وجّه أطراف أصابع اليدين نحو بعضهما، كما في الرسم.',
+      'Hold your open left hand almost horizontal above your right. Point the fingertips of the two hands towards each other, as shown.'),
     card('black', 'colors', 227, 'أسود', 'Black',
       'قرّب قبضة يدك اليمنى من جانب الوجه وحرّكها حوله في دائرة باتجاه السهم.',
       'Bring your right fist beside your face and move it in a circle in the direction of the arrow.'),
@@ -401,6 +410,12 @@ const SignKidsCommunityArt = (() => {
       ${sleeve('114 140', '81 173', '101 150')}${hand('bentPoint', 100, 150, 111, false, .84)}`;
   }
 
+  function timeOfDay(leftAngle) {
+    return `${body(150)}${face(150)}
+      ${sleeve('116 144', '91 201', '133 171')}${hand('flat', 133, 170, 69, false, .94, .55)}
+      ${sleeve('186 144', '214 192', '182 153')}${hand('flat', 182, 153, leftAngle, false, .95, leftAngle === 0 ? 1 : .55)}`;
+  }
+
   function timeByMouth(isYear) {
     const wrist = isYear ? 91 : 123;
     return `${body(187)}${face(181, 'side')}${sleeve('150 142', '104 199', `${wrist} 153`)}
@@ -495,6 +510,7 @@ const SignKidsCommunityArt = (() => {
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
     saturday, sunday, monday, tuesday, wednesday, thursday, friday,
     'clock-time': clockTime, minute: () => timeByMouth(false), year: () => timeByMouth(true),
+    noon: () => timeOfDay(0), afternoon: () => timeOfDay(-49), sunset: () => timeOfDay(-84),
     black, brown, blue, red, white, green, yellow, pink, grey, 'orange-colour': orange, silver, purple,
   };
 
