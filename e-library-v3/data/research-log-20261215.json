@@ -11,32 +11,32 @@
     "research-log-20261212.json"
   ],
   "summary": {
-    "screened_track_records": 141,
-    "screened_unique": 138,
+    "screened_track_records": 149,
+    "screened_unique": 146,
     "cross_track_duplicates": 3,
-    "full_text_opened": 82,
-    "qualified_unique": 49,
+    "full_text_opened": 88,
+    "qualified_unique": 51,
     "published": 40,
-    "qualified_deferred": 9,
-    "duplicates": 43,
-    "excluded": 20,
-    "deferred_needs_more_verification": 26,
+    "qualified_deferred": 11,
+    "duplicates": 47,
+    "excluded": 23,
+    "deferred_needs_more_verification": 25,
     "published_by_type": {
-      "book": 10,
-      "guide": 12,
+      "book": 9,
+      "guide": 13,
       "tool": 9,
       "article": 1,
       "paper": 8
     },
     "published_by_language": {
-      "en": 30,
-      "ar": 9,
-      "multi": 1
+      "en": 31,
+      "multi": 1,
+      "ar": 8
     },
     "catalog_total": 4110,
-    "arabic_total": 1451,
+    "arabic_total": 1450,
     "research_papers": 441,
-    "mapped_courses": 27,
+    "mapped_courses": 26,
     "mapped_course_ids": [
       "CRS-003",
       "CRS-006",
@@ -45,7 +45,6 @@
       "CRS-011",
       "CRS-016",
       "CRS-017",
-      "CRS-019",
       "CRS-020",
       "CRS-021",
       "CRS-025",
@@ -69,25 +68,25 @@
     "link_or_edition_updates": 0,
     "seven_day_published_total": 160,
     "published_url_check": {
-      "publisher HTTP response": 62,
-      "full publisher text opened": 4,
+      "publisher HTTP response": 65,
+      "full publisher text opened": 2,
       "publisher full PDF GET": 1
     }
   },
   "seven_day_published": [
     {
       "date": "2026-12-09",
-      "published": 0,
+      "published": null,
       "confirmed_log": false
     },
     {
       "date": "2026-12-10",
-      "published": 0,
+      "published": null,
       "confirmed_log": false
     },
     {
       "date": "2026-12-11",
-      "published": 0,
+      "published": null,
       "confirmed_log": false
     },
     {
@@ -393,6 +392,18 @@
         {
           "url": "https://oer.galileo.usg.edu/biology-textbooks/26/",
           "examined": "Official record and original teaching materials via OpenALG"
+        },
+        {
+          "url": "https://openoregon.org/resources/?keyword=ESOL",
+          "examined": "ESOL keyword index, both Lane healthcare courses and public student editions"
+        },
+        {
+          "url": "https://opus.uleth.ca/items/fa0947e1-efa9-40c2-abed-a681f453b62c",
+          "examined": "Original 181-page downloadable chemistry text as well as the repository record"
+        },
+        {
+          "url": "https://interactivetextbooks.tudelft.nl/biochemistry/content/exercises.html",
+          "examined": "Interactive worked examples in Michaelis–Menten kinetics, then checked parent book"
         }
       ]
     },
@@ -2841,15 +2852,15 @@
       "published_in_batch": false
     },
     {
-      "status": "qualified",
+      "status": "deferred",
       "id": "acmls-alsarah-translating-medical-terminology-2018",
       "title": "التعامل مع النصوص والمصطلحات الطبية والصحية (دليل المترجم)",
       "title_ar": "التعامل مع النصوص والمصطلحات الطبية والصحية (دليل المترجم)",
-      "url": "https://acmls.org/wp-content/uploads/2025/04/التعامل-مع-النصوص-والمصطلحات-الطبية-والصحية-دليل-مترجم-ويبسايت.pdf",
-      "evidence_url": "https://acmls.org/wp-content/uploads/2025/04/التعامل-مع-النصوص-والمصطلحات-الطبية-والصحية-دليل-مترجم-ويبسايت.pdf#page=212",
+      "url": "https://acmls.org/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D8%AF%D9%84%D9%8A%D9%84-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%88%D9%8A%D8%A8%D8%B3%D8%A7%D9%8A%D8%AA.pdf",
+      "evidence_url": "https://acmls.org/wp-content/uploads/2025/04/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D8%AF%D9%84%D9%8A%D9%84-%D9%85%D8%AA%D8%B1%D8%AC%D9%85-%D9%88%D9%8A%D8%A8%D8%B3%D8%A7%D9%8A%D8%AA.pdf#page=212",
       "evidence": "يعرض صدر ملف الناشر اسم المؤلف والطبعة والرقم الدولي وبيانات الحقوق. الصفحة 212 من ملف PDF تعرض تطبيقات توحيد المصطلح العربي، والنص يتضمن فصولاً عن بنية المصطلح بالإنجليزية والصياغة العربية. الحقوق محفوظة.",
       "full_text_opened": true,
-      "reason": "نص كامل لدى الجهة الأصلية وعمل مستقل عن الفهرس الحالي.",
+      "reason": "ظهر متن PDF كاملاً في فهرسة الويب الأصلية ببيانات المؤلف والطبعة والرقم الدولي، لكن GET المباشر للرابط الرسمي أعاد HTTP 404 في محاولات مكررة. يلزم رابط قراءة عامل من أكملز قبل الإدراج.",
       "type": "book",
       "language": "ar",
       "publisher": "المركز العربي لتأليف وترجمة العلوم الصحية (أكملز)",
@@ -2880,8 +2891,8 @@
       "tracks": [
         "e"
       ],
-      "next": "إعادة فحص الإتاحة والمطابقة قبل إدراج جديد.",
-      "published_in_batch": true
+      "next": "متابعة الجهة الأصلية لاستكمال سبب التأجيل.",
+      "published_in_batch": false
     },
     {
       "status": "qualified",
@@ -2889,7 +2900,7 @@
       "title": "The Unified Dictionary of Anatomy: English–Arabic",
       "title_ar": "معجم التشريح الموحد: إنكليزي–عربي",
       "url": "https://applications.emro.who.int/dsaf/dsa562.pdf",
-      "evidence_url": "https://applications.emro.who.int/dsaf/dsa562.pdf#page=35",
+      "evidence_url": "https://applications.emro.who.int/dsaf/dsa562.pdf#page=5",
       "evidence": "ملف منظمة الصحة العالمية يحوي متن المعجم ذي 640 صفحة، والمختصرات والسوابق واللواحق. صفحة العنوان تثبت طبعة 2005 والرقم الدولي وحقوق مكتبة لبنان. يميزه عنوان ورقم ومتـن تشريحي مستقل عن المعجم الطبي الموحد العام الموجود في المكتبة.",
       "full_text_opened": true,
       "reason": "نص كامل لدى الجهة الأصلية وعمل مستقل عن الفهرس الحالي.",
@@ -2919,7 +2930,7 @@
       ],
       "design": "",
       "retraction_check": "",
-      "web_ref": "turn321932475view1",
+      "web_ref": "turn935738489view1",
       "track": "e",
       "tracks": [
         "e"
@@ -3116,59 +3127,45 @@
       "published_in_batch": false
     },
     {
-      "status": "deferred",
+      "status": "duplicate",
       "title": "Anatomy and Physiology I Lab Materials",
       "url": "https://alg.manifoldapp.org/projects/biol2121k-ghc",
-      "reason": "جامعة ولاية جورجيا وثّقت المؤلفين والترخيص، وظهر دليل الجامعة، لكن رابط ملف الدليل لم يُفتح. يُفحص محتوى الدروس الأصلية والرابط القابل للقراءة.",
+      "reason": "مجموعة الفيديوهات المصاحبة تفتح دليل مختبر Georgia Highlands College الذي وثّقته هذه الجولة كسجل واحد. فُتح الدليل كاملاً وجرّب رابط فيديوهات الدروس، وتُحفظ مجموعة OpenALG مرجعاً مساعداً لنفس النشاط.",
       "web_ref": "turn471443187view0",
       "full_text_opened": false,
       "track": "e",
       "tracks": [
         "e"
       ],
-      "next": "متابعة الجهة الأصلية لاستكمال سبب التأجيل.",
       "published_in_batch": false
     },
     {
-      "status": "deferred",
+      "status": "excluded",
       "title": "Human Anatomy Laboratory Manual",
       "url": "https://jlaandp.com/human-anatomy-laboratory-manual/",
-      "reason": "الطبعة الأولى المنقحة 2022 مرخصة CC BY-SA 4.0 في صفحة المؤلف. رابط PDF يعيد واجهة Dropbox ولا يفتح المتن في الفاحص. ابحث عن النسخة المفتوحة المودعة لدى جهة تعليمية أو افحص التنزيل المباشر.",
-      "web_ref": "turn134414118view0",
-      "full_text_opened": false,
+      "reason": "فُتح PDF الناشر من Dropbox (236 صفحة). ظهرت معلومة أساسية خاطئة في الجدول التعليمي عن دور الشبكة الإندوبلازمية في الترجمة الجزيئية (صفحة PDF رقم 32). كما أن ترخيص التمارين CC BY-SA 4.0 يختلف عن ترخيص الغلاف والمقدمة CC BY-NC-ND 4.0؛ يوصى بمراجعة نسخة مصححة فقط.",
+      "web_ref": "turn342788147view0",
+      "full_text_opened": true,
       "track": "e",
       "tracks": [
         "e"
       ],
-      "next": "متابعة الجهة الأصلية لاستكمال سبب التأجيل.",
       "published_in_batch": false
     },
     {
-      "status": "deferred",
-      "title": "Chemistry for the Life Sciences I",
-      "url": "https://pressbooks.pub/eapatuofl/chapter/sparked-chemistry-prof-writes-her-own-textbooks-to-fit-her-courses/",
-      "reason": "وثّقت الجامعة العمل، لكن رابط الملف القديم غير قابل للوصول. ابحث عن نسخة مستودع OPUS أو نسخة رسمية أخرى.",
-      "web_ref": "turn346507924view2",
-      "full_text_opened": false,
-      "track": "e",
-      "tracks": [
-        "e"
-      ],
-      "next": "متابعة الجهة الأصلية لاستكمال سبب التأجيل.",
-      "published_in_batch": false
-    },
-    {
-      "status": "deferred",
+      "status": "duplicate",
       "title": "Intro to ESL for Healthcare Careers",
-      "url": "https://oercommons.org/courses/intro-to-esl-for-healthcare-careers/view",
-      "reason": "توصي به جامعة FGCU لكن صفحة الجهة الفعلية لم تفتح؛ يلزم فحص الأنشطة والأصل والترخيص.",
-      "web_ref": "turn134414118view1",
-      "full_text_opened": false,
+      "url": "https://docs.google.com/document/d/1WXrWGR3ckit0Il60a3fH_o2aYcNAyeqJFBTbRe_-lyU/edit",
+      "reason": "قورنت نسخة الطالب الرسمية المؤلفة من 116 صفحة مع السجل lane-esl-healthcare-careers-2022، وهو العمل ذاته.",
+      "web_ref": "turn141929234search0",
+      "full_text_opened": true,
       "track": "e",
       "tracks": [
         "e"
       ],
-      "next": "متابعة الجهة الأصلية لاستكمال سبب التأجيل.",
+      "existing_ids": [
+        "lane-esl-healthcare-careers-2022"
+      ],
       "published_in_batch": false
     },
     {
@@ -3196,6 +3193,212 @@
         "e"
       ],
       "next": "متابعة الجهة الأصلية لاستكمال سبب التأجيل.",
+      "published_in_batch": false
+    },
+    {
+      "status": "qualified",
+      "id": "uleth-zheng-chemistry-life-sciences-i-2018",
+      "title": "CHEM1110: Chemistry for the Life Sciences I: A Supplementary Textbook to the On-Line Lecture Notes",
+      "title_ar": "الكيمياء للعلوم الحياتية 1: كتاب مساند للمحاضرات الإلكترونية",
+      "url": "https://opus.uleth.ca/items/fa0947e1-efa9-40c2-abed-a681f453b62c",
+      "evidence_url": "https://opus.uleth.ca/bitstreams/7f2e37da-87e5-4bd2-984e-fa5f74f5d8d5/download#page=55",
+      "evidence": "أعاد رابط التنزيل الرسمي PDF من 181 صفحة. تثبت المقدمة وصفحة الحقوق تأليف Ying Zheng والترخيص. في الصفحتين 55–56 من الملف تمارين محلولة على الترابط التساهمي ويوضح الفهرس الاتزان والمحاليـل والحرارة. الكتاب منفصل عن مقرر الكيمياء العضوية 2120 والتمارين ورسم الاتزان فيه مفيدة للتهيئة.",
+      "full_text_opened": true,
+      "reason": "نص كامل لدى الجهة الأصلية وعمل مستقل عن الفهرس الحالي.",
+      "type": "book",
+      "language": "en",
+      "publisher": "University of Lethbridge, Department of Chemistry and Biochemistry",
+      "authors": "Ying Zheng",
+      "year": 2018,
+      "edition": "",
+      "doi": "",
+      "isbn": "",
+      "license": "CC BY-NC-SA 4.0",
+      "download_url": "https://opus.uleth.ca/bitstreams/7f2e37da-87e5-4bd2-984e-fa5f74f5d8d5/download",
+      "summary_ar": "كتاب تمهيدي في المحاليل والاتزان والروابط الكيميائية، مصاغ على هيئة أسئلة وأجوبة وأمثلة محلولة.",
+      "summary_en": "Introductory text structured around worked questions and answers on water, bonding, solutions, equilibrium, and thermodynamics.",
+      "courses": [
+        "CRS-006"
+      ],
+      "partial_ar": "مراجعة كيميائية تأسيسية لفهم الجزيئات والاتزان؛ لا يغطي التفاعلات الحيوية أو الأيض.",
+      "subjects": [
+        "water and solutions",
+        "chemical equilibrium",
+        "worked problems"
+      ],
+      "design": "",
+      "retraction_check": "",
+      "web_ref": "turn784905157search0",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "next": "إعادة فحص الإتاحة والمطابقة قبل إدراج جديد.",
+      "published_in_batch": false,
+      "batch_disposition_ar": "يُعاد ترتيب الأولوية وفحص الإتاحة في الجولة التالية بعد اكتمال الدفعة الحالية."
+    },
+    {
+      "status": "qualified",
+      "id": "ghc-anatomy-physiology-i-lab-manual-2023",
+      "title": "BIOL 2251K Anatomy & Physiology I Laboratory Manual",
+      "title_ar": "دليل مختبر التشريح ووظائف الأعضاء 1",
+      "url": "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759",
+      "evidence_url": "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759#page=36",
+      "evidence": "رابط مكتبة Georgia Highlands College أعاد PDF كاملاً من 91 صفحة. صفحة الحقوق تثبت CC BY 4.0 لسنة 2023، والفصل الداخلي يفصّل مفردات الهيكل المحوري للتمييز على النماذج. الدليل ذو الأنشطة والأسئلة مرتبط بالمجموعة الرقمية ذات الفيديوهات، ويُحسب مرة واحدة.",
+      "full_text_opened": true,
+      "reason": "نص كامل لدى الجهة الأصلية وعمل مستقل عن الفهرس الحالي.",
+      "type": "guide",
+      "language": "en",
+      "publisher": "Georgia Highlands College",
+      "authors": "Georgia Highlands College",
+      "year": 2023,
+      "edition": "",
+      "doi": "",
+      "isbn": "",
+      "license": "CC BY 4.0",
+      "download_url": "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759",
+      "summary_ar": "دليل مختبر جامعي يضم تمارين على المجهر والأنسجة والجلد والهيكل والعضلات والجهاز العصبي، مع قوائم لأجزاء النماذج.",
+      "summary_en": "College laboratory manual with exercises in microscopy, tissue identification, the skeleton, musculature, and the nervous system.",
+      "courses": [
+        "CRS-003"
+      ],
+      "partial_ar": "يدعم العملي والتعرّف إلى التراكيب؛ يقتصر على مقرر الجزء الأول وبعض النشاطات تتطلب نماذج مختبرية.",
+      "subjects": [
+        "microscopy",
+        "histology",
+        "skeletal anatomy"
+      ],
+      "design": "",
+      "retraction_check": "",
+      "web_ref": "turn471443187view0",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "next": "إعادة فحص الإتاحة والمطابقة قبل إدراج جديد.",
+      "published_in_batch": true
+    },
+    {
+      "status": "qualified",
+      "id": "lane-wood-esl-personal-health",
+      "title": "ESL for Personal Health",
+      "title_ar": "الإنجليزية لغة ثانية للصحة الشخصية",
+      "url": "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/edit",
+      "evidence_url": "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/export?format=pdf#page=85",
+      "evidence": "صفحة Open Oregon تدرجه مساقاً مستقلاً لـ Nancy Wood. أعاد التنزيل العام PDF من 103 صفحات فيه 11 درساً؛ قورن بكتاب Wood وJones المدرج للتأكد من استقلال الأهداف والنص والتقييمات. الصفحة 85 من الملف تحوي أنشطة المطابقة وتوظيف مفردات السكري في سياق قرائي. ترخيص CC BY-NC 4.0 في الصفحات.",
+      "full_text_opened": true,
+      "reason": "نص كامل لدى الجهة الأصلية وعمل مستقل عن الفهرس الحالي.",
+      "type": "course",
+      "language": "en",
+      "publisher": "Lane Community College / Open Oregon Educational Resources",
+      "authors": "Nancy Wood",
+      "year": null,
+      "edition": "",
+      "doi": "",
+      "isbn": "",
+      "license": "CC BY-NC 4.0",
+      "download_url": "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/export?format=pdf",
+      "summary_ar": "منهج لغة إنجليزية للمبتدئين يتدرب فيه الطالب على وصف الأعراض وقراءة مفردات الصحة الشخصية وتدوين التاريخ الصحي.",
+      "summary_en": "ESL course with exercises for describing symptoms, reading personal health vocabulary, and recording a health history.",
+      "courses": [
+        "CRS-002",
+        "CRS-019"
+      ],
+      "partial_ar": "يدعم اللغة الأساسية ووصف الأعراض والتاريخ الصحي. درس التأمين خاص بالولايات المتحدة، والدروس الصحية مخصصة لتعلم اللغة.",
+      "subjects": [
+        "symptom vocabulary",
+        "health history",
+        "health literacy"
+      ],
+      "design": "",
+      "retraction_check": "",
+      "web_ref": "turn141929234search0",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "next": "إعادة فحص الإتاحة والمطابقة قبل إدراج جديد.",
+      "published_in_batch": false,
+      "batch_disposition_ar": "يُعاد ترتيب الأولوية وفحص الإتاحة في الجولة التالية بعد اكتمال الدفعة الحالية."
+    },
+    {
+      "status": "duplicate",
+      "title": "Biochemistry — TU Delft, interactive online edition and enzymology exercises",
+      "url": "https://interactivetextbooks.tudelft.nl/biochemistry/content/exercises.html",
+      "reason": "نفس كتاب Bokinsky وزملائه المدرج تحت tudelft-bokinsky-brief-introduction-biochemistry-2025. لا تعد أسئلة المعادلة منه إضافة أخرى.",
+      "web_ref": "turn709229392view1",
+      "full_text_opened": true,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "published_in_batch": false
+    },
+    {
+      "status": "duplicate",
+      "title": "Nursing Pharmacology-2e — Colorado Pressbooks",
+      "url": "https://pressbooks.ccconline.org/accnursingpharmacology/",
+      "reason": "المقدمة تصرح بأنه Open RN Nursing Pharmacology 2e المدرج، وهذه نسخة منصة ثانية.",
+      "web_ref": "turn864794158view0",
+      "full_text_opened": false,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "published_in_batch": false
+    },
+    {
+      "status": "deferred",
+      "title": "UGA Anatomy and Physiology 1 Lab Manual, 3rd Edition",
+      "url": "https://oer.galileo.usg.edu/biology-textbooks/13/",
+      "reason": "السجل الرسمي متاح لكن رابط PDF يرجع 403 للطبعة الثالثة؛ افحص نسخة رسمية من جهة المؤلف أو مؤسسة OpenALG.",
+      "web_ref": "turn846324585view0",
+      "full_text_opened": false,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "next": "متابعة الجهة الأصلية لاستكمال سبب التأجيل.",
+      "published_in_batch": false
+    },
+    {
+      "status": "deferred",
+      "title": "UGA Anatomy and Physiology 2 Lab Manual, 3rd Edition",
+      "url": "https://oer.galileo.usg.edu/biology-textbooks/14/",
+      "reason": "السجل الرسمي متاح لكن رابط PDF يرجع 403 للطبعة الثالثة؛ افحص نسخة رسمية بديلة من جامعة جورجيا.",
+      "web_ref": "turn846324585view2",
+      "full_text_opened": false,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "next": "متابعة الجهة الأصلية لاستكمال سبب التأجيل.",
+      "published_in_batch": false
+    },
+    {
+      "status": "excluded",
+      "title": "الكيمياء الحيوية السريرية: ملخصات محاضرات",
+      "url": "https://ksupress.ksu.edu.sa/ar/books/7544/9786035078450",
+      "reason": "صفحة دار النشر تعرض النسخة الورقية للبيع، ولم يثبت وجود نص كامل مجاني.",
+      "web_ref": "turn909401253search0",
+      "full_text_opened": false,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "published_in_batch": false
+    },
+    {
+      "status": "excluded",
+      "title": "Take Care: Communicating in English with Health Care Workers",
+      "url": "https://press.umich.edu/Books/T/Take-Care2",
+      "reason": "تُعرض نسخ PDF وEPUB والنسخة المطبوعة للبيع بلا متن كامل مجاني في صفحة الناشر.",
+      "web_ref": "turn152959296search0",
+      "full_text_opened": false,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
       "published_in_batch": false
     },
     {
@@ -4503,47 +4706,45 @@
       "source_collection": "daily_search_20261215_b"
     },
     {
-      "id": "acmls-alsarah-translating-medical-terminology-2018",
-      "title_ar": "التعامل مع النصوص والمصطلحات الطبية والصحية (دليل المترجم)",
-      "title_original": "التعامل مع النصوص والمصطلحات الطبية والصحية (دليل المترجم)",
-      "url": "https://acmls.org/wp-content/uploads/2025/04/التعامل-مع-النصوص-والمصطلحات-الطبية-والصحية-دليل-مترجم-ويبسايت.pdf",
-      "provider": "المركز العربي لتأليف وترجمة العلوم الصحية (أكملز)",
-      "language": "ar",
-      "type": "book",
+      "id": "ghc-anatomy-physiology-i-lab-manual-2023",
+      "title_ar": "دليل مختبر التشريح ووظائف الأعضاء 1",
+      "title_original": "BIOL 2251K Anatomy & Physiology I Laboratory Manual",
+      "url": "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759",
+      "provider": "Georgia Highlands College",
+      "language": "en",
+      "type": "guide",
       "topics": [
-        "medical terminology",
-        "Arabic medical translation",
-        "abbreviations"
+        "microscopy",
+        "histology",
+        "skeletal anatomy"
       ],
-      "level": "clinical",
+      "level": "undergraduate",
       "access": "free",
       "access_note_ar": "النص الكامل متاح مجانًا لدى الجهة الأصلية أو مستودعها الرسمي.",
       "certificate_ar": "",
       "verified_at": "2026-12-15",
       "verification": "full_text_checked",
-      "evidence_url": "https://acmls.org/wp-content/uploads/2025/04/التعامل-مع-النصوص-والمصطلحات-الطبية-والصحية-دليل-مترجم-ويبسايت.pdf#page=212",
+      "evidence_url": "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759#page=36",
       "course_ids": [
-        "CRS-033",
-        "CRS-044",
-        "CRS-019"
+        "CRS-003"
       ],
-      "year": 2018,
+      "year": 2023,
       "study_type_ar": "",
       "doi": "",
-      "license": "جميع الحقوق محفوظة؛ قراءة مجانية من الناشر.",
+      "license": "CC BY 4.0",
       "reviewed_module_ids": [],
       "coverage_reviewed_at": "2026-12-15",
-      "coverage_note_ar": "مرجع مساعد للتعرف إلى البنية والاختصارات والترجمة؛ يغطي القراءة والمفردات في الإنجليزية الصحية.",
-      "description_ar": "كتاب عربي يتناول تحليل المصطلحات الطبية الإنجليزية ومعانيها وصياغة المقابلات العربية والتعامل مع الاختصارات والنصوص التخصصية.",
-      "description_en": "Arabic reference on parsing English medical terms, choosing Arabic equivalents, and handling abbreviations and specialized texts.",
-      "authors": "قاسم طه السارة",
-      "edition": "1",
-      "isbn": "978-9921-700-18-3",
-      "download_url": "",
+      "coverage_note_ar": "يدعم العملي والتعرّف إلى التراكيب؛ يقتصر على مقرر الجزء الأول وبعض النشاطات تتطلب نماذج مختبرية.",
+      "description_ar": "دليل مختبر جامعي يضم تمارين على المجهر والأنسجة والجلد والهيكل والعضلات والجهاز العصبي، مع قوائم لأجزاء النماذج.",
+      "description_en": "College laboratory manual with exercises in microscopy, tissue identification, the skeleton, musculature, and the nervous system.",
+      "authors": "Georgia Highlands College",
+      "edition": "",
+      "isbn": "",
+      "download_url": "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759",
       "alternate_urls": [],
       "edition_note_ar": "",
       "coverage_note_en": "",
-      "review_note_ar": "يعرض صدر ملف الناشر اسم المؤلف والطبعة والرقم الدولي وبيانات الحقوق. الصفحة 212 من ملف PDF تعرض تطبيقات توحيد المصطلح العربي، والنص يتضمن فصولاً عن بنية المصطلح بالإنجليزية والصياغة العربية. الحقوق محفوظة.",
+      "review_note_ar": "رابط مكتبة Georgia Highlands College أعاد PDF كاملاً من 91 صفحة. صفحة الحقوق تثبت CC BY 4.0 لسنة 2023، والفصل الداخلي يفصّل مفردات الهيكل المحوري للتمييز على النماذج. الدليل ذو الأنشطة والأسئلة مرتبط بالمجموعة الرقمية ذات الفيديوهات، ويُحسب مرة واحدة.",
       "source_collection": "daily_search_20261215_e"
     },
     {
@@ -4565,7 +4766,7 @@
       "certificate_ar": "",
       "verified_at": "2026-12-15",
       "verification": "full_text_checked",
-      "evidence_url": "https://applications.emro.who.int/dsaf/dsa562.pdf#page=35",
+      "evidence_url": "https://applications.emro.who.int/dsaf/dsa562.pdf#page=5",
       "course_ids": [
         "CRS-003",
         "CRS-010",
@@ -5896,7 +6097,7 @@
       "id": "sfda-controlled-medicines-awareness-ar-2023",
       "title_ar": "الدليل التوعوي للأدوية المقيدة",
       "title_original": "الدليل التوعوي للأدوية المقيدة",
-      "url": "https://sfda.gov.sa/sites/default/files/2025-03/11-07-2023A11.pdf",
+      "url": "https://sfda.gov.sa/ar/awarenessarticle/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%B9%D9%88%D9%8A-%D9%84%D9%84%D8%A7%D9%94%D8%AF%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D9%8A%D8%AF%D8%A9",
       "provider": "الهيئة العامة للغذاء والدواء السعودية",
       "language": "ar",
       "type": "guide",
@@ -5932,7 +6133,7 @@
       "alternate_urls": [],
       "edition_note_ar": "",
       "coverage_note_en": "",
-      "review_note_ar": "صفحة الهيئة الرسمية تثبت 18 يوليو 2023. فُتح النص الكامل من أصل الهيئة، وتحقق التنزيل من الرابط الحالي باستجابة application/pdf وبدء الملف بترويسة PDF. رابط القراءة المباشر هو النص الكامل الذي استجاب لدى الناشر أو الأرشيف الرسمي.",
+      "review_note_ar": "صفحة الهيئة الرسمية تثبت 18 يوليو 2023. فُتح النص الكامل من أصل الهيئة، وتحقق التنزيل من الرابط الحالي باستجابة application/pdf وبدء الملف بترويسة PDF.",
       "source_collection": "daily_search_20261215_c"
     }
   ],
@@ -6192,6 +6393,87 @@
     },
     {
       "status": "qualified",
+      "id": "uleth-zheng-chemistry-life-sciences-i-2018",
+      "title": "CHEM1110: Chemistry for the Life Sciences I: A Supplementary Textbook to the On-Line Lecture Notes",
+      "title_ar": "الكيمياء للعلوم الحياتية 1: كتاب مساند للمحاضرات الإلكترونية",
+      "url": "https://opus.uleth.ca/items/fa0947e1-efa9-40c2-abed-a681f453b62c",
+      "evidence_url": "https://opus.uleth.ca/bitstreams/7f2e37da-87e5-4bd2-984e-fa5f74f5d8d5/download#page=55",
+      "evidence": "أعاد رابط التنزيل الرسمي PDF من 181 صفحة. تثبت المقدمة وصفحة الحقوق تأليف Ying Zheng والترخيص. في الصفحتين 55–56 من الملف تمارين محلولة على الترابط التساهمي ويوضح الفهرس الاتزان والمحاليـل والحرارة. الكتاب منفصل عن مقرر الكيمياء العضوية 2120 والتمارين ورسم الاتزان فيه مفيدة للتهيئة.",
+      "full_text_opened": true,
+      "reason": "نص كامل لدى الجهة الأصلية وعمل مستقل عن الفهرس الحالي.",
+      "type": "book",
+      "language": "en",
+      "publisher": "University of Lethbridge, Department of Chemistry and Biochemistry",
+      "authors": "Ying Zheng",
+      "year": 2018,
+      "edition": "",
+      "doi": "",
+      "isbn": "",
+      "license": "CC BY-NC-SA 4.0",
+      "download_url": "https://opus.uleth.ca/bitstreams/7f2e37da-87e5-4bd2-984e-fa5f74f5d8d5/download",
+      "summary_ar": "كتاب تمهيدي في المحاليل والاتزان والروابط الكيميائية، مصاغ على هيئة أسئلة وأجوبة وأمثلة محلولة.",
+      "summary_en": "Introductory text structured around worked questions and answers on water, bonding, solutions, equilibrium, and thermodynamics.",
+      "courses": [
+        "CRS-006"
+      ],
+      "partial_ar": "مراجعة كيميائية تأسيسية لفهم الجزيئات والاتزان؛ لا يغطي التفاعلات الحيوية أو الأيض.",
+      "subjects": [
+        "water and solutions",
+        "chemical equilibrium",
+        "worked problems"
+      ],
+      "design": "",
+      "retraction_check": "",
+      "web_ref": "turn784905157search0",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "next": "إعادة فحص الإتاحة والمطابقة قبل إدراج جديد."
+    },
+    {
+      "status": "qualified",
+      "id": "lane-wood-esl-personal-health",
+      "title": "ESL for Personal Health",
+      "title_ar": "الإنجليزية لغة ثانية للصحة الشخصية",
+      "url": "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/edit",
+      "evidence_url": "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/export?format=pdf#page=85",
+      "evidence": "صفحة Open Oregon تدرجه مساقاً مستقلاً لـ Nancy Wood. أعاد التنزيل العام PDF من 103 صفحات فيه 11 درساً؛ قورن بكتاب Wood وJones المدرج للتأكد من استقلال الأهداف والنص والتقييمات. الصفحة 85 من الملف تحوي أنشطة المطابقة وتوظيف مفردات السكري في سياق قرائي. ترخيص CC BY-NC 4.0 في الصفحات.",
+      "full_text_opened": true,
+      "reason": "نص كامل لدى الجهة الأصلية وعمل مستقل عن الفهرس الحالي.",
+      "type": "course",
+      "language": "en",
+      "publisher": "Lane Community College / Open Oregon Educational Resources",
+      "authors": "Nancy Wood",
+      "year": null,
+      "edition": "",
+      "doi": "",
+      "isbn": "",
+      "license": "CC BY-NC 4.0",
+      "download_url": "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/export?format=pdf",
+      "summary_ar": "منهج لغة إنجليزية للمبتدئين يتدرب فيه الطالب على وصف الأعراض وقراءة مفردات الصحة الشخصية وتدوين التاريخ الصحي.",
+      "summary_en": "ESL course with exercises for describing symptoms, reading personal health vocabulary, and recording a health history.",
+      "courses": [
+        "CRS-002",
+        "CRS-019"
+      ],
+      "partial_ar": "يدعم اللغة الأساسية ووصف الأعراض والتاريخ الصحي. درس التأمين خاص بالولايات المتحدة، والدروس الصحية مخصصة لتعلم اللغة.",
+      "subjects": [
+        "symptom vocabulary",
+        "health history",
+        "health literacy"
+      ],
+      "design": "",
+      "retraction_check": "",
+      "web_ref": "turn141929234search0",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "next": "إعادة فحص الإتاحة والمطابقة قبل إدراج جديد."
+    },
+    {
+      "status": "qualified",
       "id": "mcsrc-eating-disorder-simulation",
       "title": "Eating Disorder",
       "url": "https://www.montgomerycollege.edu/_documents/academics/departments/nursing-tpss/mcsrc/nursing-simulation-scenario-library/eating-disorders-simulation-guide.pdf",
@@ -6317,22 +6599,20 @@
   ],
   "link_results": {
     "https://acmls.org/wp-content/uploads/2025/04/التعامل-مع-النصوص-والمصطلحات-الطبية-والصحية-دليل-مترجم-ويبسايت.pdf": {
-      "ok": true,
+      "ok": false,
       "http": "404",
       "media": "text/html",
       "final": "https://acmls.org/wp-content/uploads/2025/04/التعامل-مع-النصوص-والمصطلحات-الطبية-والصحية-دليل-مترجم-ويبسايت.pdf",
-      "via": "full publisher text opened",
-      "magic": "",
-      "web_reference": "turn797750053view3"
+      "via": "",
+      "magic": ""
     },
     "https://acmls.org/wp-content/uploads/2025/04/التعامل-مع-النصوص-والمصطلحات-الطبية-والصحية-دليل-مترجم-ويبسايت.pdf#page=212": {
-      "ok": true,
+      "ok": false,
       "http": "404",
       "media": "text/html",
       "final": "https://acmls.org/wp-content/uploads/2025/04/التعامل-مع-النصوص-والمصطلحات-الطبية-والصحية-دليل-مترجم-ويبسايت.pdf#page=212",
-      "via": "full publisher text opened",
-      "magic": "",
-      "web_reference": "turn797750053view3"
+      "via": "",
+      "magic": ""
     },
     "https://bmjopen.bmj.com/content/16/3/e114550": {
       "ok": false,
@@ -6768,8 +7048,8 @@
     },
     "https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters": {
       "ok": true,
-      "http": "403",
-      "media": "text/html",
+      "http": "000",
+      "media": "",
       "final": "https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters",
       "via": "full publisher text opened",
       "magic": "",
@@ -6777,8 +7057,8 @@
     },
     "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/management_of_peripheral_intravenous_catheters_clinical_care_standard_-_accessible_pdf.pdf": {
       "ok": true,
-      "http": "000",
-      "media": "",
+      "http": "403",
+      "media": "text/html",
       "final": "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/management_of_peripheral_intravenous_catheters_clinical_care_standard_-_accessible_pdf.pdf",
       "via": "full publisher text opened",
       "magic": "",
@@ -7095,6 +7375,86 @@
       "http": "200",
       "via": "publisher full PDF GET",
       "magic": "PDF"
+    },
+    "https://applications.emro.who.int/dsaf/dsa562.pdf#page=5": {
+      "ok": true,
+      "http": "206",
+      "media": "application/pdf",
+      "final": "https://applications.emro.who.int/dsaf/dsa562.pdf#page=5",
+      "via": "publisher HTTP response",
+      "magic": "PDF"
+    },
+    "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/edit": {
+      "ok": true,
+      "http": "200",
+      "media": "text/html; charset=utf-8",
+      "final": "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/edit",
+      "via": "publisher HTTP response",
+      "magic": ""
+    },
+    "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/export?format=pdf": {
+      "ok": true,
+      "http": "200",
+      "media": "application/pdf",
+      "final": "https://doc-0g-3g-docstext.googleusercontent.com/export/i8jkfr993o4ih0r33uqtcnb3ug/8888oeh4978u4qdnsre24ml7jo/1797343590000/108758303147799789237/*/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0?format=pdf",
+      "via": "publisher HTTP response",
+      "magic": "PDF"
+    },
+    "https://docs.google.com/document/d/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0/export?format=pdf#page=85": {
+      "ok": true,
+      "http": "200",
+      "media": "application/pdf",
+      "final": "https://doc-0g-3g-docstext.googleusercontent.com/export/i8jkfr993o4ih0r33uqtcnb3ug/8888oeh4978u4qdnsre24ml7jo/1797343590000/108758303147799789237/*/12VbofMXVdEtdb_b8T1wElA5lRPdCPXjo537pJybh0u0?format=pdf",
+      "via": "publisher HTTP response",
+      "magic": "PDF"
+    },
+    "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759": {
+      "ok": true,
+      "http": "200",
+      "media": "application/pdf",
+      "final": "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759",
+      "via": "publisher HTTP response",
+      "magic": "PDF"
+    },
+    "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759#page=36": {
+      "ok": true,
+      "http": "200",
+      "media": "application/pdf",
+      "final": "https://getlibraryhelp.highlands.edu/ld.php?content_id=49532759#page=36",
+      "via": "publisher HTTP response",
+      "magic": "PDF"
+    },
+    "https://opus.uleth.ca/bitstreams/7f2e37da-87e5-4bd2-984e-fa5f74f5d8d5/download": {
+      "ok": false,
+      "http": "503",
+      "media": "text/plain",
+      "final": "https://opus.uleth.ca/bitstreams/7f2e37da-87e5-4bd2-984e-fa5f74f5d8d5/download",
+      "via": "",
+      "magic": ""
+    },
+    "https://opus.uleth.ca/bitstreams/7f2e37da-87e5-4bd2-984e-fa5f74f5d8d5/download#page=55": {
+      "ok": false,
+      "http": "503",
+      "media": "text/plain",
+      "final": "https://opus.uleth.ca/bitstreams/7f2e37da-87e5-4bd2-984e-fa5f74f5d8d5/download#page=55",
+      "via": "",
+      "magic": ""
+    },
+    "https://opus.uleth.ca/items/fa0947e1-efa9-40c2-abed-a681f453b62c": {
+      "ok": false,
+      "http": "503",
+      "media": "text/plain",
+      "final": "https://opus.uleth.ca/items/fa0947e1-efa9-40c2-abed-a681f453b62c",
+      "via": "",
+      "magic": ""
+    },
+    "https://sfda.gov.sa/ar/awarenessarticle/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%B9%D9%88%D9%8A-%D9%84%D9%84%D8%A7%D9%94%D8%AF%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D9%8A%D8%AF%D8%A9": {
+      "ok": true,
+      "http": "200",
+      "media": "text/html; charset=utf-8",
+      "final": "https://sfda.gov.sa/ar/awarenessarticle/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%B9%D9%88%D9%8A-%D9%84%D9%84%D8%A7%D9%94%D8%AF%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D9%8A%D8%AF%D8%A9",
+      "via": "publisher HTTP response",
+      "magic": ""
     }
   },
   "next_priority_ar": [
