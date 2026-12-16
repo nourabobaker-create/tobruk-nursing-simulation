@@ -122,3 +122,16 @@ add(
   'Locate the numbered lines first, then count the spaces between them. This cup has two equal spaces between consecutive numbers. On a different cup, check its markings before reading the volume.|حدّد الخطوط المرقّمة أولًا، ثم عُدّ المسافات بينها. في الكوب المرسوم مسافتان متساويتان بين كل رقمين متتاليين. عند قراءة كوب آخر، تحقّق من تدريجه قبل تحديد الحجم.',
   ['medicineCupAAP'], {checked: '14 Dec 2026|14 ديسمبر 2026', related: ['oral-liquid']}
 );
+
+window.ATLAS_SOURCES.walkingStickWWL = [
+  'Wrightington, Wigan and Leigh NHS Foundation Trust · Safety Guide to Walking Sticks (PDF)',
+  'https://www.wwl.nhs.uk/media/.leaflets/6949295b01f208.07685346.pdf'
+];
+add(
+  'single-point-cane', 'mobility', 'Single-point walking stick|عصا المشي ذات القاعدة المفردة', 'single-point-cane',
+  'Follow the stick from its handgrip down the single shaft to the rubber tip that contacts the floor. The two circles show enlarged views of the underside of two tips. Which one shows wear?|تتبّع العصا من المقبض على امتداد العمود حتى الطرف المطاطي الذي يلامس الأرض. تُظهر الدائرتان السطح السفلي لطرفين مطاطيين بعد تكبيره. أيّهما تبدو عليه علامة تآكل؟',
+  'A walking stick can help a person balance while walking. The clinician providing it assesses the support needed and fits its height to that person.|تساعد عصا المشي الشخص على حفظ توازنه أثناء المشي. يقيّم المختص الذي يوفّر العصا مقدار الدعم المطلوب ويضبط ارتفاعها بما يناسب الشخص.',
+  'In this fictional equipment check, A has visible grooves. On B the tread has worn smooth, which can allow the stick to slip. In practice, tell your supervisor about B and arrange for the tip to be checked before the stick is used.|في تمرين الفحص الافتراضي تظهر أخاديد واضحة في الطرف A. أمّا الطرف B فتآكل نقشه وأصبح أملس، ما قد يسمح بانزلاق العصا. في التدريب العملي، أبلغ المشرف بما لاحظته في الطرف B ليُفحص قبل استخدام العصا.',
+  'Handgrip · shaft · rubber tip (ferrule). Inspect the tip where it touches the floor. Also look along the shaft for cracks or splits.|مقبض اليد · عمود العصا · الطرف المطاطي (ferrule). تفحّص سطح الطرف الملامس للأرض، ثم افحص عمود العصا بحثًا عن شقوق أو تصدّعات.',
+  ['walkingStickWWL'], {checked: '16 Dec 2026|16 ديسمبر 2026', related: ['walking-frame']}
+);

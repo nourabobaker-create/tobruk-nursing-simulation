@@ -8,6 +8,16 @@ const wheel=(x,y,rad=17)=>c(x,y,rad,'#526c60')+c(x,y,rad-6,'#f7f7ee');
 const board=r(45,32,231,169,'#fdfcf3',4)+r(36,195,249,12,'#9eb6a5',2)+r(64,56,80,53,'#d8e9db',3)+r(168,56,82,53,'#eddbb4',3)+r(64,129,80,50,'#e8dfcf',3)+r(168,129,82,50,'#d5e5e8',3);
 const caseKit=r(66,83,192,128,'#507d67',15)+p('M120 81V56H198V81','fill="none" stroke-width="10"')+r(144,108,35,72,'#fcf8e7',2)+r(125,127,73,34,'#fcf8e7',2);
 const shapes={
+ 'single-point-cane': `
+   <g direction="ltr">
+     ${r(79,41,12,163,'#becfc7',4)}
+     ${p('M57 34Q52 31 54 26Q57 21 65 22L112 28Q121 29 121 36Q121 43 113 43L90 40L84 48L76 45L73 38Z','fill="#52685e"')}
+     ${p('M76 194H94L97 211Q86 215 73 211Z','fill="#505d56"')}
+     ${p('M98 207L129 180','fill="none" stroke-dasharray="4 4"')}
+     ${c(172,153,31,'#65756c')}${c(253,153,31,'#65756c')}
+     ${p('M153 142l19 -10 19 10 M149 152l23 -12 23 12 M149 162l23 -12 23 12 M156 169l16 -9 16 9','fill="none" stroke="#d1ded4" stroke-width="3"')}
+     ${t(172,207,'A',20)}${t(253,207,'B',20)}
+   </g>`,
  'graduated-medicine-cup': `
    <g direction="ltr">
      ${p('M89 37H231V207Q231 216 222 216H98Q89 216 89 207Z','fill="#f4f7ed"')}
