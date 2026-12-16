@@ -77,6 +77,7 @@ const SignLanguageLessons = (() => {
     time: { choices: ['thursday', 'saturday'], answer: 'saturday' },
     colors: { choices: ['brown', 'grey'], answer: 'grey' },
   };
+  const sadDadComparison = { choices: ['letter-sad', 'letter-dad'], answer: 'letter-dad' };
   const aliases = { everyday: 'family', questions: 'greetings', health: 'conversations' };
   const phrases = {
     ar: {
@@ -93,6 +94,12 @@ const SignLanguageLessons = (() => {
           prompt: 'تمتد السبابة والوسطى إلى الجانب في الرسمين. أيّ رسم يمثّل حرف الغين؟',
           retry: 'انظر إلى الإبهام. في الغين يرتفع فوق الإصبعين الممدودين.',
           correct: 'أحسنت! الإبهام مرفوع في الغين (غ) ومطويّ في العين (ع).',
+        },
+        sadDad: {
+          title: 'تحدّي حرفَي الصاد والضاد',
+          prompt: 'الأصابع الأربعة مثنيّة في الرسمين. أيّ رسم يمثّل حرف الضاد؟',
+          retry: 'انظر إلى الإبهام. في الضاد يمتدّ الإبهام مائلًا إلى الجانب.',
+          correct: 'أحسنت! يمتدّ الإبهام إلى الجانب في الضاد (ض)، ويُطوى فوق الأصابع في الصاد (ص).',
         },
         numbers: {
           title: 'تحدّي الرقمين 2 و7',
@@ -168,6 +175,12 @@ const SignLanguageLessons = (() => {
           prompt: 'The index and middle fingers point to the side in both drawings. Which drawing shows Ghayn?',
           retry: 'Look at the thumb. For Ghayn, it sticks up above the two fingers.',
           correct: 'Well done! The thumb is raised for Ghayn and folded for Ayn.',
+        },
+        sadDad: {
+          title: 'The Sad and Dad challenge',
+          prompt: 'Four fingers are curled in both drawings. Which drawing shows Dad?',
+          retry: 'Look at the thumb. For Dad, it extends diagonally to the side.',
+          correct: 'Well done! The thumb extends sideways for Dad and folds over the fingers for Sad.',
         },
         numbers: {
           title: 'The 2 and 7 challenge',
@@ -530,11 +543,12 @@ const SignLanguageLessons = (() => {
     </details>`;
   }
 
-  function contrast(choices, english, text) {
-    return `<details class="sign-kids-note" id="signKidsContrast">
+  function contrast(choices, english, text, exerciseId = 'signKidsContrast') {
+    const questionId = `${exerciseId}Question`;
+    return `<details class="sign-kids-note" id="${exerciseId}">
       <summary>${text.title}</summary>
-      <p id="signKidsContrastQuestion">${text.prompt}</p>
-      <div class="sign-kids-sim-options" role="group" aria-labelledby="signKidsContrastQuestion">
+      <p id="${questionId}">${text.prompt}</p>
+      <div class="sign-kids-sim-options" role="group" aria-labelledby="${questionId}">
         ${choices.map(id => {
           const item = byId.get(id);
           return `<button type="button" data-sign-kids-contrast="${id}" aria-label="${esc(item.describe[english ? 1 : 0])}"><span aria-hidden="true">${illustration(item)}</span></button>`;
@@ -567,6 +581,7 @@ const SignLanguageLessons = (() => {
       </div>
       ${unit.id === 'alphabet' ? spelling(text) : ''}
       ${comparisons[unit.id] ? contrast(comparisons[unit.id].choices, english, text.compare[unit.id]) : ''}
+      ${unit.id === 'alphabet' ? contrast(sadDadComparison.choices, english, text.compare.sadDad, 'signKidsSadDad') : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? `<details class="sign-kids-note"><summary>${text.tensPracticeTitle}</summary><p>${text.tensPractice}</p></details>
@@ -648,12 +663,15 @@ const SignLanguageLessons = (() => {
     });
     back.addEventListener('click', () => select(current - 1));
     next.addEventListener('click', () => select(current + 1));
-    if (unit.id === 'alphabet') bindSpelling(main, english, text);
+    if (unit.id === 'alphabet') {
+      bindSpelling(main, english, text);
+      bindContrast(main, sadDadComparison.answer, text.compare.sadDad, 'signKidsSadDad');
+    }
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
 
-  function bindContrast(main, answer, text) {
-    const exercise = main.querySelector('#signKidsContrast');
+  function bindContrast(main, answer, text, exerciseId = 'signKidsContrast') {
+    const exercise = main.querySelector(`#${exerciseId}`);
     const status = exercise.querySelector('[role="status"]');
     exercise.addEventListener('click', event => {
       const choice = event.target.closest('[data-sign-kids-contrast]');
