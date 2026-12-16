@@ -9775,7 +9775,184 @@
     "إعطاء الأولوية للمصادر العربية الليبية في التدريب السريري وتثقيف الأسر ولمواد اللغة الإنجليزية الصحية والمقررات الأساسية."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "course_mapping": "partial course-level support"
+    "publication_status": "published",
+    "course_mapping": "partial course-level support",
+    "public_verification": {
+      "commit": "fdc94329c531adb9db86bb1778e262a75d915870",
+      "workflow_run_id": "49814027337",
+      "deployment_url": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/49814027337",
+      "checked_at": "2026-12-16T16:02:12+02:00",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "published_files": [
+        {
+          "path": "README.md",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "http": "200",
+          "same": true,
+          "size": 41816,
+          "sha256": "49802e73318689e7f87a78682e9f657bef72849fafb35b6ab60a43f86798ff81"
+        },
+        {
+          "path": "data/catalog.csv",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "http": "200",
+          "same": true,
+          "size": 5450747,
+          "sha256": "6650258fe26311434728f526504ab606999cf88c52060e3572c05f0aa44fb412"
+        },
+        {
+          "path": "data/research-log-20261216.json",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261216.json",
+          "http": "200",
+          "same": true,
+          "size": 545140,
+          "sha256": "76d63589256b7fb518cb98124f94ec547af9d1b09e28726a6a67caaf4aeeac74"
+        },
+        {
+          "path": "data/research-papers.csv",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "http": "200",
+          "same": true,
+          "size": 375611,
+          "sha256": "17daeae044ff1500bfaa8edf4045f5a6a03ce3ddd7a5c78fe4edb287bd62fc66"
+        },
+        {
+          "path": "data/resources-51.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-51.js",
+          "http": "200",
+          "same": true,
+          "size": 122001,
+          "sha256": "c6d4af8a2121abc916e13eaacc1900788fcc010d809cf370d373ebb6e3f4c8c1"
+        },
+        {
+          "path": "data/source-report.html",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "http": "200",
+          "same": true,
+          "size": 2936554,
+          "sha256": "265294bc9988d6cff44885e9e29ba31a4e8f209ba170f0284de7574a60fdf6e4"
+        },
+        {
+          "path": "index.html",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/index.html",
+          "http": "200",
+          "same": true,
+          "size": 28726,
+          "sha256": "97144aecc790ebac53225793aff686beac1ff405bea4b65dbcbd7e8303c148d1"
+        }
+      ],
+      "browser_check": "The public library showed 4,150 entries and 1,462 Arabic resources. Searching for the Libyan national nutrition survey returned its new catalog card and official source link.",
+      "catalog_total": 4150,
+      "entries_added": 40
+    }
+  },
+  "follow_up_after_batch_selection": {
+    "note_ar": "اكتُشفت هذه الأعمال بعد اختيار الدفعة. تُفحص في الجولة التالية ولم تدخل في حصيلة فرز الدفعة.",
+    "screened_after_selection": 3,
+    "candidates": [
+      {
+        "status": "deferred",
+        "id": "who-emro-terminology-health-medical-students-2005-ar",
+        "title": "علم المصطلح لطلبة العلوم الصحية والطبية",
+        "title_ar": "علم المصطلح لطلبة العلوم الصحية والطبية",
+        "url": "https://applications.emro.who.int/dsaf/dsa473.pdf",
+        "evidence_url": "https://applications.emro.who.int/dsaf/dsa473.pdf#page=92",
+        "evidence": "حمّل رابط WHO EMRO المباشر PDF كاملاً من 292 صفحة (HTTP 200). صفحة العنوان تعرّف شبكة تعريب العلوم الصحية ومعهد الدراسات المصطلحية بفاس وتثبت سنة 2005؛ وتعرض الصفحات 91–93 أمثلة الجذور والسوابق واللواحق. صفحة 92 تستعمل تعريفاً مفرط التخصيص للّاحقة ‎-oma؛ راجع Open RN Medical Terminology، الفصل 1 (NCBI Bookshelf NBK607453)، الذي يعرّفها بالورم.",
+        "full_text_opened": true,
+        "reason": "كتاب عربي جامعي كامل يعمل على موقع جهة النشر ويختلف بنيوياً عن المعجم الطبي الموحد المدرج. مناسب للمدرّس في شرح بناء المصطلح وترجمته وتوحيده، مع تحديد مثال لغوي يحتاج تصحيحاً قبل التدريس.",
+        "type": "book",
+        "language": "ar",
+        "publisher": "البرنامج العربي لمنظمة الصحة العالمية، المكتب الإقليمي لشرق المتوسط",
+        "authors": "شبكة تعريب العلوم الصحية؛ معهد الدراسات المصطلحية بفاس",
+        "year": 2005,
+        "edition": "",
+        "isbn": "",
+        "doi": "",
+        "license": "Free reading via WHO EMRO; no explicit open license identified",
+        "download_url": "https://applications.emro.who.int/dsaf/dsa473.pdf",
+        "summary_ar": "كتاب عربي جامعي في علم المصطلح الصحي، يتناول بنيته وترجمته وتعريفه وتوحيده، مع أمثلة عربية وإنجليزية وفرنسية.",
+        "summary_en": "Arabic university textbook on health terminology, including word construction, translation, definitions, and standardization, with Arabic, English, and French examples.",
+        "courses": [
+          "CRS-033"
+        ],
+        "subjects": [
+          "medical terminology",
+          "Arabic health terminology",
+          "word roots and affixes",
+          "translation"
+        ],
+        "partial_ar": "يدعم شرح تركيب المفردة الطبية وترجمتها في الفصلين 4 و5. عند تدريس الصفحة 92 تُصحّح دلالة ‎-oma إلى «ورم» دون افتراض الخباثة، ويُختار من الأمثلة ما يلائم مستوى المقرر.",
+        "design": "",
+        "retraction_check": "",
+        "web_ref": "turn157785303view1",
+        "track": "e",
+        "published_in_batch": false,
+        "next": "مراجعة مثال تصنيف اللواحق الطبية مع منسق المقرر قبل اعتماد المادة للتدريس."
+      },
+      {
+        "status": "deferred",
+        "id": "",
+        "title": "مصطلحات التمريض",
+        "title_ar": "",
+        "url": "https://arabic.jo/wp-content/uploads/terms/nursing.pdf",
+        "evidence_url": "https://arabic.email-soft.net/wp-content/uploads/terms/nursing.pdf",
+        "evidence": "",
+        "full_text_opened": true,
+        "reason": "فُتح مسرد المجمع المؤلف من 27 صفحة في الويب وفي ملف مطابق على نطاق مزود الموقع. أعاد نطاق المجمع 503 مباشرة؛ تسجل مكتبة اتحاد الإمارات طبعة ورقية 1996 في 65 صفحة، ولم تتثبت مساواة الطبعتين أو دلالة ترخيص النطاق البديل.",
+        "type": "",
+        "language": "multi",
+        "publisher": "مجمع اللغة العربية الأردني",
+        "authors": "",
+        "year": null,
+        "edition": "",
+        "isbn": "",
+        "doi": "",
+        "license": "",
+        "download_url": "",
+        "summary_ar": "",
+        "summary_en": "",
+        "courses": [],
+        "subjects": [],
+        "partial_ar": "",
+        "design": "",
+        "retraction_check": "",
+        "web_ref": "turn227004240view0",
+        "track": "e",
+        "published_in_batch": false,
+        "next": "التأكد من نسخة الجهة الأصلية والطبعة والإتاحة المباشرة."
+      },
+      {
+        "status": "deferred",
+        "id": "",
+        "title": "Medical Terminology (Egyptian Technical Health Education, Nursing)",
+        "title_ar": "",
+        "url": "https://www.mohp.gov.eg/theducation/FirstGroup/Tamreed/Term1/medical_terminology.pdf",
+        "evidence_url": "",
+        "evidence": "",
+        "full_text_opened": true,
+        "reason": "فُتح متن الملف الوزاري كاملاً في فهرسة الويب، وتبيّن أنه مقرر دراسي للتمريض 2018/2019. أعاد الرابط الوزاري للتمريض HTTP 503 وتعذرت قراءة نسخة مسار الفنيين مباشرة بعد مهلة، وتظهر بعض الصور بحقوق جهة خارجية. يحتاج رابطاً عاماً عاملاً؛ إدراج الرابط فقط إذا ثبتت الإتاحة.",
+        "type": "",
+        "language": "en",
+        "publisher": "Egyptian Ministry of Health and Population, General Directorate of Technical Health Education",
+        "authors": "",
+        "year": 2019,
+        "edition": "",
+        "isbn": "",
+        "doi": "",
+        "license": "",
+        "download_url": "",
+        "summary_ar": "",
+        "summary_en": "",
+        "courses": [],
+        "subjects": [],
+        "partial_ar": "",
+        "design": "",
+        "retraction_check": "",
+        "web_ref": "turn337933777view0",
+        "track": "e",
+        "published_in_batch": false,
+        "next": "التأكد من نسخة الجهة الأصلية والطبعة والإتاحة المباشرة."
+      }
+    ]
   }
 }
