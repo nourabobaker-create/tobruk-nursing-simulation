@@ -97,6 +97,12 @@ const SignKidsHomeArt = (() => {
     makeItem('spoon', 'ملعقة', 'Spoon', 48,
       'اقبض يدك اليمنى أمامك. اتّبع السهم المقوّس حتى تقرّب القبضة من فمك.',
       'Make a fist with your right hand in front of you. Follow the curved arrow to bring the fist towards your mouth.'),
+    makeItem('potato', 'بطاطا', 'Potato', 59,
+      'ثبّت قبضتك اليسرى عند علامة ⊗. مدّ سبّابة اليمنى إلى الأمام فوق القبضة، ثم حرّك اليمنى نحو جسمك حتى الخطّ القصير.',
+      'Keep your left fist still at the ⊗ mark. Point your right index finger forwards above the fist, then move your right hand back towards your body as far as the short line.'),
+    makeItem('aubergine', 'باذنجان', 'Aubergine', 61,
+      'ثبّت اليسرى عند علامة ⊗ وأصابعها متباعدة قليلًا كما في الرسم. اجمع أطراف أصابع اليمنى وابدأ عند النقطة قرب اليسرى، ثم حرّك اليمنى نحو يمينك.',
+      'Keep your left hand still at the ⊗ mark with its fingers slightly apart as shown. Bring your right fingertips together, start at the dot beside the left hand, then move your right hand to your right.'),
   ];
 
   // Every path is an original drawing of a gesture seen in the cited reference.
@@ -270,6 +276,15 @@ const SignKidsHomeArt = (() => {
       ${arm(110, 146, 63, 112, 95, 115)}${hand('forkTines', 95, 115, -5, 1, .91)}`],
     spoon: [() => `${profile(185)}${arm(135, 150, 63, 179, 90, 125)}${hand('fist', 90, 124, -9, 1, .95)}
       ${arrow('M85 150q38-2 60-49', 146, 99, -61)}`],
+    potato: [() => `${profile(193)}${arm(226, 154, 205, 201, 111, 184)}
+      ${hand('fist', 110, 183, -90, -1, .85)}${stillHand(121, 185)}
+      ${arm(142, 146, 128, 161, 103, 154)}${hand('index', 103, 154, -93, 1, .78)}
+      ${arrow('M70 117h51', 121, 117, 0)}
+      <path d="M124 109v16" stroke="${motionColor}" stroke-width="3" stroke-linecap="round"/>`],
+    aubergine: [() => `${front(150)}${arm(198, 148, 224, 176, 212, 147)}
+      ${hand('spread', 212, 146, -88, -1, .79)}${stillHand(207, 126)}
+      ${arm(104, 148, 65, 192, 74, 167)}${hand('bite', 74, 165, 65, 1, .84)}
+      ${arrow('M167 147h-53', 114, 147, 180)}<circle cx="167" cy="147" r="4" fill="${motionColor}"/>`],
   };
 
   function render(id, frameIndex) {

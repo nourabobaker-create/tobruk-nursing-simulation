@@ -289,6 +289,15 @@ const SignLanguageLessons = (() => {
       feedback: ['أحسنت! لإشارة ثمرة «برتقال» تبقى اليسرى ثابتة وتتبع اليمنى السهم إلى أسفل. وإشارة اللون «برتقالي» تُؤدّى بيد واحدة قرب الخدّ.', 'Well done! For the fruit “Orange”, the left hand stays still and the right follows the arrow down. The colour “Orange” uses one hand beside the cheek.'],
     },
     {
+      id: 'potato-in-the-basket',
+      title: ['بطاطا في السلّة', 'A potato in the basket'],
+      prompt: ['في السلّة بطاطا وباذنجان. أيّ رسم يُظهر إشارة «بطاطا»؟', 'There is a potato and an aubergine in the basket. Which drawing shows the sign for “Potato”?'],
+      choices: ['aubergine', 'potato', 'apple'],
+      answer: 'potato',
+      retry: ['ابحث عن سبّابة ممدودة فوق القبضة الثابتة وسهم ينتهي عند خطّ قصير.', 'Look for an extended index finger above a still fist, and an arrow that ends at a short line.'],
+      feedback: ['أحسنت! في «بطاطا» تتّجه حركة اليمنى نحو الجسم حتى الخطّ. في «باذنجان» تبدأ اليمنى عند النقطة وتتحرّك إلى يمينك.', 'Well done! For “Potato”, the right hand moves back towards the body as far as the short line. For “Aubergine”, it starts at a dot and moves to your right.'],
+    },
+    {
       id: 'set-the-table',
       title: ['نجهّز المائدة', 'Let’s set the table'],
       prompt: ['وضع صديقك الطبق والشوكة على المائدة. بقيت الملعقة. أيّ رسم يُظهر إشارة «ملعقة»؟', 'Your friend has put a plate and a fork on the table. The spoon is missing. Which drawing shows the sign for “Spoon”?'],
@@ -432,6 +441,7 @@ const SignLanguageLessons = (() => {
 
   function sceneArt(id) {
     const props = {
+      'potato-in-the-basket': '<path d="M129 105h69l-8 26h-53z" fill="#f8c477" stroke="#946237" stroke-width="2.5" stroke-linejoin="round"/><path d="M143 105q0-25 21-25t21 25" fill="none" stroke="#946237" stroke-width="2.5"/><ellipse cx="157" cy="104" rx="10" ry="7" fill="#c59158" stroke="#946237" stroke-width="1.5"/><ellipse cx="176" cy="103" rx="11" ry="6" fill="#7460a5"/>',
       'sunset-time': '<path d="M143 103a20 20 0 0 1 40 0z" fill="#efa183" stroke="#946237" stroke-width="2.5"/><path d="M128 104h70m-62 10h54m-42 10h31" fill="none" stroke="#946237" stroke-width="2.5" stroke-linecap="round"/>',
       'eraser-at-school': '<path d="M137 84h45v43h-45z" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><path d="M145 98h29m-29 8h29m-29 8h16" stroke="#946237" stroke-width="2" stroke-linecap="round"/><rect x="168" y="108" width="19" height="12" rx="3" transform="rotate(-18 178 114)" fill="#efa183" stroke="#946237" stroke-width="2"/>',
       meet: '<path d="M125 103h56l18 9-17 11h-56z" fill="#f8c477" stroke="#925d45" stroke-width="2"/><path d="M126 84h42m-29-9h29" stroke="#e98776" stroke-width="3" stroke-linecap="round"/>',
