@@ -52,7 +52,7 @@ const SignLanguageLessons = (() => {
       [wordById.get('thank-you'), wordById.get('please'), ...speech]),
     makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['تدرّب على إشارات الأسرة والملابس والطعام. ابحث عن بطاقات الفاكهة في المجموعتين الرابعة والخامسة.', 'Practise signs for family, clothes and food. Look for the fruit cards in Sets 4 and 5.'],
       [...withArt(SignKidsHomeArt), wordById.get('water'), wordById.get('sleep')]),
-    makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. ابحث عن بطاقات الحيوانات في المجموعتين السادسة والسابعة.', 'Try a sign for how you feel or something you do during the day. Look for the animal cards in Sets 6 and 7.'], daily),
+    makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. ابحث عن بطاقات الحيوانات في المجموعات من 6 إلى 8.', 'Try a sign for how you feel or something you do during the day. Look for the animal cards in Sets 6 to 8.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد. جرّبا «يمين» و«يسار» في المجموعة الثالثة، ثم ابحثا عن أشياء في البيت في المجموعة الرابعة.', 'Show a friend something near or far. Try “Right” and “Left” in Set 3, then look for things around the house in Set 4.'],
       [wordById.get('here'), wordById.get('there'), ...community.filter(item => item.topic === 'place')]),
     makeWords('time', ['الوقت', 'Time'], ['اختر يومًا من التقويم وابحث عن بطاقته. ثم قارن «الوقت» في المجموعة الثانية بـ«دقيقة» و«سنة» في الثالثة.', 'Choose a day on the calendar and find its card. Then compare “Time” in Set 2 with “Minute” and “Year” in Set 3.'], community.filter(item => item.topic === 'time')),
@@ -401,6 +401,15 @@ const SignLanguageLessons = (() => {
       feedback: ['أحسنت! في «حمّى» تكون اليد مفتوحة أمام الجبهة. تبدأ «صداع» بالسبّابة عند الصدغ، ثم تظهر اليد مفتوحة بجانب الوجه في اللقطة الثانية.', 'Well done! For “Fever”, the hand is open across the forehead. “Headache” starts with the index finger at the temple, then shows an open hand beside the face in panel 2.'],
     },
     {
+      id: 'camel-in-the-story',
+      title: ['جمل في الحكاية', 'A camel in the story'],
+      prompt: ['تقرآن حكاية فيها جمل. أيّ رسم يُظهر إشارة «جمل»؟', 'You and your friend are reading a story with a camel in it. Which drawing shows the sign for “Camel”?'],
+      choices: ['fish', 'duck', 'camel'],
+      answer: 'camel',
+      retry: ['ابحث عن اليد اليسرى تحت المرفق والسهم المستقيم أمام الوجه.', 'Look for the left hand under the elbow and the straight arrow in front of the face.'],
+      feedback: ['أحسنت! في «جمل» تتحرّك اليد اليمنى إلى الأمام والخلف. في «سمك» يظهر سهم متموّج، وفي «بطّة» يظهر سهم متقطّع قرب الفم.', 'Well done! For “Camel”, the right hand moves forwards and back. “Fish” has a wavy arrow, and “Duck” has a dashed arrow near the mouth.'],
+    },
+    {
       id: 'before-play',
       title: ['دقيقة قبل اللعب', 'A minute before play'],
       prompt: ['بقيت دقيقة قبل أن تبدأ اللعبة. أيّ رسم يُظهر إشارة كلمة «دقيقة»؟', 'There’s one minute until the game starts. Which drawing shows the sign for “Minute”?'],
@@ -481,7 +490,7 @@ const SignLanguageLessons = (() => {
       <rect width="324" height="154" rx="22" fill="#eaf4df"/><path d="M0 135Q145 113 324 135v19H0z" fill="#d2e8c7"/>
       <circle cx="49" cy="35" r="17" fill="#f9ce68"/><path d="M104 44q8-12 19-4 14-10 22 4" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
       ${mascot(78,66,'#4d3347','#78cabb')}${mascot(id === 'kite' ? 174 : 250,66,'#664438','#efa183')}
-      ${props[id]}
+      ${props[id === 'camel-in-the-story' ? 'reading' : id]}
     </svg>`;
   }
 

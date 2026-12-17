@@ -223,6 +223,16 @@ const SignKidsDailyArt = (() => {
     turtle: () => `${person()}${arms('195 146', '213 168', '151 149')}${arms('105 145', '82 164', '147 155')}
       <path d="M151 154q-13 2-18 11l-6 11-9 3q-5 3-2 7 2 4 8 1l10-3q5 11 16 14l14-14-4-28z" fill="${palette.skin}" stroke="${palette.outline}" stroke-width="2.6" stroke-linejoin="round"/>
       ${hand('flatThumb', 147, 155, 87, true)}`,
+    camel: () => `${person(194, 'left')}
+      ${arms('230 151', '209 232', '125 186')}${hand('flat', 125, 186, -102, true)}
+      ${arms('195 142', '168 164', '109 162')}${arms('109 162', '102 143', '91 97')}
+      ${hand('flat', 91, 97, 193, true, true)}
+      ${arrow('M43 64h67', [[43,64,180],[110,64,0]])}
+      <path d="M76 58v12" stroke="${palette.arrow}" stroke-width="3.4" stroke-linecap="round"/>`,
+    duck: () => `${person(166, 'left')}${arms('118 146', '77 166', '122 135')}
+      <path d="M114 139q-4-8-4-15l-5-9-5 1q-5 0-5-4 0-3 6-6l5-1q-16-5-29-15-4-4 0-7 2-2 6 0l31 11q14 3 15 13 2 6-2 14l2 13z" fill="${palette.skin}" stroke="${palette.outline}" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M106 105q8 1 12 5m-13 5q4 0 7-3" fill="none" stroke="${palette.crease}" stroke-width="1.5" stroke-linecap="round"/>
+      ${arrow('M74 95l12 24', [[74,95,-117],[86,119,63]], true)}`,
     worried: () => `${person()}${arms('106 146', '76 181', '100 151')}${arms('194 145', '231 205', '203 185')}
       ${hand('cupped', 100, 151, -14, true)}${hand('cupped', 203, 185, 194, false)}
       ${arrow('M124 189v-24m50-30v29', [[124,164,-90],[174,165,90]], true)}`,
@@ -281,6 +291,8 @@ const SignKidsDailyArt = (() => {
     ['eraser', 'school', 'ممحاة', 'Eraser', 77, 'افتح راحة يدك اليسرى أمامك. ضع سبّابة اليمنى على راحة اليسرى، ثم اتّبع السهم المتقطّع ذهابًا وإيابًا.', 'Hold your left palm open in front of you. Place your right index finger on the left palm and follow the dashed arrow back and forth.'],
     ['school-question', 'school', 'سؤال', 'Question', 80, 'ارفع سبّابة اليمنى أمامك واثنِ بقية الأصابع. حرّك اليد كما يوضّح رمز القاموس على شكل علامة استفهام.', 'Raise your right index finger in front of you and curl the other fingers. Move your hand in the shape of a question mark, as shown by the dictionary symbol.'],
     ['headache', 'health', 'صداع', 'Headache', 110, 'في اللقطة الأولى، وجّه سبّابة اليمنى إلى صدغك الأيمن. في اللقطة الثانية، افتح اليد بجانب الوجه والأصابع متباعدة وراحة اليد للأمام. اتّبع السهم المتقطّع إلى أعلى وأسفل.', 'In panel 1, point your right index finger at your right temple. In panel 2, open the hand beside your face, fingers apart and palm forwards. Follow the dashed arrow up and down.'],
+    ['camel', 'animals', 'جمل', 'Camel', 135, 'ضع يدك اليسرى تحت مرفق اليمنى. ارفع اليمنى أمام وجهك وأصابعها متقاربة وتشير إلى الأمام. حرّك اليمنى إلى الأمام والخلف على امتداد السهم المستقيم.', 'Place your left hand under your right elbow. Raise your right hand in front of your face, fingers together and pointing forwards. Move the right hand forwards and back along the straight arrow.'],
+    ['duck', 'animals', 'بطّة', 'Duck', 135, 'قرّب يدك اليمنى من فمك، واجعل السبّابة والإبهام أمامك مثل منقار. افتح وأغلق الفراغ بينهما باتّباع السهم المتقطّع.', 'Bring your right hand to your mouth, with your index finger and thumb pointing forwards like a bill. Open and close the gap between them, following the dashed arrow.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
