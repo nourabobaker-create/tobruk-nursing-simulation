@@ -395,10 +395,10 @@ const SignLanguageLessons = (() => {
       id: 'nurse-game',
       title: ['لعبة عيادة المدرسة', 'The school clinic game'],
       prompt: ['في لعبة عيادة المدرسة، سحب صديقك بطاقة كُتِب عليها «حمّى». أيّ رسم يمثّل هذه الكلمة؟', 'In a school clinic game, your friend draws a card that says “Fever”. Which drawing shows that sign?'],
-      choices: ['face', 'fever', 'heart'],
+      choices: ['face', 'fever', 'headache'],
       answer: 'fever',
       retry: ['ابحث عن اليد المفتوحة أمام الجبهة.', 'Look for the open hand across the forehead.'],
-      feedback: ['أحسنت! اليد مفتوحة أمام الجبهة في «حمّى»، والسبّابة تتبع السهم حول الوجه في «وجه».', 'Well done! An open hand is held across the forehead for “Fever”. The index finger follows the arrow around the face for “Face”.'],
+      feedback: ['أحسنت! في «حمّى» تكون اليد مفتوحة أمام الجبهة. تبدأ «صداع» بالسبّابة عند الصدغ، ثم تظهر اليد مفتوحة بجانب الوجه في اللقطة الثانية.', 'Well done! For “Fever”, the hand is open across the forehead. “Headache” starts with the index finger at the temple, then shows an open hand beside the face in panel 2.'],
     },
     {
       id: 'before-play',

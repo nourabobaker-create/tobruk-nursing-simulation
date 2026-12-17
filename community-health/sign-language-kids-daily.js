@@ -74,7 +74,24 @@ const SignKidsDailyArt = (() => {
     </g>`;
   }
 
+  function headache() {
+    const frames = [
+      `${person(156)}${arms('110 144', '62 138', '88 94')}${hand('point', 88, 94, -28)}`,
+      `${person(168)}${arms('126 146', '72 165', '89 122')}
+        ${hand('spread', 89, 122, -76, false, true)}
+        ${arrow('M128 73v40', [[128,73,-90],[128,113,90]], true)}`,
+    ];
+    return frames.map((frame, index) => {
+      const x = 7 + 146 * index;
+      return `<rect x="${x}" y="16" width="140" height="186" rx="14" fill="#fcf8ff"/>
+        <g transform="translate(${x - 3} 58) scale(.59)">${frame}</g>
+        <circle cx="${x + 18}" cy="35" r="11" fill="${palette.clothing}"/>
+        <text x="${x + 18}" y="40" text-anchor="middle" font-size="14" font-weight="700" fill="white">${index + 1}</text>`;
+    }).join('');
+  }
+
   const drawings = {
+    headache,
     happy: () => `${person(150, 'front', 'happy')}
       ${arms('106 144', '78 193', '98 166')}${arms('194 144', '223 193', '202 166')}
       ${hand('spread', 98, 166, -30)}${hand('spread', 202, 166, 210, true)}
@@ -263,6 +280,7 @@ const SignKidsDailyArt = (() => {
     ['break-apart', 'actions', 'يكسر', 'Break', 221, 'اقبض يديك أمامك. ابدأ عند النقطتين المتقاربتين، ثم باعد بين القبضتين باتّباع السهمين المقوّسين.', 'Make two fists in front of you. Start at the two dots close together, then move your fists apart along the curved arrows.'],
     ['eraser', 'school', 'ممحاة', 'Eraser', 77, 'افتح راحة يدك اليسرى أمامك. ضع سبّابة اليمنى على راحة اليسرى، ثم اتّبع السهم المتقطّع ذهابًا وإيابًا.', 'Hold your left palm open in front of you. Place your right index finger on the left palm and follow the dashed arrow back and forth.'],
     ['school-question', 'school', 'سؤال', 'Question', 80, 'ارفع سبّابة اليمنى أمامك واثنِ بقية الأصابع. حرّك اليد كما يوضّح رمز القاموس على شكل علامة استفهام.', 'Raise your right index finger in front of you and curl the other fingers. Move your hand in the shape of a question mark, as shown by the dictionary symbol.'],
+    ['headache', 'health', 'صداع', 'Headache', 110, 'في اللقطة الأولى، وجّه سبّابة اليمنى إلى صدغك الأيمن. في اللقطة الثانية، افتح اليد بجانب الوجه والأصابع متباعدة وراحة اليد للأمام. اتّبع السهم المتقطّع إلى أعلى وأسفل.', 'In panel 1, point your right index finger at your right temple. In panel 2, open the hand beside your face, fingers apart and palm forwards. Follow the dashed arrow up and down.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
