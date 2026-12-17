@@ -111,3 +111,32 @@ window.ATLAS_CHARTS.push({
   refs: ["salisburyFoodRecord"],
   related: ["chart-fluid"]
 });
+
+window.ATLAS_SOURCES.orthostaticCDC = [
+  "CDC STEADI · Measuring Orthostatic Blood Pressure (PDF)",
+  "https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-MeasuringBP-508.pdf"
+];
+window.ATLAS_CHARTS.push({
+  id: "chart-orthostatic-bp",
+  cat: "charts",
+  art: "chart",
+  title: "Lying and standing blood pressure record|سجل ضغط الدم عند الاستلقاء والوقوف",
+  checked: "17 Dec 2026|17 ديسمبر 2026",
+  about: "Read this fictional record from an older adult’s fall-risk assessment. Which row gives the baseline? How far below it is the systolic pressure after three minutes standing?|اقرأ هذا السجل الافتراضي ضمن تقييم خطر السقوط لدى شخص مسنّ. أيّ صف يعطيك القراءة المرجعية؟ وبكم انخفض الضغط الانقباضي عنها بعد ثلاث دقائق من الوقوف؟",
+  fields: [
+    {label: "Position and elapsed time|الوضعية والمدة المنقضية", help: "The first row follows five minutes lying down. Both standing times are counted from the moment the person stood up.|يأتي الصف الأول بعد خمس دقائق من الاستلقاء. وتُحسب المدتان في صفَّي الوقوف من لحظة نهوض الشخص إلى وضع الوقوف."},
+    {label: "Systolic (mmHg)|الانقباضي (ملم زئبق)", help: "Compare each standing value with the systolic value in the lying row.|قارن كل قراءة انقباضية أثناء الوقوف بالقراءة الانقباضية عند الاستلقاء."},
+    {label: "Diastolic (mmHg)|الانبساطي (ملم زئبق)", help: "Use the same baseline row and compare the values in this column separately.|استخدم صف الاستلقاء نفسه وقارن قيم الضغط الانبساطي في هذا العمود على حدة."},
+    {label: "Pulse (beats/min)|النبض (ضربة/دقيقة)", help: "Read the pulse alongside the blood pressure at the same time point.|اقرأ عدد ضربات القلب مع ضغط الدم المسجّل في الوقت نفسه."},
+    {label: "Symptoms reported|الأعراض التي ذكرها الشخص", help: "Read what the person reported at each measurement, including dizziness or lightheadedness.|اقرأ ما ذكره الشخص عند كل قياس، بما في ذلك الدوار أو خفّة الرأس."}
+  ],
+  rows: [
+    ["Lying for 5 min|بعد 5 دقائق من الاستلقاء", "132", "78", "70", "None reported|لم يذكر أعراضًا"],
+    ["Standing for 1 min|بعد دقيقة من الوقوف", "110", "72", "80", "None reported|لم يذكر أعراضًا"],
+    ["Standing for 3 min|بعد 3 دقائق من الوقوف", "108", "70", "82", "None reported|لم يذكر أعراضًا"]
+  ],
+  read: "Start with 132/78 mmHg lying down. Systolic pressure fell by 22 mmHg at one minute and by 24 mmHg at three minutes. Diastolic pressure fell by 6 and 8 mmHg, respectively. Both standing readings meet the CDC STEADI systolic drop criterion of at least 20 mmHg, even though the person reported no symptoms. Report the readings, positions, times and symptoms to the supervising nurse.|ابدأ بقراءة الاستلقاء، وهي 132/78 ملم زئبق. انخفض الضغط الانقباضي بمقدار 22 ملم زئبق بعد دقيقة من الوقوف وبمقدار 24 بعد ثلاث دقائق. وانخفض الضغط الانبساطي بمقدار 6 ثم 8 ملم زئبق. في قراءتَي الوقوف بلغ الانخفاض الانقباضي حدّ التنبيه في أداة STEADI، وهو 20 ملم زئبق أو أكثر، رغم أن الشخص لم يذكر أعراضًا. أبلغ الممرّض المشرف بالقراءات والوضعيات وتوقيت القياسات والأعراض.",
+  pitfalls: "The 2 mmHg difference between the two standing systolic readings describes only the change from minute one to minute three. Keep the lying value as the reference. STEADI also flags a diastolic drop of at least 10 mmHg or reported dizziness or lightheadedness.|الفرق البالغ 2 ملم زئبق بين قراءتَي الوقوف الانقباضيتين يصف التغيّر من الدقيقة الأولى إلى الثالثة فقط. استخدم قراءة الاستلقاء مرجعًا. وتعدّ أداة STEADI أيضًا انخفاض الضغط الانبساطي بمقدار 10 ملم زئبق أو أكثر، أو شعور الشخص بالدوار أو خفّة الرأس، علامة تستوجب الانتباه.",
+  refs: ["orthostaticCDC"],
+  related: ["chart-vitals", "bp-cuff"]
+});
