@@ -9142,7 +9142,75 @@
     "استكمال مواد السنة الأولى بالعربية ومصادر تثقيف الأسرة والتطبيق السريري من أكثر من جهة."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "course_mapping": "partial course-level support"
+    "publication_status": "published",
+    "course_mapping": "partial course-level support",
+    "public_verification": {
+      "commit": "8bb62b09a8ee0711f298e6f052e99d1d45032e00",
+      "workflow_run_id": "50070140743",
+      "deployment_url": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/50070140743",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "checked_at": "2026-12-17T16:01:58+02:00",
+      "browser_check": "The public page displayed 4,190 entries and 1,475 Arabic resources. Searching for the Tobruk first nursing procedures study returned its new card with the Sebha University publisher link.",
+      "published_files": [
+        {
+          "path": "README.md",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "http": "200",
+          "same": true,
+          "sha256": "aff294e99d6245977f20164aef28d50e7374add9117757307fc8769e36ecd1c6",
+          "size": 42598
+        },
+        {
+          "path": "data/catalog.csv",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "http": "200",
+          "same": true,
+          "sha256": "d485400bd24e7b21a1ac9c4e168629df954cbec5cd4ec28352ad7eead6797944",
+          "size": 5532188
+        },
+        {
+          "path": "data/research-log-20261217.json",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261217.json",
+          "http": "200",
+          "same": true,
+          "sha256": "c4066fc943e46a067ce44abea5088a9fbcaab2c21ebd99c7e2b34b39d5a10221",
+          "size": 508793
+        },
+        {
+          "path": "data/research-papers.csv",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "http": "200",
+          "same": true,
+          "sha256": "643b5acce1637e6f62485cb1448655ccfbe093d15e154bb8706cb66452edd7a9",
+          "size": 381624
+        },
+        {
+          "path": "data/resources-52.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-52.js",
+          "http": "200",
+          "same": true,
+          "sha256": "c4a12082a809003aaf0ea8df21485706428d68efc7bbbd7f4cd768e6ef3e33e5",
+          "size": 113976
+        },
+        {
+          "path": "data/source-report.html",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "http": "200",
+          "same": true,
+          "sha256": "e11ec643db5b1ee444f2ce5a0c4481ae6cb440c740731cd7a0a26dbe0f9b8730",
+          "size": 3019606
+        },
+        {
+          "path": "index.html",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/index.html",
+          "http": "200",
+          "same": true,
+          "sha256": "5912da632d894d5ec0dbd20ea9c70a6caf9562e96702bf909ed04b797f196127",
+          "size": 28790
+        }
+      ],
+      "catalog_total": 4190,
+      "entries_added": 40
+    }
   }
 }
