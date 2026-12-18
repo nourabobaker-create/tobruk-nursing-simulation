@@ -77,7 +77,10 @@ const SignLanguageLessons = (() => {
     time: { choices: ['thursday', 'saturday'], answer: 'saturday' },
     colors: { choices: ['brown', 'grey'], answer: 'grey' },
   };
-  const sadDadComparison = { choices: ['letter-sad', 'letter-dad'], answer: 'letter-dad' };
+  const alphabetComparisons = [
+    { id: 'signKidsBaTaTha', textKey: 'baTaTha', choices: ['letter-ba', 'letter-tha', 'letter-ta'], answer: 'letter-tha' },
+    { id: 'signKidsSadDad', textKey: 'sadDad', choices: ['letter-sad', 'letter-dad'], answer: 'letter-dad' },
+  ];
   const aliases = { everyday: 'family', questions: 'greetings', health: 'conversations' };
   const phrases = {
     ar: {
@@ -94,6 +97,12 @@ const SignLanguageLessons = (() => {
           prompt: 'تمتد السبابة والوسطى إلى الجانب في الرسمين. أيّ رسم يمثّل حرف الغين؟',
           retry: 'انظر إلى الإبهام. في الغين يرتفع فوق الإصبعين الممدودين.',
           correct: 'أحسنت! الإبهام مرفوع في الغين (غ) ومطويّ في العين (ع).',
+        },
+        baTaTha: {
+          title: 'عُدَّ الأصابع: ب، ت، ث',
+          prompt: 'انظر إلى الأصابع المرفوعة في كلّ رسم. أيّ رسم يمثّل حرف الثاء؟',
+          retry: 'ابحث عن ثلاثة أصابع مرفوعة ومتقاربة. جرّب رسمًا آخر.',
+          correct: 'أحسنت! في الباء سبّابة مرفوعة، وفي التاء السبّابة والوسطى، وفي الثاء السبّابة والوسطى والبنصر.',
         },
         sadDad: {
           title: 'تحدّي حرفَي الصاد والضاد',
@@ -175,6 +184,12 @@ const SignLanguageLessons = (() => {
           prompt: 'The index and middle fingers point to the side in both drawings. Which drawing shows Ghayn?',
           retry: 'Look at the thumb. For Ghayn, it sticks up above the two fingers.',
           correct: 'Well done! The thumb is raised for Ghayn and folded for Ayn.',
+        },
+        baTaTha: {
+          title: 'Count the fingers: Ba, Ta, Tha',
+          prompt: 'Look at the raised fingers in each drawing. Which drawing shows Tha?',
+          retry: 'Look for three raised fingers close together. Try another drawing.',
+          correct: 'Well done! Ba raises the index finger, Ta adds the middle finger, and Tha adds the ring finger.',
         },
         sadDad: {
           title: 'The Sad and Dad challenge',
@@ -590,7 +605,7 @@ const SignLanguageLessons = (() => {
       </div>
       ${unit.id === 'alphabet' ? spelling(text) : ''}
       ${comparisons[unit.id] ? contrast(comparisons[unit.id].choices, english, text.compare[unit.id]) : ''}
-      ${unit.id === 'alphabet' ? contrast(sadDadComparison.choices, english, text.compare.sadDad, 'signKidsSadDad') : ''}
+      ${unit.id === 'alphabet' ? alphabetComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? `<details class="sign-kids-note"><summary>${text.tensPracticeTitle}</summary><p>${text.tensPractice}</p></details>
@@ -674,7 +689,7 @@ const SignLanguageLessons = (() => {
     next.addEventListener('click', () => select(current + 1));
     if (unit.id === 'alphabet') {
       bindSpelling(main, english, text);
-      bindContrast(main, sadDadComparison.answer, text.compare.sadDad, 'signKidsSadDad');
+      alphabetComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     }
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
