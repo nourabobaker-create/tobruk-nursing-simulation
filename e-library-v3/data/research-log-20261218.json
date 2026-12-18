@@ -651,7 +651,7 @@
     ],
     "تحديثات الطبعات والروابط": 0,
     "موضع العناوين": "source-report.html#search-20261218",
-    "حالة النشر": "بانتظار مطابقة النسخة العامة",
+    "حالة النشر": "نُشرت الدفعة من الفرع main، ونجح نشر GitHub Pages في التشغيل 50309376900. طابقت عملية التحقق 66 ملفًا في النسخة العامة، بما فيها الفهرس والسجل وتقرير المصادر. جُرّبت بطاقات الدفعة والبحث وروابط تتبع الفتح وتصدير الفهرس باستعمال ملفات النسخة العامة المطابقة.",
     "الجولة التالية": [
       "إعادة فحص الأعمال المؤهلة المتبقية والمرشحين الذين تعذر فتح نصوصهم.",
       "متابعة كتيب الأم والطفل الليبي لدى جهته الأصلية وتوسيع البحث عن مواد عربية وتطبيقات للمقررات الأساسية."
@@ -662,7 +662,13 @@
       "تأجيل بحوث تحتاج مطابقة بيانات المنهج أو توثيق النص الكامل"
     ],
     "مقارنة بالهدف": "40 موردًا من هدف 25–40، و5 كتب كاملة، ضمن 12 كتابًا أو مرجعًا موسعًا (الكتب الخمسة وأدلة ميامي ديد، والمجلس الصحي المصري، وCOSTaRS، ورأب الفجوة الإنساني، وحقيبة السلامة الإقليمية، وكفاءات تعليم التمريض).",
-    "حدود التحقق": "بقي نص الكتيب الليبي لصحة الأم والطفل مؤجلًا؛ المسار الرسمي المتاح كان إعلانًا. يوضح سجل الروابط مصادر القراءة التي عملت عبر عارض الويب فقط."
+    "حدود التحقق": "بقي نص الكتيب الليبي لصحة الأم والطفل مؤجلًا؛ المسار الرسمي المتاح كان إعلانًا. يوضح سجل الروابط مصادر القراءة التي عملت عبر عارض الويب فقط.",
+    "دليل النشر": {
+      "التشغيل": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/50309376900",
+      "المكتبة": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "تقرير المصادر": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html#search-20261218",
+      "تاريخ التحقق بتوقيت طبرق": "2026-12-18T15:54:56+02:00"
+    }
   },
   "candidates": [
     {
@@ -8669,7 +8675,67 @@
     "متابعة كتيب الأم والطفل الليبي لدى جهته الأصلية وتوسيع البحث عن مواد عربية وتطبيقات للمقررات الأساسية."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "course_mapping": "partial course-level support"
+    "publication_status": "published",
+    "course_mapping": "partial course-level support",
+    "public_verification": {
+      "verified_at": "2026-12-18T15:54:56+02:00",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "files": [
+        {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "status": 200,
+          "sha256": "c2ceb7cfe7e10cb8e0deff82190fa62b1421b0399b517abdfe97f7a65d312ec4",
+          "matches": true
+        },
+        {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+          "status": 200,
+          "sha256": "aef487a86534e58a2c48e1041f7332b74476b5b1046270db348d8dd76480ae4a",
+          "matches": true
+        },
+        {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "status": 200,
+          "sha256": "52e6b93460a63e8e2d503e84b618e150a0a2b6262e0bd9eb7f12133df0ebbccf",
+          "matches": true
+        },
+        {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "status": 200,
+          "sha256": "189600b53194c22cd773b209c5360abda80aa563f1cf211888fa91e3df9d3c07",
+          "matches": true
+        },
+        {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "status": 200,
+          "sha256": "f4f97d766ebc1fad4ce34be752eed7e1fc8a9d3f226e39b3f5b61ff8c2d40f74",
+          "matches": true
+        },
+        {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-53.js?v=20261218-1",
+          "status": 200,
+          "sha256": "2e49e8b78d5b642568dcd5ec2cab5b018b4ff79ed6163ec0ed7f6d18ec662e8b",
+          "matches": true
+        },
+        {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261218.json",
+          "status": 200,
+          "sha256": "bb6f30166f17aff36a58db2ee26f5cc169ccfdd9f866c285f04e5ff0046ed695",
+          "matches": true
+        }
+      ],
+      "matched_file_count": 66,
+      "render_and_export": {
+        "rendered": 40,
+        "resources": 4230,
+        "open_papers": 413,
+        "stable_metrics_links": 40,
+        "local_saved_state": "kept",
+        "csv_export_rows": 4230
+      },
+      "commit": "9279701604e79efbefcf36bb2911f49bc819d79a",
+      "pages_run_id": 50309376900,
+      "pages_run_url": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/50309376900"
+    }
   }
 }
