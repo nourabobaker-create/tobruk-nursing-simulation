@@ -79,6 +79,7 @@ const SignLanguageLessons = (() => {
   };
   const alphabetComparisons = [
     { id: 'signKidsBaTaTha', textKey: 'baTaTha', choices: ['letter-ba', 'letter-tha', 'letter-ta'], answer: 'letter-tha' },
+    { id: 'signKidsSinShin', textKey: 'sinShin', choices: ['letter-shin', 'letter-sin'], answer: 'letter-shin' },
     { id: 'signKidsSadDad', textKey: 'sadDad', choices: ['letter-sad', 'letter-dad'], answer: 'letter-dad' },
   ];
   const aliases = { everyday: 'family', questions: 'greetings', health: 'conversations' };
@@ -103,6 +104,12 @@ const SignLanguageLessons = (() => {
           prompt: 'انظر إلى الأصابع المرفوعة في كلّ رسم. أيّ رسم يمثّل حرف الثاء؟',
           retry: 'ابحث عن ثلاثة أصابع مرفوعة ومتقاربة. جرّب رسمًا آخر.',
           correct: 'أحسنت! في الباء سبّابة مرفوعة، وفي التاء السبّابة والوسطى، وفي الثاء السبّابة والوسطى والبنصر.',
+        },
+        sinShin: {
+          title: 'كيف نميّز السين والشين؟',
+          prompt: 'ترتفع أربعة أصابع في الرسمين. أيّ رسم يمثّل حرف الشين؟',
+          retry: 'انظر إلى الفراغات بين الأصابع. في الشين تتباعد الأصابع المرفوعة.',
+          correct: 'أحسنت! تتباعد الأصابع الأربعة في الشين (ش) وتتقارب في السين (س).',
         },
         sadDad: {
           title: 'تحدّي حرفَي الصاد والضاد',
@@ -190,6 +197,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Look at the raised fingers in each drawing. Which drawing shows Tha?',
           retry: 'Look for three raised fingers close together. Try another drawing.',
           correct: 'Well done! Ba raises the index finger, Ta adds the middle finger, and Tha adds the ring finger.',
+        },
+        sinShin: {
+          title: 'Fingers together or spread: Sin and Shin',
+          prompt: 'Four fingers are raised in both drawings. Which drawing shows Shin?',
+          retry: 'Look at the gaps between the fingers. For Shin, the raised fingers spread apart.',
+          correct: 'Well done! The four raised fingers spread apart for Shin and stay close together for Sin.',
         },
         sadDad: {
           title: 'The Sad and Dad challenge',
