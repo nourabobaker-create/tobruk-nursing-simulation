@@ -81,6 +81,7 @@ const SignLanguageLessons = (() => {
     { id: 'signKidsBaTaTha', textKey: 'baTaTha', choices: ['letter-ba', 'letter-tha', 'letter-ta'], answer: 'letter-tha' },
     { id: 'signKidsSinShin', textKey: 'sinShin', choices: ['letter-shin', 'letter-sin'], answer: 'letter-shin' },
     { id: 'signKidsSadDad', textKey: 'sadDad', choices: ['letter-sad', 'letter-dad'], answer: 'letter-dad' },
+    { id: 'signKidsLamMimYa', textKey: 'lamMimYa', choices: ['letter-mim', 'letter-lam', 'letter-ya'], answer: 'letter-ya' },
   ];
   const aliases = { everyday: 'family', questions: 'greetings', health: 'conversations' };
   const phrases = {
@@ -116,6 +117,12 @@ const SignLanguageLessons = (() => {
           prompt: 'الأصابع الأربعة مثنيّة في الرسمين. أيّ رسم يمثّل حرف الضاد؟',
           retry: 'انظر إلى الإبهام. في الضاد يمتدّ الإبهام مائلًا إلى الجانب.',
           correct: 'أحسنت! يمتدّ الإبهام إلى الجانب في الضاد (ض)، ويُطوى فوق الأصابع في الصاد (ص).',
+        },
+        lamMimYa: {
+          title: 'أين الخنصر؟ تحدّي اللام والميم والياء',
+          prompt: 'الخنصر هو أصغر أصابع اليد. أيّ رسم يمثّل حرف الياء (ي)؟',
+          retry: 'ابحث عن يد يظهر فيها الخنصر والإبهام ممدودين ومتباعدين.',
+          correct: 'أحسنت! في الياء (ي) يمتدّ الخنصر والإبهام. في الميم (م) يرتفع الخنصر والإبهام مطويّ. في اللام (ل) ترتفع السبّابة ويمتدّ الإبهام.',
         },
         numbers: {
           title: 'تحدّي الرقمين 2 و7',
@@ -209,6 +216,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Four fingers are curled in both drawings. Which drawing shows Dad?',
           retry: 'Look at the thumb. For Dad, it extends diagonally to the side.',
           correct: 'Well done! The thumb extends sideways for Dad and folds over the fingers for Sad.',
+        },
+        lamMimYa: {
+          title: 'Find the little finger: Lam, Mim and Ya',
+          prompt: 'Your little finger is the smallest finger on your hand. Which drawing shows Ya?',
+          retry: 'Look for the hand with the little finger and thumb stretched apart.',
+          correct: 'Well done! In Ya (ي), the little finger and thumb are out. In Mim (م), the little finger is up and the thumb is folded. In Lam (ل), the index finger is up and the thumb is out.',
         },
         numbers: {
           title: 'The 2 and 7 challenge',
