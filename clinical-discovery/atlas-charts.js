@@ -140,3 +140,32 @@ window.ATLAS_CHARTS.push({
   refs: ["orthostaticCDC"],
   related: ["chart-vitals", "bp-cuff"]
 });
+
+window.ATLAS_SOURCES.jpDrainMSK = [
+  "Memorial Sloan Kettering Cancer Center · Caring for Your Jackson-Pratt Drain",
+  "https://www.mskcc.org/cancer-care/patient-education/caring-your-jackson-pratt-drain"
+];
+window.ATLAS_CHARTS.push({
+  id: "chart-surgical-drain-output",
+  cat: "charts",
+  art: "chart",
+  title: "Surgical drain output record|سجل سوائل المصارف الجراحية",
+  checked: "19 Dec 2026|19 ديسمبر 2026",
+  about: "A fictional adult has two Jackson-Pratt (JP) surgical drains, labelled A and B. The table shows every emptying recorded that day. At handover, what volume would you report for each drain?|لدى شخص بالغ افتراضي مصرفان جراحيان من نوع جاكسون–برات (JP)، يحمل أحدهما الرمز A والآخر B. يعرض الجدول جميع مرات تفريغ المصرفين المسجّلة في ذلك اليوم. ما الحجم الذي ستبلّغ عنه لكل مصرف عند تسليم المناوبة؟",
+  fields: [
+    {label: "Time emptied|وقت التفريغ", help: "Both drains were emptied at the same two times. Each entry belongs to a particular drain.|أُفرغ المصرفان في الموعدين نفسيهما. يخصّ كل قيد مصرفًا محددًا."},
+    {label: "Drain label|رمز المصرف", help: "Follow one label down the page to find all its measurements, even when another drain was emptied at the same time.|تتبّع الرمز نفسه عبر الصفوف لتجد كل قياسات ذلك المصرف، حتى عندما يُفرَغ مصرف آخر في الوقت نفسه."},
+    {label: "Volume emptied (mL)|حجم السائل عند التفريغ (مل)", help: "Each number is the volume collected at that emptying. Add the entries bearing the same drain label to find its recorded daily total.|كل رقم هو حجم السائل في مرة التفريغ تلك. اجمع القياسات التي تحمل رمز المصرف نفسه لتحصل على مجموعه المسجّل لذلك اليوم."},
+    {label: "Fluid colour|لون السائل", help: "Keep the observed colour with the time and drain label so the next nurse can follow each drain’s observations.|اربط اللون المشاهَد بوقت التفريغ ورمز المصرف، حتى يتمكن الممرّض الذي يتسلّم المناوبة من تتبّع ملاحظات كل مصرف."}
+  ],
+  rows: [
+    ["08:00", "A", "18", "Light pink|وردي فاتح"],
+    ["08:00", "B", "9", "Pale yellow|أصفر فاتح"],
+    ["20:00", "A", "12", "Light pink|وردي فاتح"],
+    ["20:00", "B", "6", "Pale yellow|أصفر فاتح"]
+  ],
+  read: "For A, add 18 and 12 to get 30 mL. For B, add 9 and 6 to get 15 mL. A concise handover is “Drain A: 30 mL, light pink at both emptyings. Drain B: 15 mL, pale yellow at both emptyings.”|للمصرف A، اجمع 18 و12 فتحصل على 30 مل. وللمصرف B، اجمع 9 و6 فتحصل على 15 مل. يمكن تسليم النتيجة بهذه الصيغة: «بلغ مجموع المصرف A ثلاثين مل، وكان السائل ورديًا فاتحًا في المرتين. وبلغ مجموع المصرف B خمسة عشر مل، وكان السائل أصفر فاتحًا في المرتين».",
+  pitfalls: "The evening row for A shows 12 mL from one emptying. Its daily total also includes the morning measurement. Reporting only a combined volume for both drains would hide each drain’s output.|يُظهر القيد المسائي للمصرف A مقدار 12 مل من تفريغ واحد. ويشمل مجموعه اليومي قياس الصباح أيضًا. إذا أبلغت عن رقم واحد للمصرفين معًا، فلن يعرف من يتسلّم المناوبة حجم السائل الذي خرج من كلٍّ منهما.",
+  refs: ["jpDrainMSK"],
+  related: ["chart-fluid"]
+});
