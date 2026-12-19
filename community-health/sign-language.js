@@ -16,7 +16,7 @@ const SignLanguageLessons = (() => {
   const numbers = [
     hand('one', 'numbers', '1', '1', ['وجّه ظهر يدك إلى زميلك وارفع السبابة وحدها. اطوِ بقية الأصابع.', 'Show your partner the back of your hand. Raise only the index finger and fold the others.']),
     hand('two', 'numbers', '2', '2', ['وجّه ظهر يدك إلى زميلك. ارفع السبابة والوسطى وباعد بينهما، واطوِ بقية الأصابع.', 'Show the back of your hand. Raise and spread your index and middle fingers. Fold the other fingers.']),
-    hand('three', 'numbers', '3', '3', ['وجّه ظهر يدك إلى زميلك. ارفع السبابة والوسطى والبنصر، واطوِ الخنصر والإبهام.', 'Show the back of your hand. Raise the index, middle and ring fingers. Fold the little finger and thumb.']),
+    hand('three', 'numbers', '3', '3', ['وجّه ظهر يدك إلى زميلك. ارفع السبابة والوسطى والبنصر، وباعِد بين الأصابع الثلاثة قليلًا، واطوِ الخنصر والإبهام.', 'Show the back of your hand. Raise and spread the index, middle and ring fingers slightly. Fold the little finger and thumb.']),
     hand('four', 'numbers', '4', '4', ['وجّه ظهر يدك إلى زميلك. ارفع أربعة أصابع وباعد بينها قليلًا، واترك الإبهام مطويًا.', 'Show the back of your hand. Raise and lightly spread four fingers. Keep the thumb tucked.']),
     hand('five', 'numbers', '5', '5', ['وجّه ظهر يدك إلى زميلك. افتح الأصابع الأربعة ومدّ الإبهام إلى الجانب.', 'Show the back of your hand. Open all four fingers and spread your thumb to the side.']),
     hand('seven', 'numbers', '7', '7', ['وجّه كفك إلى زميلك. ارفع السبابة والوسطى وباعد بينهما، واطوِ بقية الأصابع.', 'Show your palm. Raise and spread your index and middle fingers. Fold the other fingers.']),
@@ -77,6 +77,7 @@ const SignLanguageLessons = (() => {
     time: { choices: ['thursday', 'saturday'], answer: 'saturday' },
     colors: { choices: ['brown', 'grey'], answer: 'grey' },
   };
+  const threeThaComparison = { id: 'signKidsThreeTha', choices: ['letter-tha', 'three'], answer: 'three' };
   const alphabetComparisons = [
     { id: 'signKidsBaTaTha', textKey: 'baTaTha', choices: ['letter-ba', 'letter-tha', 'letter-ta'], answer: 'letter-tha' },
     { id: 'signKidsSinShin', textKey: 'sinShin', choices: ['letter-shin', 'letter-sin'], answer: 'letter-shin' },
@@ -129,6 +130,12 @@ const SignLanguageLessons = (() => {
           prompt: 'ترتفع السبابة والوسطى في الرسمين. أيّ رسم يمثّل 7؟',
           retry: 'جرّب الرسم الآخر. في إشارة 7 يرى زميلك راحة يدك.',
           correct: 'أحسنت! في إشارة 7 يرى زميلك راحة يدك، وفي إشارة 2 يرى ظهرها.',
+        },
+        threeTha: {
+          title: 'الرقم 3 أم الحرف ث؟',
+          prompt: 'في الرسمين ثلاثة أصابع مرفوعة. أيّ رسم يمثّل الرقم 3؟ ابحث عن الأظافر.',
+          retry: 'جرّب الرسم الآخر. عندما يرى صديقك الأظافر، فهو يرى ظهر يدك.',
+          correct: 'أحسنت! في الرقم 3 يرى صديقك ظهر اليد، والأصابع الثلاثة متباعدة قليلًا. في الحرف ث يرى راحة اليد، والأصابع الثلاثة متقاربة.',
         },
         greetings: {
           title: 'أين أم متى؟',
@@ -228,6 +235,12 @@ const SignLanguageLessons = (() => {
           prompt: 'The index and middle fingers are raised in both drawings. Which drawing shows 7?',
           retry: 'Try the other drawing. For 7, your partner sees your palm.',
           correct: 'Well done! For 7, your partner sees your palm. For 2, they see the back of your hand.',
+        },
+        threeTha: {
+          title: 'The number 3 or the letter Tha?',
+          prompt: 'Three fingers are raised in both drawings. Which drawing shows the number 3? Look for the fingernails.',
+          retry: 'Try the other drawing. If your friend sees your fingernails, they see the back of your hand.',
+          correct: 'Well done! For the number 3, your friend sees the back of your hand, with three fingers slightly apart. For the letter Tha (ث), they see your palm, with three fingers close together.',
         },
         greetings: {
           title: 'Where or when?',
@@ -634,6 +647,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'alphabet' ? alphabetComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
+      ${unit.id === 'numbers' ? contrast(threeThaComparison.choices, english, text.compare.threeTha, threeThaComparison.id) : ''}
       ${unit.id === 'numbers' ? `<details class="sign-kids-note"><summary>${text.tensPracticeTitle}</summary><p>${text.tensPractice}</p></details>
         <details class="sign-kids-note"><summary>${text.pairedTensTitle}</summary><p>${text.pairedTens}</p></details>
         <details class="sign-kids-note"><summary>${text.hundredsTitle}</summary><p>${text.hundredsPractice}</p></details>` : ''}
@@ -668,7 +682,8 @@ const SignLanguageLessons = (() => {
       : unit.id === 'game' ? SignKidsGame.markup(english, items, [
         ['letters', units[0].titles[language]], ['numbers', units[1].titles[language]], ...vocabulary.map(entry => [entry.id, entry.titles[language]]),
       ]) : simulation(english, text);
-    const references = unit.id === 'conversations' ? scenes.flatMap(scene => scene.choices.map(id => byId.get(id))) : (unit.items ?? []);
+    const references = unit.id === 'conversations' ? scenes.flatMap(scene => scene.choices.map(id => byId.get(id))) : [...(unit.items ?? [])];
+    if (unit.id === 'numbers') references.push(...threeThaComparison.choices.map(id => byId.get(id)));
     const pages = [...new Set(references.map(item => item.page).filter(Number.isInteger))].sort((a, b) => a - b);
     const totals = [letters.length, numberCards.length, wordCount];
     return `<div class="sign-kids">
@@ -717,6 +732,7 @@ const SignLanguageLessons = (() => {
       bindSpelling(main, english, text);
       alphabetComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     }
+    if (unit.id === 'numbers') bindContrast(main, threeThaComparison.answer, text.compare.threeTha, threeThaComparison.id);
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
 
