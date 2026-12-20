@@ -1,6 +1,13 @@
 # تمريض من أجل المجتمع
 
-Faculty of Nursing, Tobruk University — community health education prototype, release 0.21.0, updated 6 December 2026. The initiative has its own Google Form embedded in a contextual in-app dialog; the earlier portal-form handoff has been removed.
+Faculty of Nursing, Tobruk University — community health education prototype, release 0.22.0, updated 20 December 2026. The initiative has its own Google Form embedded in a contextual in-app dialog; the earlier portal-form handoff has been removed.
+
+## Release 0.22.0 — winter cold and hypothermia
+
+- Added one bilingual seasonal guide on recognizing hypothermia and warming a person safely while arranging urgent medical assessment. It distinguishes source publication dates (WHO 30 November 2026; CDC 25 August 2026; NHS page reviewed 22 May 2025) from the site source-check and modification date of 20 December 2026.
+- The guide covers babies, older adults, wet clothing and cold homes; warns against hot baths, hot-water bottles, rubbing limbs and alcohol; and connects safe heating to the existing carbon-monoxide guide.
+- The Tobruk emergency wording retains the established route to the emergency department at Tobruk Medical Center without adding an unverified phone number, ambulance promise or local service claim. The guide remains awaiting documented faculty review.
+- Source links for head lice and food allergy/anaphylaxis were rechecked. Their current household actions remain aligned, so no duplicate or cosmetic edit was made. The Journey with Our Hands content was left to its dedicated task; only its Arabic/English routes and offline integration were included in testing.
 
 ## Release 0.21.0 — contextualized polio surveillance update
 
@@ -53,7 +60,7 @@ Faculty of Nursing, Tobruk University — community health education prototype, 
 
 ## Public experience
 
-200 community education guides in Arabic and English. Each combines an explanation, relevant symptoms or observations, practical actions, prevention, general treatment information, avoid/seek-help advice, a real-life example, and authoritative references. The public content is plain-language community education with authoritative references. Actual contributors are credited only after participation and consent.
+201 community education guides in Arabic and English. Each combines an explanation, relevant symptoms or observations, practical actions, prevention, general treatment information, avoid/seek-help advice, a real-life example, and authoritative references. The public content is plain-language community education with authoritative references. Actual contributors are credited only after participation and consent.
 
 The home page introduces the students' community service and self-funded voluntary effort, with an AI-generated illustrative community scene (not real students/patients). Original lightweight SVG drawings illustrate each topic. Everyday audience paths, Arabic search, favorites, print/share, larger text and device Arabic speech are available. Speech requires an available Arabic voice; local/offline and remote voices depend on the device. It never silently substitutes an English voice. Navigation stops speech.
 

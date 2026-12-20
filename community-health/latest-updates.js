@@ -1,12 +1,39 @@
 /* Selected official developments; source publication dates are separate from the date checked.
    This is a dated educational snapshot, not a live feed or a Libyan vaccination schedule. */
 window.CommunityLatestUpdates = {
-  checked: '2026-12-06',
+  checked: '2026-12-20',
   title: 'مستجدات صحية مبسطة',
   titleEn: 'Health updates, simply explained',
   intro: 'ما الجديد فعلًا؟ مستجدات مختارة من المصادر الرسمية، مع توضيح ما تعنيه لك. تاريخ الخبر يختلف عن تاريخ تحققنا من المصدر؛ لا تعني التوصية العالمية توفر الخدمة محليًا أو تغيير جدول التطعيم الليبي.',
   introEn: 'What has actually changed? Selected developments from official sources, with their practical meaning. The publication date is separate from our source-check date. Global guidance does not establish local availability or replace Libya’s vaccination schedule.',
   items: [
+    {
+      id: 'winter-cold-health-2026',
+      topic: 'cold-weather-hypothermia',
+      relatedTopics: ['carbon-monoxide-home', 'home-accident-safety'],
+      category: 'environment',
+      title: 'الشتاء: الدفء الآمن والتعرّف المبكر إلى انخفاض حرارة الجسم',
+      titleEn: 'Winter: safe warmth and early recognition of hypothermia',
+      summary: 'نشرت منظمة الصحة العالمية في 30 نوفمبر 2026 نصيحة شتوية تجمع بين الوقاية من البرد والتدفئة الآمنة والتهوية ومنع الرطوبة والعفن، مع اهتمام خاص بالأطفال وكبار السن وذوي الأمراض المزمنة.',
+      summaryEn: 'On 30 November 2026, WHO published winter advice combining protection from cold with safe heating, ventilation, and prevention of damp and mould, with particular attention to children, older adults and people with chronic conditions.',
+      changes: [
+        'انخفاض حرارة الجسم قد يحدث داخل منزل بارد، وليس في الخارج فقط؛ الارتعاش المستمر أو التشوش أو الكلام المتثاقل أو النعاس الشديد علامات تستدعي التحرك سريعًا.',
+        'التدفئة الآمنة لا تعني إغلاق المنزل تمامًا: تجنب الفحم وفرن الطبخ والأجهزة غير المخصصة للتدفئة، وحافظ على تهوية مناسبة دون تبريد طويل للغرفة.',
+        'أثناء انتظار المساعدة: انقل المصاب برفق إلى مكان محمي، انزع الملابس المبتلة وغطه بطبقات جافة. لا تستخدم حمامًا ساخنًا أو قربة ساخنة ولا تفرك الأطراف.'
+      ],
+      changesEn: [
+        'Hypothermia can happen inside a cold home, not only outdoors. Persistent shivering, confusion, slurred speech or marked drowsiness require prompt action.',
+        'Safe heating does not mean sealing the home completely: avoid charcoal, cooking ovens and equipment not designed for heating, and maintain suitable ventilation without prolonged cooling.',
+        'While arranging help, move the person gently into shelter, remove wet clothing and cover them with dry layers. Do not use a hot bath or hot-water bottle, and do not rub the limbs.'
+      ],
+      action: 'تفقدوا الليلة الرضع وكبار السن ومن يعيش وحده، وجهزوا طبقات جافة ووسيلة تدفئة آمنة. عند الاشتباه بانخفاض حرارة الجسم اطلبوا تقييمًا طبيًا عاجلًا ورتبوا نقلًا آمنًا إلى الحوادث والطوارئ بمركز طبرق الطبي.',
+      actionEn: 'Check babies, older adults and people living alone tonight, and prepare dry layers and safe heating. If hypothermia is suspected, seek urgent medical assessment and arrange safe transport to the emergency department at Tobruk Medical Center.',
+      sourceDate: '2026-11-30',
+      checked: '2026-12-20',
+      sources: [
+        {title: 'WHO — حماية الصحة في الشتاء داخل المنزل وخارجه، 30 نوفمبر 2026', titleEn: 'WHO — Protecting health in winter indoors and outdoors, 30 November 2026', url: 'https://www.who.int/japan/news/detail/30-11-2026-how-to-safeguard-your-health-during-winter---indoors-and-outdoors'}
+      ]
+    },
     {
       id: 'polio-environment-libya-2026',
       topic: 'vaccines',
