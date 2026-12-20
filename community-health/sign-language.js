@@ -77,7 +77,10 @@ const SignLanguageLessons = (() => {
     time: { choices: ['thursday', 'saturday'], answer: 'saturday' },
     colors: { choices: ['brown', 'grey'], answer: 'grey' },
   };
-  const threeThaComparison = { id: 'signKidsThreeTha', choices: ['letter-tha', 'three'], answer: 'three' };
+  const numberComparisons = [
+    { id: 'signKidsThreeTha', textKey: 'threeTha', choices: ['letter-tha', 'three'], answer: 'three' },
+    { id: 'signKidsElevenTwelveEight', textKey: 'elevenTwelveEight', choices: ['eight', 'twelve', 'eleven'], answer: 'twelve' },
+  ];
   const alphabetComparisons = [
     { id: 'signKidsBaTaTha', textKey: 'baTaTha', choices: ['letter-ba', 'letter-tha', 'letter-ta'], answer: 'letter-tha' },
     { id: 'signKidsSinShin', textKey: 'sinShin', choices: ['letter-shin', 'letter-sin'], answer: 'letter-shin' },
@@ -136,6 +139,12 @@ const SignLanguageLessons = (() => {
           prompt: 'في الرسمين ثلاثة أصابع مرفوعة. أيّ رسم يمثّل الرقم 3؟ ابحث عن الأظافر.',
           retry: 'جرّب الرسم الآخر. عندما يرى صديقك الأظافر، فهو يرى ظهر يدك.',
           correct: 'أحسنت! في الرقم 3 يرى صديقك ظهر اليد، والأصابع الثلاثة متباعدة قليلًا. في الحرف ث يرى راحة اليد، والأصابع الثلاثة متقاربة.',
+        },
+        elevenTwelveEight: {
+          title: 'الأصابع والسهم في 8 و11 و12',
+          prompt: 'أيّ رسم يمثّل 12؟ لاحظ عدد الأصابع الممدودة وابحث عن السهم المقوّس.',
+          retry: 'ابحث عن إصبعين ممدودين إلى الأمام مع سهم يصعد في قوس نحوك.',
+          correct: 'أحسنت! في 12 تمتدّ السبّابة والوسطى إلى الأمام ثم ترتفع اليد مع السهم. في 11 تمتدّ السبّابة وحدها ويظهر السهم نفسه. في 8 يشير الإصبعان إلى أسفل.',
         },
         greetings: {
           title: 'أين أم متى؟',
@@ -241,6 +250,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Three fingers are raised in both drawings. Which drawing shows the number 3? Look for the fingernails.',
           retry: 'Try the other drawing. If your friend sees your fingernails, they see the back of your hand.',
           correct: 'Well done! For the number 3, your friend sees the back of your hand, with three fingers slightly apart. For the letter Tha (ث), they see your palm, with three fingers close together.',
+        },
+        elevenTwelveEight: {
+          title: 'Fingers and arrows in 8, 11 and 12',
+          prompt: 'Which drawing shows 12? Count the fingers held out and look for the curved arrow.',
+          retry: 'Look for two fingers pointing forwards and an arrow curving up towards you.',
+          correct: 'Well done! For 12, the index and middle fingers point forwards, then the hand moves up along the arrow. For 11, only the index finger points forwards and the same arrow is shown. For 8, both fingers point down.',
         },
         greetings: {
           title: 'Where or when?',
@@ -647,7 +662,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'alphabet' ? alphabetComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
-      ${unit.id === 'numbers' ? contrast(threeThaComparison.choices, english, text.compare.threeTha, threeThaComparison.id) : ''}
+      ${unit.id === 'numbers' ? numberComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'numbers' ? `<details class="sign-kids-note"><summary>${text.tensPracticeTitle}</summary><p>${text.tensPractice}</p></details>
         <details class="sign-kids-note"><summary>${text.pairedTensTitle}</summary><p>${text.pairedTens}</p></details>
         <details class="sign-kids-note"><summary>${text.hundredsTitle}</summary><p>${text.hundredsPractice}</p></details>` : ''}
@@ -683,7 +698,7 @@ const SignLanguageLessons = (() => {
         ['letters', units[0].titles[language]], ['numbers', units[1].titles[language]], ...vocabulary.map(entry => [entry.id, entry.titles[language]]),
       ]) : simulation(english, text);
     const references = unit.id === 'conversations' ? scenes.flatMap(scene => scene.choices.map(id => byId.get(id))) : [...(unit.items ?? [])];
-    if (unit.id === 'numbers') references.push(...threeThaComparison.choices.map(id => byId.get(id)));
+    if (unit.id === 'numbers') references.push(...numberComparisons.flatMap(({ choices }) => choices.map(id => byId.get(id))));
     const pages = [...new Set(references.map(item => item.page).filter(Number.isInteger))].sort((a, b) => a - b);
     const totals = [letters.length, numberCards.length, wordCount];
     return `<div class="sign-kids">
@@ -732,7 +747,7 @@ const SignLanguageLessons = (() => {
       bindSpelling(main, english, text);
       alphabetComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     }
-    if (unit.id === 'numbers') bindContrast(main, threeThaComparison.answer, text.compare.threeTha, threeThaComparison.id);
+    if (unit.id === 'numbers') numberComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
 

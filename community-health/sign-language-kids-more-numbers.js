@@ -105,7 +105,8 @@ const SignKidsMoreNumbers = (() => {
     return `${profile()}
       ${sleeve('M85 140q14-7 23 10l16 22 42-27 16 22-49 34q-15 10-27-1l-34-32q-7-14 13-28z')}
       <g transform="translate(192 144) rotate(64) scale(.96)">${spreadHand(value - 10 >= 5 ? 4 : value - 10, value === 15)}</g>
-      ${arrow('M237 119Q229 88 200 78', 'M197 77l20-3-8 17z')}`;
+      ${arrow('M237 119Q229 88 200 78', 'M197 77l20-3-8 17z')}
+      <path d="M188 85l5-15" stroke="${movement}" stroke-width="3.5" stroke-linecap="round"/>`;
   }
 
   function standingLeft() {
