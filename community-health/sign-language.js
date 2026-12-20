@@ -84,6 +84,7 @@ const SignLanguageLessons = (() => {
   const alphabetComparisons = [
     { id: 'signKidsBaTaTha', textKey: 'baTaTha', choices: ['letter-ba', 'letter-tha', 'letter-ta'], answer: 'letter-tha' },
     { id: 'signKidsSinShin', textKey: 'sinShin', choices: ['letter-shin', 'letter-sin'], answer: 'letter-shin' },
+    { id: 'signKidsSinKaf', textKey: 'sinKaf', choices: ['letter-sin', 'letter-kaf'], answer: 'letter-kaf' },
     { id: 'signKidsSadDad', textKey: 'sadDad', choices: ['letter-sad', 'letter-dad'], answer: 'letter-dad' },
     { id: 'signKidsLamMimYa', textKey: 'lamMimYa', choices: ['letter-mim', 'letter-lam', 'letter-ya'], answer: 'letter-ya' },
   ];
@@ -115,6 +116,12 @@ const SignLanguageLessons = (() => {
           prompt: 'ترتفع أربعة أصابع في الرسمين. أيّ رسم يمثّل حرف الشين؟',
           retry: 'انظر إلى الفراغات بين الأصابع. في الشين تتباعد الأصابع المرفوعة.',
           correct: 'أحسنت! تتباعد الأصابع الأربعة في الشين (ش) وتتقارب في السين (س).',
+        },
+        sinKaf: {
+          title: 'أين الإبهام؟ السين والكاف',
+          prompt: 'الأصابع الأربعة متقاربة في الرسمين. أيّ رسم يمثّل حرف الكاف (ك)؟',
+          retry: 'انظر إلى الإبهام. ابحث عنه مطويًّا فوق وسط راحة اليد.',
+          correct: 'أحسنت! في الكاف (ك) ينثني الإبهام فوق راحة اليد، وفي السين (س) يبقى بمحاذاة جانبها.',
         },
         sadDad: {
           title: 'تحدّي حرفَي الصاد والضاد',
@@ -226,6 +233,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Four fingers are raised in both drawings. Which drawing shows Shin?',
           retry: 'Look at the gaps between the fingers. For Shin, the raised fingers spread apart.',
           correct: 'Well done! The four raised fingers spread apart for Shin and stay close together for Sin.',
+        },
+        sinKaf: {
+          title: 'Where is the thumb? Sin and Kaf',
+          prompt: 'Four fingers are close together in both drawings. Which drawing shows Kaf?',
+          retry: 'Look for the thumb folded across the middle of the palm.',
+          correct: 'Well done! For Kaf, the thumb folds across the palm. For Sin, the thumb stays along the side of the hand.',
         },
         sadDad: {
           title: 'The Sad and Dad challenge',
