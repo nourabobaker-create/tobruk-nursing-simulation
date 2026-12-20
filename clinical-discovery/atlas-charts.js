@@ -167,5 +167,5 @@ window.ATLAS_CHARTS.push({
   read: "For A, add 18 and 12 to get 30 mL. For B, add 9 and 6 to get 15 mL. A concise handover is “Drain A: 30 mL, light pink at both emptyings. Drain B: 15 mL, pale yellow at both emptyings.”|للمصرف A، اجمع 18 و12 فتحصل على 30 مل. وللمصرف B، اجمع 9 و6 فتحصل على 15 مل. يمكن تسليم النتيجة بهذه الصيغة: «بلغ مجموع المصرف A ثلاثين مل، وكان السائل ورديًا فاتحًا في المرتين. وبلغ مجموع المصرف B خمسة عشر مل، وكان السائل أصفر فاتحًا في المرتين».",
   pitfalls: "The evening row for A shows 12 mL from one emptying. Its daily total also includes the morning measurement. Reporting only a combined volume for both drains would hide each drain’s output.|يُظهر القيد المسائي للمصرف A مقدار 12 مل من تفريغ واحد. ويشمل مجموعه اليومي قياس الصباح أيضًا. إذا أبلغت عن رقم واحد للمصرفين معًا، فلن يعرف من يتسلّم المناوبة حجم السائل الذي خرج من كلٍّ منهما.",
   refs: ["jpDrainMSK"],
-  related: ["chart-fluid"]
+  related: ["jp-bulb-drain", "chart-fluid"]
 });

@@ -135,3 +135,12 @@ add(
   'Handgrip · shaft · rubber tip (ferrule). Inspect the tip where it touches the floor. Also look along the shaft for cracks or splits.|مقبض اليد · عمود العصا · الطرف المطاطي (ferrule). تفحّص سطح الطرف الملامس للأرض، ثم افحص عمود العصا بحثًا عن شقوق أو تصدّعات.',
   ['walkingStickWWL'], {checked: '16 Dec 2026|16 ديسمبر 2026', related: ['walking-frame']}
 );
+
+add(
+  'jp-bulb-drain', 'devices', 'Jackson-Pratt bulb drain|مصرف جاكسون–برات الجراحي', 'jp-bulb-drain',
+  'Trace the flexible tube (1) to the soft collection bulb (2). The stopper (3) closes a separate opening on the bulb. Which part holds the fluid that appears in the drain record?|تتبّع الأنبوب المرن (1) حتى تصل إلى خزان التجميع اللّيّن (2). تُغلق السدادة (3) فتحةً أخرى في الخزان. أيّ جزء يجمع السائل الذي يظهر حجمه في سجل المصرف؟',
+  'A Jackson-Pratt (JP) drain carries fluid from a surgical site through the tube into the bulb. The bulb is the collection chamber. When it is compressed and the stopper is in place, it provides gentle suction.|ينتقل السائل من موضع الجراحة عبر أنبوب مصرف جاكسون–برات (JP) إلى الخزان. والخزان هو حجرة تجميع السائل. وعندما يكون مضغوطًا وتكون السدادة في مكانها، يتولّد شفط لطيف.',
+  'In a skills lab you see two bulbs, labelled A and B. The record says “B, 6 mL”. Trace the tube of the bulb labelled B and identify its collection chamber. The entry belongs to that drain alone. Open the linked record to see how each bulb’s readings are handed over.|في معمل المهارات خزانان يحملان الرمزين A وB. في السجل قيد «B، 6 مل». تتبّع أنبوب الخزان ذي الرمز B وحدّد حجرة التجميع فيه. يخصّ هذا القياس المصرف B وحده. افتح السجل المرتبط بالبطاقة لترى كيف تُبلَّغ قراءات كل مصرف عند تسليم المناوبة.',
+  '1 · Flexible drainage tube. 2 · Compressible collection bulb. 3 · Stopper on the emptying port.|1 · أنبوب التصريف المرن. 2 · خزان تجميع قابل للضغط. 3 · سدادة فتحة التفريغ.',
+  ['jpDrainMSK'], {checked: '20 Dec 2026|20 ديسمبر 2026', related: ['chart-surgical-drain-output']}
+);
