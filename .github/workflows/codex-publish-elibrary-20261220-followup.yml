@@ -1,0 +1,51 @@
+name: Publish nursing library follow-up
+on:
+  push:
+    branches: [main]
+    paths: ['.codex-upload-elibrary-20261220-followup/**']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Validate and apply the resource update
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = '56dc24d5a0ad4ee99c7ca9f384b8aea340535498'
+          cat .codex-upload-elibrary-20261220-followup/part-* | base64 --decode > "$RUNNER_TEMP/additions.patch.gz"
+          printf '%s  %s\n' '4eb330827b07f67edc3689d1544a0cf99f561380b26dba915d000e51bb57174e' "$RUNNER_TEMP/additions.patch.gz" | sha256sum --check
+          gzip -dc "$RUNNER_TEMP/additions.patch.gz" > "$RUNNER_TEMP/additions.patch"
+          git apply --check --whitespace=nowarn --include='e-library-v3/**' "$RUNNER_TEMP/additions.patch"
+          git apply --whitespace=nowarn --include='e-library-v3/**' "$RUNNER_TEMP/additions.patch"
+          node --check e-library-v3/data/resources-56.js
+          python3 - <<'PYTHON'
+          import csv, json
+          from pathlib import Path
+          root = Path('e-library-v3/data')
+          def rows(name):
+              with (root / name).open(encoding='utf-8-sig', newline='') as f:
+                  return list(csv.DictReader(f))
+          catalog = rows('catalog.csv')
+          papers = rows('research-papers.csv')
+          log = json.loads((root / 'research-log-20261220-followup.json').read_text())
+          assert len(catalog) == len({r['id'] for r in catalog}) == len({r['url'] for r in catalog}) == 4319
+          assert len(papers) == len({r['id'] for r in papers}) == 478
+          assert len(log['selected_resources']) == 9
+          assert all(None not in row for row in catalog + papers)
+          assert {r['id'] for r in log['selected_resources']} <= {r['id'] for r in catalog}
+          PYTHON
+      - name: Publish the verified files
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rm -r -- .codex-upload-elibrary-20261220-followup '.github/workflows/codex-publish-elibrary-20261220-followup.yml'
+          git add -- e-library-v3
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add nine verified nursing library references'
+          git push origin HEAD:main
