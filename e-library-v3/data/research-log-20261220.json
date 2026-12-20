@@ -6,31 +6,31 @@
     "base": "5c2e937fd042d66cff378c6cbbaa5732d4592181"
   },
   "summary": {
-    "screened_track_records": 160,
-    "screened_unique": 158,
+    "screened_track_records": 162,
+    "screened_unique": 160,
     "cross_track_duplicates": 2,
-    "full_text_opened": 93,
+    "full_text_opened": 94,
     "qualified_unique": 58,
     "published": 40,
     "qualified_deferred": 18,
     "duplicates": 50,
     "excluded": 20,
-    "deferred_needs_more_verification": 30,
+    "deferred_needs_more_verification": 32,
     "published_by_type": {
       "tool": 4,
-      "book": 10,
+      "book": 9,
       "guide": 20,
-      "paper": 6
+      "paper": 7
     },
     "published_by_language": {
-      "en": 26,
-      "ar": 14
+      "en": 25,
+      "ar": 15
     },
     "catalog_total": 4310,
-    "research_papers": 474,
-    "open_research_papers": 423,
-    "arabic_total": 1514,
-    "mapped_courses": 26,
+    "research_papers": 475,
+    "open_research_papers": 424,
+    "arabic_total": 1515,
+    "mapped_courses": 25,
     "mapped_course_ids": [
       "CRS-003",
       "CRS-006",
@@ -47,7 +47,6 @@
       "CRS-028",
       "CRS-029",
       "CRS-030",
-      "CRS-031",
       "CRS-033",
       "CRS-037",
       "CRS-040",
@@ -63,21 +62,21 @@
     "seven_day_published_total": 280,
     "seven_day_published_by_type": {
       "guide": 138,
-      "book": 52,
-      "paper": 46,
+      "book": 51,
+      "paper": 47,
       "tool": 39,
       "article": 2,
       "course": 3
     },
     "seven_day_published_by_language": {
-      "en": 189,
-      "ar": 87,
+      "en": 188,
+      "ar": 88,
       "multi": 4
     },
     "seven_day_link_or_edition_updates": 0,
     "published_url_check": {
-      "HTTPS PDF": 43,
-      "HTTPS HTML": 10,
+      "HTTPS PDF": 44,
+      "HTTPS HTML": 8,
       "web PDF": 13,
       "web page": 4
     }
@@ -421,7 +420,7 @@
     }
   ],
   "report_ar": {
-    "الحصيلة": "فُرز 158 مرشحًا وفُتح متن 93 منها. تأهل 58 مصدرًا واختير 40 للدفعة. أدوات تعليمية (4)، كتب كاملة (10)، أدلة ومراجع (20)، أبحاث بنص كامل (6). منها 14 بالعربية و0 متعددة اللغات. تكرر 50، واستُبعد 20، وأُجل 30 للتحقق و18 مؤهلًا. تدعم الإضافات موضوعات في 26 مقررًا. المجموع 4310 مدخلًا. حصيلة 14–20 ديسمبر 280 إضافة بعد تأكيد النشر.",
+    "الحصيلة": "فُرز 160 مرشحًا وفُتح متن 94 منها. تأهل 58 مصدرًا واختير 40 للدفعة. أدوات تعليمية (4)، كتب كاملة (9)، أدلة ومراجع (20)، أبحاث بنص كامل (7). منها 15 بالعربية و0 متعددة اللغات. تكرر 50، واستُبعد 20، وأُجل 32 للتحقق و18 مؤهلًا. تدعم الإضافات موضوعات في 25 مقررًا. المجموع 4310 مدخلًا. حصيلة 14–20 ديسمبر 280 إضافة بعد تأكيد النشر.",
     "المقررات": [
       "التشريح ووظائف الأعضاء 1",
       "الكيمياء الحيوية",
@@ -438,7 +437,6 @@
       "أخلاقيات وتشريعات التمريض",
       "تمريض البالغين 1",
       "تمريض الأطفال",
-      "مقدمة في الحاسوب ومعلوماتية التمريض",
       "مصطلحات طبية 1",
       "تمريض البالغين 2",
       "تمريض الأورام والطوارئ والكوارث",
@@ -452,9 +450,10 @@
     ],
     "تحديثات الطبعات والروابط": 0,
     "موضع العناوين": "source-report.html#search-20261220",
-    "مقارنة بالهدف": "40 من هدف 25–40، وعدد الكتب الكاملة 10، وتفاصيل الأدلة الموسعة في قائمة العناوين.",
+    "مقارنة بالهدف": "40 من هدف 25–40، وعدد الكتب الكاملة 9، وتفاصيل الأدلة الموسعة في قائمة العناوين.",
     "أسباب التأجيل والاستبعاد": "منها تطابق عمل أو صيغة مع مدخل موجود، أو ملخص دون متن، أو إتاحة متقطعة، أو بيانات بحثية تحتاج إلى استكمال.",
     "حدود التحقق": "يسجّل كل رابط بحسب طريقة التحقق. يميز السجل المصادر التي أمكن فتحها في عارض الويب عن الملفات التي ثبت تنزيلها مباشرة. بقي كتيب صحة الأم والطفل الليبي مؤجلًا، إذ أحالت الجهة الرسمية إلى إعلان التجربة ولم تُتح متن الكتيب.",
+    "مراجعة الدفعة": "جرى استبدال مرشح تحليلات البيانات عند انقطاع إتاحة النص في اختبار الإعادة. تضم الحصيلة النهائية بحث بنغازي بدل ذلك المرشح.",
     "حالة النشر": "بانتظار مطابقة النسخة العامة",
     "الجولة التالية": [
       "استكمال المؤهل المتبقي وإعادة التحقق من المرشحين ذوي الإتاحة المتقطعة.",
@@ -2819,8 +2818,8 @@
     },
     {
       "id": "shettian-transforming-healthcare-through-data-2026",
-      "status": "qualified",
-      "full_text_opened": true,
+      "status": "deferred",
+      "full_text_opened": false,
       "title": "Transforming Healthcare Through Data: A Comprehensive Guide to Analytics for Executives and Professionals",
       "title_ar": "تحويل الرعاية الصحية باستخدام البيانات: دليل للتحليل",
       "url": "https://pressbooks.pub/healthcaredataanalytics/",
@@ -2849,15 +2848,75 @@
       "summary_en": "Complete introductory book on healthcare analytics, electronic health records, data governance, and management applications.",
       "partial_ar": "مرجع مساند لمعلوماتية التمريض واستخدام المؤشرات في الإدارة. الأمثلة موجهة لمؤسسات الرعاية عمومًا.",
       "evidence": "فُتح فهرس الكتاب وفصل السجلات الإلكترونية. أثبتت صفحة الناشر تاريخ 8 سبتمبر 2026 والطبعة الأولى وبيان حقوق CC0. مرشح مؤجل من 19 ديسمبر.",
-      "reason": "مصدر مستقل متاح كاملًا ويدعم موضوعات محددة في المقرر.",
-      "next": "",
+      "reason": "فُتح الفهرس وصفحة المؤلف؛ تعذر في إعادة الفحص الوصول إلى الفصول من الوجهة الأصلية.",
+      "next": "اختبار إتاحة فصل وملف كامل عبر الناشر أو مستودع مؤسسي رسمي.",
       "design": "",
       "retraction_check": "",
       "track": "d",
       "tracks": [
         "d"
       ],
+      "published_in_batch": false
+    },
+    {
+      "id": "aloraiby-maziq-benghazi-medical-error-attitudes-ar-2026",
+      "status": "qualified",
+      "full_text_opened": true,
+      "title": "اتجاهات المرضى ومرافقيهم نحو الأخطاء الطبية في مصحة بن سينا -مدينة بنغازي (دراسة مقطعية وصفية)",
+      "title_ar": "اتجاهات المرضى ومرافقيهم نحو الأخطاء الطبية في مصحة بن سينا ببنغازي",
+      "url": "https://journal.qiu.edu.ly/index.php/Files/en/article/download/80/73/140",
+      "evidence_url": "https://journal.qiu.edu.ly/index.php/Files/en/article/download/80/73/140",
+      "download_url": "https://journal.qiu.edu.ly/index.php/Files/en/article/download/80/73/140",
+      "web_ref": "turn301014000view0",
+      "publisher": "مجلة قورينا العلمية · جامعة قورينا الدولية",
+      "authors": "رمضان العريبي؛ سامية مازق",
+      "year": 2026,
+      "edition": "",
+      "license": "CC BY 4.0",
+      "isbn": "",
+      "doi": "",
+      "language": "ar",
+      "type": "paper",
+      "courses": [
+        "CRS-028",
+        "CRS-043",
+        "CRS-045"
+      ],
+      "subjects": [
+        "سلامة المريض",
+        "تصورات المرضى عن الأخطاء",
+        "التبليغ عن الأخطاء",
+        "الدراسة المقطعية"
+      ],
+      "summary_ar": "دراسة استبيانية عربية في بنغازي عن تصورات المرضى ومرافقيهم تجاه الأخطاء الطبية وأنماط الإبلاغ وردود الفعل.",
+      "summary_en": "Arabic cross-sectional survey on medical-error perceptions and reporting among patients and companions attending one Benghazi clinic.",
+      "partial_ar": "تفيد في مناقشة قبول الإبلاغ والتواصل مع المرضى، ونقد الدراسة المقطعية أحادية الموقع. تصف الاستجابات ولا تقيس وقوع الأخطاء سريريًا.",
+      "evidence": "فُتح ملف المجلة العربي الكامل من ست صفحات، وتحققت بيانات العينة كما أبلغ عنها المؤلفان (1000 مشارك) وأداة الاستبيان والتحليل وسياسة المجلة والعدد الخاص. تحقق وصول PDF المباشر.",
+      "reason": "مصدر مستقل متاح كاملًا ويدعم موضوعات محددة في المقرر.",
+      "next": "",
+      "design": "دراسة مقطعية وصفية بالاستبيان",
+      "retraction_check": "راجعت الصفحة الأصلية ونتائج البحث بالعنوان والمعرف عن أي سحب أو تصحيح. لم تظهر ملاحظة سحب أو تصحيح في 20 ديسمبر 2026.",
+      "track": "d",
+      "tracks": [
+        "d"
+      ],
       "published_in_batch": true
+    },
+    {
+      "title": "Assessment The Prevalence of Medical Errors and Their related factors in Governmental Hospitals in Benghazi-Libya",
+      "url": "https://journal.qiu.edu.ly/index.php/Files/en/article/view/63",
+      "status": "deferred",
+      "reason": "فحص متن المقالة؛ يحتاج توضيح طريقة اختيار فئات العاملين وتعريف مقياس التكرار قبل اعتماده لتدريس تقدير الانتشار.",
+      "full_text_opened": true,
+      "id": "",
+      "courses": [],
+      "next": "مراجعة الإتاحة الأصلية وتطابق العمل واستكمال البيانات قبل الاعتماد.",
+      "track": "d",
+      "tracks": [
+        "d"
+      ],
+      "language": null,
+      "published_in_batch": false
     },
     {
       "title": "Occupational violence against nursing staff in the surgical wards of Murzuq locality hospitals, Libya (2024)",
@@ -6414,17 +6473,18 @@
       "source_collection": "daily_search_20261220_d"
     },
     {
-      "id": "shettian-transforming-healthcare-through-data-2026",
-      "title_ar": "تحويل الرعاية الصحية باستخدام البيانات: دليل للتحليل",
-      "title_original": "Transforming Healthcare Through Data: A Comprehensive Guide to Analytics for Executives and Professionals",
-      "url": "https://pressbooks.pub/healthcaredataanalytics/",
-      "provider": "PALS Global · Pressbooks",
-      "language": "en",
-      "type": "book",
+      "id": "aloraiby-maziq-benghazi-medical-error-attitudes-ar-2026",
+      "title_ar": "اتجاهات المرضى ومرافقيهم نحو الأخطاء الطبية في مصحة بن سينا ببنغازي",
+      "title_original": "اتجاهات المرضى ومرافقيهم نحو الأخطاء الطبية في مصحة بن سينا -مدينة بنغازي (دراسة مقطعية وصفية)",
+      "url": "https://journal.qiu.edu.ly/index.php/Files/en/article/download/80/73/140",
+      "provider": "مجلة قورينا العلمية · جامعة قورينا الدولية",
+      "language": "ar",
+      "type": "paper",
       "topics": [
-        "السجلات الصحية الإلكترونية",
-        "مؤشرات الأداء الصحي",
-        "جودة البيانات"
+        "سلامة المريض",
+        "تصورات المرضى عن الأخطاء",
+        "التبليغ عن الأخطاء",
+        "الدراسة المقطعية"
       ],
       "level": "all",
       "access": "free",
@@ -6432,28 +6492,29 @@
       "certificate_ar": "",
       "verified_at": "2026-12-20",
       "verification": "full_text_checked",
-      "evidence_url": "https://pressbooks.pub/healthcaredataanalytics/chapter/charting-the-future-the-power-and-promise-of-electronic-health-records-ehrs/",
+      "evidence_url": "https://journal.qiu.edu.ly/index.php/Files/en/article/download/80/73/140",
       "course_ids": [
-        "CRS-031",
+        "CRS-028",
+        "CRS-043",
         "CRS-045"
       ],
       "year": 2026,
-      "study_type_ar": "",
+      "study_type_ar": "دراسة مقطعية وصفية بالاستبيان",
       "doi": "",
-      "license": "CC0 1.0 للأجزاء الأصلية؛ حقوق مواد الأطراف الثالثة مستقلة.",
+      "license": "CC BY 4.0",
       "reviewed_module_ids": [],
       "coverage_reviewed_at": "2026-12-20",
-      "coverage_note_ar": "مرجع مساند لمعلوماتية التمريض واستخدام المؤشرات في الإدارة. الأمثلة موجهة لمؤسسات الرعاية عمومًا.",
-      "description_ar": "كتاب كامل يستعرض التقنيات الأساسية لإدارة البيانات الصحية وتحليلها وتطبيقها في الإدارة الصحية والسجلات الإلكترونية.",
-      "description_en": "Complete introductory book on healthcare analytics, electronic health records, data governance, and management applications.",
-      "authors": "Kruparaj Madhupal Shettian",
-      "edition": "الطبعة الأولى",
-      "isbn": "979-8-9979344-0-8",
-      "download_url": "",
+      "coverage_note_ar": "تفيد في مناقشة قبول الإبلاغ والتواصل مع المرضى، ونقد الدراسة المقطعية أحادية الموقع. تصف الاستجابات ولا تقيس وقوع الأخطاء سريريًا.",
+      "description_ar": "دراسة استبيانية عربية في بنغازي عن تصورات المرضى ومرافقيهم تجاه الأخطاء الطبية وأنماط الإبلاغ وردود الفعل.",
+      "description_en": "Arabic cross-sectional survey on medical-error perceptions and reporting among patients and companions attending one Benghazi clinic.",
+      "authors": "رمضان العريبي؛ سامية مازق",
+      "edition": "",
+      "isbn": "",
+      "download_url": "https://journal.qiu.edu.ly/index.php/Files/en/article/download/80/73/140",
       "alternate_urls": [],
       "edition_note_ar": "",
       "coverage_note_en": "",
-      "review_note_ar": "فُتح فهرس الكتاب وفصل السجلات الإلكترونية. أثبتت صفحة الناشر تاريخ 8 سبتمبر 2026 والطبعة الأولى وبيان حقوق CC0. مرشح مؤجل من 19 ديسمبر.",
+      "review_note_ar": "فُتح ملف المجلة العربي الكامل من ست صفحات، وتحققت بيانات العينة كما أبلغ عنها المؤلفان (1000 مشارك) وأداة الاستبيان والتحليل وسياسة المجلة والعدد الخاص. تحقق وصول PDF المباشر. راجعت الصفحة الأصلية ونتائج البحث بالعنوان والمعرف عن أي سحب أو تصحيح. لم تظهر ملاحظة سحب أو تصحيح في 20 ديسمبر 2026.",
       "source_collection": "daily_search_20261220_d"
     },
     {
@@ -7112,485 +7173,11 @@
     }
   ],
   "link_results": {
-    "https://www.neletn.nhs.uk/_files/ugd/830212_671b1ce3bcec485fa72d21736f5fcb1b.pdf#page=40": {
+    "https://b.aun.edu.eg/nursing/sites/default/files/TrainingGuide_Compress_2_0.pdf": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 206,
-      "final_url": "https://www.neletn.nhs.uk/_files/ugd/830212_671b1ce3bcec485fa72d21736f5fcb1b.pdf"
-    },
-    "https://applications.emro.who.int/dsaf/EMROPUB_2016_ar_18965.pdf#page=7": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://applications.emro.who.int/dsaf/EMROPUB_2016_ar_18965.pdf"
-    },
-    "https://pressbooks.bccampus.ca/jibcresearchmethods/open/download?type=pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://pressbooks.bccampus.ca/jibcresearchmethods/open/download?type=pdf"
-    },
-    "https://dergipark.org.tr/en/download/article-file/2554651": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://dergipark.org.tr/en/download/article-file/2554651"
-    },
-    "https://cjos.histr.edu.ly/index.php/journal/en/article/view/1096": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://cjos.histr.edu.ly/index.php/journal/en/article/view/1096"
-    },
-    "https://pressbooks.pub/healthcaredataanalytics/": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://pressbooks.pub/healthcaredataanalytics/"
-    },
-    "https://www.heti.nsw.gov.au/__data/assets/pdf_file/0007/897388/HETI-Nursing-Midwifery-Superguide.pdf#page=86": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.heti.nsw.gov.au/__data/assets/pdf_file/0007/897388/HETI-Nursing-Midwifery-Superguide.pdf"
-    },
-    "https://journals.khalijlibya.edu.ly/index.php/ojs/article/download/20/19/28": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://journals.khalijlibya.edu.ly/index.php/ojs/article/download/20/19/28"
-    },
-    "https://www.mhlw.go.jp/content/12000000/001471475.pdf#page=37": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://www.mhlw.go.jp/content/12000000/001471475.pdf"
-    },
-    "https://faculty.ksu.edu.sa/sites/default/files/unit_10.docxlifting_position_2c_bed_making_0.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://faculty.ksu.edu.sa/sites/default/files/unit_10.docxlifting_position_2c_bed_making_0.pdf"
-    },
-    "https://ecampusontario.pressbooks.pub/biol2010/open/download?type=pdf#page=46": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn404663465view0",
-      "direct_get_status": "000"
-    },
-    "https://journals.khalijlibya.edu.ly/index.php/ojs/article/download/20/19/28#page=1": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://journals.khalijlibya.edu.ly/index.php/ojs/article/download/20/19/28"
-    },
-    "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/mental-health/nursing-observation-through-engagement-in-psychiatric-inpatient-care": {
-      "ok": true,
-      "via": "web page",
-      "evidence": "turn883617351view0",
-      "direct_get_status": "000"
-    },
-    "https://static.nsta.org/case_study_docs/case_studies/lactase_persistence.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://static.nsta.org/case_study_docs/case_studies/lactase_persistence.pdf"
-    },
-    "https://mdpi-res.com/d_attachment/nursrep/nursrep-15-00236/article_deploy/nursrep-15-00236.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://mdpi-res.com/d_attachment/nursrep/nursrep-15-00236/article_deploy/nursrep-15-00236.pdf"
-    },
-    "https://nursingandmidwiferycareersni.hscni.net/wp-content/uploads/2025/11/Career-Pathway-for-Critical-Care-Nursing-FINAL.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://nursingandmidwiferycareersni.hscni.net/wp-content/uploads/2025/11/Career-Pathway-for-Critical-Care-Nursing-FINAL.pdf"
-    },
-    "https://pressbooks.pub/healthcaredataanalytics/chapter/charting-the-future-the-power-and-promise-of-electronic-health-records-ehrs/": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://pressbooks.pub/healthcaredataanalytics/chapter/charting-the-future-the-power-and-promise-of-electronic-health-records-ehrs/"
-    },
-    "https://archives.univ-biskra.dz/bitstream/123456789/33001/1/%D8%A8%D9%86_%D8%B4%D8%B9%D9%8A%D8%A8_%D8%A7%D8%AD%D9%85%D8%AF.pdf#page=3": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://archives.univ-biskra.dz/bitstream/123456789/33001/1/%D8%A8%D9%86_%D8%B4%D8%B9%D9%8A%D8%A8_%D8%A7%D8%AD%D9%85%D8%AF.pdf"
-    },
-    "https://ecampusontario.pressbooks.pub/biol2010/open/download?type=pdf": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn404663465view0",
-      "direct_get_status": "000"
-    },
-    "https://iris.who.int/server/api/core/bitstreams/9643b3be-f072-4925-b83c-dff2177327e8/content": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://iris.who.int/server/api/core/bitstreams/9643b3be-f072-4925-b83c-dff2177327e8/content"
-    },
-    "https://www.heti.nsw.gov.au/resources-and-links/resource-library/the-superguide-a-supervison-continuum-for-nurses-and-midwives": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://www.heti.nsw.gov.au/resources-and-links/resource-library/the-superguide-a-supervison-continuum-for-nurses-and-midwives"
-    },
-    "https://pressbooks.pub/pcnp/": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://pressbooks.pub/pcnp/"
-    },
-    "https://admin.publichealth.lacounty.gov/phn/docs/Core%20Competencies/Core%20Competency%20Assessments%20for%20DPH%20Nursing%20Workforce%20Self%20Study%20Guide-FINAL_12-01-22.pdf#page=22": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://admin.publichealth.lacounty.gov/phn/docs/Core%20Competencies/Core%20Competency%20Assessments%20for%20DPH%20Nursing%20Workforce%20Self%20Study%20Guide-FINAL_12-01-22.pdf"
-    },
-    "https://www.moh.gov.sa/en/ministry/mediacenter/publications/pages/clinical-guideline-for-gerontological-nursing-care.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.moh.gov.sa/en/ministry/mediacenter/publications/pages/clinical-guideline-for-gerontological-nursing-care.pdf"
-    },
-    "https://www.nsta.org/ncss-case-study/i-scream-ice-cream": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 206,
-      "final_url": "https://www.nsta.org/ncss-case-study/i-scream-ice-cream"
-    },
-    "https://www.unicef.org/namibia/media/846/file/Guidelines%20for%20management%20of%20neonates.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.unicef.org/namibia/media/846/file/Guidelines%20for%20management%20of%20neonates.pdf"
-    },
-    "https://applications.emro.who.int/dsaf/EMROPUB_2016_ar_18965.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://applications.emro.who.int/dsaf/EMROPUB_2016_ar_18965.pdf"
-    },
-    "https://www.unicef.org/media/69776/file/Transforming-care-for-every-small-and-sick-newborn-2020.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.unicef.org/media/69776/file/Transforming-care-for-every-small-and-sick-newborn-2020.pdf"
-    },
-    "https://link.springer.com/content/pdf/10.1007/978-3-031-81931-5.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-81931-5.pdf?error=cookies_not_supported&code=51e33fcc-85d6-40cf-85e4-38f18e140cf1"
-    },
-    "https://www.mohp.gov.eg/UserFiles/LibraryFiles/58805.pdf?csrt=1604286107870435272": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn899451718view0",
-      "direct_get_status": "000"
-    },
-    "https://link.springer.com/article/10.1007/s00431-026-06790-0": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://link.springer.com/article/10.1007/s00431-026-06790-0?error=cookies_not_supported&code=c7245d6f-53ba-4859-8069-4cadca3ae501"
-    },
-    "https://www.eeaa.gov.eg/Uploads/Reports/Files/20230801173522375.pdf": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn475731790view0",
-      "direct_get_status": "200"
-    },
-    "https://worldburn.org/_userfiles/pages/files/Documents/isbi_burn_center_assessment_program_recommendations_final_feb_2026.pdf#page=4": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://worldburn.org/_userfiles/pages/files/Documents/isbi_burn_center_assessment_program_recommendations_final_feb_2026.pdf"
-    },
-    "https://onlinelibrary.wiley.com/doi/epdf/10.1111/1346-8138.70357": {
-      "ok": false,
-      "status": "000",
-      "final_url": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/1346-8138.70357",
-      "error": "curl: (28) Connection timed out after 5003 milliseconds"
-    },
-    "https://www.moh.gov.sa/Ministry/Rules/Documents/GCC-Unified-System-for-medical-Waste-Management.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.moh.gov.sa/Ministry/Rules/Documents/GCC-Unified-System-for-medical-Waste-Management.pdf"
-    },
-    "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/162344/ACI-Burn-model-of-care.pdf#page=13": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/162344/ACI-Burn-model-of-care.pdf"
-    },
-    "https://www.ilo.org/ar/media/420251/download": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.ilo.org/ar/media/420251/download"
-    },
-    "https://www.unicef.org/namibia/media/846/file/Guidelines%20for%20management%20of%20neonates.pdf#page=7": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.unicef.org/namibia/media/846/file/Guidelines%20for%20management%20of%20neonates.pdf"
-    },
-    "https://www.mansnu.edu.eg/images/MNU/Files/mnu---manual-of-laboratories--faculty-of-nursing.pdf#page=8": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn440947283view0",
-      "direct_get_status": "503"
-    },
-    "https://admin.publichealth.lacounty.gov/phn/docs/Core%20Competencies/Core%20Competency%20Assessments%20for%20DPH%20Nursing%20Workforce%20Self%20Study%20Guide-FINAL_12-01-22.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://admin.publichealth.lacounty.gov/phn/docs/Core%20Competencies/Core%20Competency%20Assessments%20for%20DPH%20Nursing%20Workforce%20Self%20Study%20Guide-FINAL_12-01-22.pdf"
-    },
-    "https://pure.qub.ac.uk/files/644521961/asdf.pdf#page=2": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn308785189view0",
-      "direct_get_status": "000"
-    },
-    "https://link.springer.com/content/pdf/10.1186/s12912-025-03955-4.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://link.springer.com/content/pdf/10.1186/s12912-025-03955-4.pdf?error=cookies_not_supported&code=8a766fc4-54bc-4883-8fd0-5639abcf3d70"
-    },
-    "https://www.khcc.jo/uploads/2022/03/childhood-liver-cancer.pdf#page=13": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://www.khcc.jo/uploads/2022/03/childhood-liver-cancer.pdf"
-    },
-    "https://link.springer.com/chapter/10.1007/978-3-031-81931-5_1": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-031-81931-5_1?error=cookies_not_supported&code=99fe2f3d-7b4c-448d-b7b2-cc6a8a675039"
-    },
-    "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/cpd/overseas-aptitude-test/reading-list/sample-sepsis-inews.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/cpd/overseas-aptitude-test/reading-list/sample-sepsis-inews.pdf"
-    },
-    "https://www.neletn.nhs.uk/_files/ugd/830212_671b1ce3bcec485fa72d21736f5fcb1b.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.neletn.nhs.uk/_files/ugd/830212_671b1ce3bcec485fa72d21736f5fcb1b.pdf"
-    },
-    "https://archives.univ-biskra.dz/bitstream/123456789/33001/1/%D8%A8%D9%86_%D8%B4%D8%B9%D9%8A%D8%A8_%D8%A7%D8%AD%D9%85%D8%AF.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://archives.univ-biskra.dz/bitstream/123456789/33001/1/%D8%A8%D9%86_%D8%B4%D8%B9%D9%8A%D8%A8_%D8%A7%D8%AD%D9%85%D8%AF.pdf"
-    },
-    "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/CriticalCareAndResuscitation/CareOfTheAdultPatientWithATracheostomyPolicy.pdf#page=57": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn495044954view0",
-      "direct_get_status": "503"
-    },
-    "https://www.phsa.ca/Documents/Trauma-Services/TNAR%20Guide%20for%20Use%20Feb%202025.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.phsa.ca/Documents/Trauma-Services/TNAR%20Guide%20for%20Use%20Feb%202025.pdf"
-    },
-    "https://www.who.int/publications/i/item/9789290228370": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://www.who.int/publications/i/item/9789290228370"
-    },
-    "https://worldburn.org/_userfiles/pages/files/Documents/isbi_burn_center_assessment_program_recommendations_final_feb_2026.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://worldburn.org/_userfiles/pages/files/Documents/isbi_burn_center_assessment_program_recommendations_final_feb_2026.pdf"
-    },
-    "https://www.unicef.org/media/69776/file/Transforming-care-for-every-small-and-sick-newborn-2020.pdf#page=70": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.unicef.org/media/69776/file/Transforming-care-for-every-small-and-sick-newborn-2020.pdf"
-    },
-    "https://mouthcarematters.hee.nhs.uk/wp-content/uploads/sites/6/2019/12/MCM-toolkit-2019-V9.pdf#page=26": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn740119110view0",
-      "direct_get_status": "503"
-    },
-    "https://link.springer.com/article/10.1186/s12912-025-03955-4": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://link.springer.com/article/10.1186/s12912-025-03955-4?error=cookies_not_supported&code=595cffdd-dcee-4960-a580-96e7ff3cb13e"
-    },
-    "https://www.adphc.gov.ae/-/media/Project/ADPHC/ADPHC/PDF/Child-Injury-prevention/Child-Safety-Home-Ar.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.adphc.gov.ae/-/media/Project/ADPHC/ADPHC/PDF/Child-Injury-prevention/Child-Safety-Home-Ar.pdf"
-    },
-    "https://link.springer.com/book/10.1007/978-3-031-81931-5": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://link.springer.com/book/10.1007/978-3-031-81931-5?error=cookies_not_supported&code=775acc44-3103-4b0a-8ef6-d94dfb1dd124"
-    },
-    "https://nursing.najah.edu/media/filer_public/6d/d4/6dd41bb3-54a6-44e4-a310-bae8daf4a726/student_clinical_portfolio_1.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://nursing.najah.edu/media/filer_public/6d/d4/6dd41bb3-54a6-44e4-a310-bae8daf4a726/student_clinical_portfolio_1.pdf"
-    },
-    "https://pressbooks.pub/app/uploads/sites/4177/2022/09/Exercise-1.-Phrases.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://pressbooks.pub/app/uploads/sites/4177/2022/09/Exercise-1.-Phrases.pdf"
-    },
-    "https://cjos.histr.edu.ly/index.php/journal/en/article/download/1096/888": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://cjos.histr.edu.ly/index.php/journal/en/article/download/1096/888"
-    },
-    "https://applications.emro.who.int/dsaf/dsa473.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://applications.emro.who.int/dsaf/dsa473.pdf"
-    },
-    "https://www.mdpi.com/1660-4601/21/8/968/pdf?version=1721821523": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://mdpi-res.com/d_attachment/ijerph/ijerph-21-00968/article_deploy/ijerph-21-00968.pdf?version=1721821523"
-    },
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13555136/": {
-      "ok": true,
-      "via": "web page",
-      "evidence": "turn885591186view0",
-      "direct_get_status": "203"
-    },
-    "https://rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf"
-    },
-    "https://dergipark.org.tr/en/download/article-file/2554651#page=1": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://dergipark.org.tr/en/download/article-file/2554651"
-    },
-    "https://razi.edu.ly/rmj/index.php/hm/en/article/download/27/21": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://razi.edu.ly/rmj/index.php/hm/en/article/download/27/21"
-    },
-    "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1782858/full": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1782858/full"
-    },
-    "https://dp.uod.edu.ly/index.php/dujms/article/download/57/42": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://dp.uod.edu.ly/index.php/dujms/en/article/download/57/42"
-    },
-    "https://uomosul.edu.iq/agriculture/wp-content/uploads/sites/11/2023/09/%D9%86%D8%B8%D8%B1%D9%8A_compressed-2.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://uomosul.edu.iq/agriculture/wp-content/uploads/sites/11/2023/09/%D9%86%D8%B8%D8%B1%D9%8A_compressed-2.pdf"
-    },
-    "https://www.leukaemia.org.au/wp-content/uploads/2025/08/LF_Health-Services_MDS-Booklet24_translation_digital_Arabic.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://www.leukaemia.org.au/wp-content/uploads/2025/08/LF_Health-Services_MDS-Booklet24_translation_digital_Arabic.pdf"
-    },
-    "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/CriticalCareAndResuscitation/CareOfTheAdultPatientWithATracheostomyPolicy.pdf": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn495044954view0",
-      "direct_get_status": "503"
-    },
-    "https://acd.pressbooks.pub/consumernutrition/chapter/chapter-10-food-insecurity/": {
-      "ok": true,
-      "via": "web page",
-      "evidence": "turn218862861view0",
-      "direct_get_status": "000"
-    },
-    "https://www.mhlw.go.jp/content/12000000/001471475.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://www.mhlw.go.jp/content/12000000/001471475.pdf"
-    },
-    "https://ecampusontario.pressbooks.pub/practicalnursingprogramstudenthandbook/open/download?type=pdf": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn917453487view0",
-      "direct_get_status": "000"
-    },
-    "https://www.safercare.vic.gov.au/sites/default/files/2025-05/nursing-observation-guidelines---pdf.pdf#page=34": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn186980181view0",
-      "direct_get_status": "000"
-    },
-    "https://ecampusontario.pressbooks.pub/practicalnursingprogramstudenthandbook/open/download?type=pdf#page=48": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn917453487view0",
-      "direct_get_status": "000"
-    },
-    "https://www.aiims.edu/images/pdf/Departments_Centers/Nursing%20Services/Manual%20%20of%20Nursing%20Procedures%202022.pdf#page=9": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://www.aiims.edu/images/pdf/Departments_Centers/Nursing%20Services/Manual%20%20of%20Nursing%20Procedures%202022.pdf"
-    },
-    "https://www.leukaemia.org.au/wp-content/uploads/2025/08/LF_Health-Services_MDS-Booklet24_translation_digital_Arabic.pdf#page=50": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://www.leukaemia.org.au/wp-content/uploads/2025/08/LF_Health-Services_MDS-Booklet24_translation_digital_Arabic.pdf"
-    },
-    "https://www.mohp.gov.eg/UserFiles/LibraryFiles/58805.pdf?csrt=1604286107870435272#page=91": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn899451718view0",
-      "direct_get_status": "000"
-    },
-    "https://ecampusontario.pressbooks.pub/biol2010/": {
-      "ok": true,
-      "via": "web page",
-      "evidence": "turn152506014view0",
-      "direct_get_status": "000"
-    },
-    "https://aci.health.nsw.gov.au/networks/burn-injury/resources/model-of-care": {
-      "ok": true,
-      "via": "HTTPS HTML",
-      "status": 200,
-      "final_url": "https://aci.health.nsw.gov.au/networks/burn-injury/resources/model-of-care"
+      "final_url": "https://b.aun.edu.eg/nursing/sites/default/files/TrainingGuide_Compress_2_0.pdf"
     },
     "https://www.safercare.vic.gov.au/sites/default/files/2025-05/nursing-observation-guidelines---pdf.pdf": {
       "ok": true,
@@ -7598,59 +7185,107 @@
       "evidence": "turn186980181view0",
       "direct_get_status": "000"
     },
-    "https://j.tu.edu.ly/tujms/index.php/tujms/article/download/34/114": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://j.tu.edu.ly/tujms/index.php/tujms/article/download/34/114"
-    },
-    "https://ecampusontario.pressbooks.pub/practicalnursingprogramstudenthandbook/": {
-      "ok": true,
-      "via": "web page",
-      "evidence": "turn313099770view0",
-      "direct_get_status": "403"
-    },
-    "https://link.springer.com/content/pdf/10.1186/s12912-025-03271-x.pdf": {
-      "ok": true,
-      "via": "web PDF",
-      "evidence": "turn898839275view0",
-      "direct_get_status": "303"
-    },
-    "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/162344/ACI-Burn-model-of-care.pdf": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 206,
-      "final_url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/162344/ACI-Burn-model-of-care.pdf"
-    },
-    "https://journal.utripoli.edu.ly/index.php/Alqalam/article/download/1795/1396": {
-      "ok": true,
-      "via": "HTTPS PDF",
-      "status": 200,
-      "final_url": "https://journal.utripoli.edu.ly/index.php/Alqalam/article/download/1795/1396"
-    },
-    "https://uot.edu.ly/showfile.php?filename=%2Fedg%2Frct%2Flocal%2Ffiles%2Fdocuments%2F1747946979_doc.pdf#page=10": {
+    "https://uot.edu.ly/showfile.php?filename=%2Fedg%2Frct%2Flocal%2Ffiles%2Fdocuments%2F1747946979_doc.pdf": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 200,
       "final_url": "https://uot.edu.ly/showfile.php?filename=%2Fedg%2Frct%2Flocal%2Ffiles%2Fdocuments%2F1747946979_doc.pdf"
     },
-    "https://rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf#page=98": {
+    "https://ecampusontario.pressbooks.pub/biol2010/open/download?type=pdf": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn404663465view0",
+      "direct_get_status": "000"
+    },
+    "https://acd.pressbooks.pub/consumernutrition/chapter/chapter-10-food-insecurity/": {
+      "ok": true,
+      "via": "web page",
+      "evidence": "turn218862861view0",
+      "direct_get_status": "000"
+    },
+    "https://www.unicef.org/namibia/media/846/file/Guidelines%20for%20management%20of%20neonates.pdf#page=7": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.unicef.org/namibia/media/846/file/Guidelines%20for%20management%20of%20neonates.pdf"
+    },
+    "https://www.safercare.vic.gov.au/sites/default/files/2025-05/nursing-observation-guidelines---pdf.pdf#page=34": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn186980181view0",
+      "direct_get_status": "000"
+    },
+    "https://cjos.histr.edu.ly/index.php/journal/en/article/download/1096/888": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 200,
-      "final_url": "https://rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf"
+      "final_url": "https://cjos.histr.edu.ly/index.php/journal/en/article/download/1096/888"
     },
-    "https://applications.emro.who.int/dsaf/dsa473.pdf#page=1": {
+    "https://link.springer.com/article/10.1007/s00431-026-06790-0": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://link.springer.com/article/10.1007/s00431-026-06790-0?error=cookies_not_supported&code=c7245d6f-53ba-4859-8069-4cadca3ae501"
+    },
+    "https://pressbooks.pub/pcnp/front-matter/introduction/": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://pressbooks.pub/pcnp/front-matter/introduction/"
+    },
+    "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1782858/full": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1782858/full"
+    },
+    "https://www.moh.gov.sa/en/ministry/mediacenter/publications/pages/clinical-guideline-for-gerontological-nursing-care.pdf": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 206,
-      "final_url": "https://applications.emro.who.int/dsaf/dsa473.pdf"
+      "final_url": "https://www.moh.gov.sa/en/ministry/mediacenter/publications/pages/clinical-guideline-for-gerontological-nursing-care.pdf"
     },
-    "https://uomosul.edu.iq/agriculture/wp-content/uploads/sites/11/2023/09/%D9%86%D8%B8%D8%B1%D9%8A_compressed-2.pdf#page=30": {
+    "https://worldburn.org/_userfiles/pages/files/Documents/isbi_burn_center_assessment_program_recommendations_final_feb_2026.pdf#page=4": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 206,
-      "final_url": "https://uomosul.edu.iq/agriculture/wp-content/uploads/sites/11/2023/09/%D9%86%D8%B8%D8%B1%D9%8A_compressed-2.pdf"
+      "final_url": "https://worldburn.org/_userfiles/pages/files/Documents/isbi_burn_center_assessment_program_recommendations_final_feb_2026.pdf"
+    },
+    "https://admin.publichealth.lacounty.gov/phn/docs/Core%20Competencies/Core%20Competency%20Assessments%20for%20DPH%20Nursing%20Workforce%20Self%20Study%20Guide-FINAL_12-01-22.pdf#page=22": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://admin.publichealth.lacounty.gov/phn/docs/Core%20Competencies/Core%20Competency%20Assessments%20for%20DPH%20Nursing%20Workforce%20Self%20Study%20Guide-FINAL_12-01-22.pdf"
+    },
+    "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/cpd/overseas-aptitude-test/reading-list/sample-sepsis-inews.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/cpd/overseas-aptitude-test/reading-list/sample-sepsis-inews.pdf"
+    },
+    "https://www.mdpi.com/1660-4601/21/8/968/pdf?version=1721821523": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://mdpi-res.com/d_attachment/ijerph/ijerph-21-00968/article_deploy/ijerph-21-00968.pdf?version=1721821523"
+    },
+    "https://nursingandmidwiferycareersni.hscni.net/wp-content/uploads/2025/11/Career-Pathway-for-Critical-Care-Nursing-FINAL.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://nursingandmidwiferycareersni.hscni.net/wp-content/uploads/2025/11/Career-Pathway-for-Critical-Care-Nursing-FINAL.pdf"
+    },
+    "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/162344/ACI-Burn-model-of-care.pdf#page=13": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/162344/ACI-Burn-model-of-care.pdf"
+    },
+    "https://pure.qub.ac.uk/files/644521961/asdf.pdf#page=2": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn308785189view0",
+      "direct_get_status": "000"
     },
     "https://www.mansnu.edu.eg/images/MNU/Files/mnu---manual-of-laboratories--faculty-of-nursing.pdf#page=34": {
       "ok": true,
@@ -7658,11 +7293,107 @@
       "evidence": "turn440947283view0",
       "direct_get_status": "503"
     },
-    "https://www.aiims.edu/images/pdf/Departments_Centers/Nursing%20Services/Manual%20%20of%20Nursing%20Procedures%202022.pdf": {
+    "https://razi.edu.ly/rmj/index.php/hm/en/article/download/27/21": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://razi.edu.ly/rmj/index.php/hm/en/article/download/27/21"
+    },
+    "https://www.khcc.jo/uploads/2022/03/childhood-liver-cancer.pdf#page=13": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://www.khcc.jo/uploads/2022/03/childhood-liver-cancer.pdf"
+    },
+    "https://iris.who.int/server/api/core/bitstreams/9643b3be-f072-4925-b83c-dff2177327e8/content": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://iris.who.int/server/api/core/bitstreams/9643b3be-f072-4925-b83c-dff2177327e8/content"
+    },
+    "https://rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf#page=98": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf"
+    },
+    "https://www.who.int/publications/i/item/9789290228370": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://www.who.int/publications/i/item/9789290228370"
+    },
+    "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/CriticalCareAndResuscitation/CareOfTheAdultPatientWithATracheostomyPolicy.pdf#page=57": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn495044954view0",
+      "direct_get_status": "503"
+    },
+    "https://pressbooks.pub/pcnp/": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://pressbooks.pub/pcnp/"
+    },
+    "https://www.mansnu.edu.eg/images/MNU/Files/mnu---manual-of-laboratories--faculty-of-nursing.pdf#page=8": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn440947283view0",
+      "direct_get_status": "503"
+    },
+    "https://www.mohp.gov.eg/UserFiles/LibraryFiles/58805.pdf?csrt=1604286107870435272": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn899451718view0",
+      "direct_get_status": "000"
+    },
+    "https://rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://rguhs.ac.in/PreviousWebsite/cdc/2023/Basic%20Nursing-1%20SOP.pdf"
+    },
+    "https://www.heti.nsw.gov.au/__data/assets/pdf_file/0007/897388/HETI-Nursing-Midwifery-Superguide.pdf": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 206,
-      "final_url": "https://www.aiims.edu/images/pdf/Departments_Centers/Nursing%20Services/Manual%20%20of%20Nursing%20Procedures%202022.pdf"
+      "final_url": "https://www.heti.nsw.gov.au/__data/assets/pdf_file/0007/897388/HETI-Nursing-Midwifery-Superguide.pdf"
+    },
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13555136/": {
+      "ok": true,
+      "via": "web page",
+      "evidence": "turn885591186view0",
+      "direct_get_status": "203"
+    },
+    "https://onlinelibrary.wiley.com/doi/epdf/10.1111/1346-8138.70357": {
+      "ok": false,
+      "status": "000",
+      "final_url": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/1346-8138.70357",
+      "error": "curl: (28) Connection timed out after 5003 milliseconds"
+    },
+    "https://www.unicef.org/media/69776/file/Transforming-care-for-every-small-and-sick-newborn-2020.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.unicef.org/media/69776/file/Transforming-care-for-every-small-and-sick-newborn-2020.pdf"
+    },
+    "https://journals.khalijlibya.edu.ly/index.php/ojs/article/download/20/19/28#page=1": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://journals.khalijlibya.edu.ly/index.php/ojs/article/download/20/19/28"
+    },
+    "https://dergipark.org.tr/en/download/article-file/2554651": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://dergipark.org.tr/en/download/article-file/2554651"
+    },
+    "https://pressbooks.bccampus.ca/jibcresearchmethods/open/download?type=pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://pressbooks.bccampus.ca/jibcresearchmethods/open/download?type=pdf"
     },
     "https://link.springer.com/content/pdf/10.1007/s00431-026-06790-0.pdf": {
       "ok": true,
@@ -7670,17 +7401,47 @@
       "status": 200,
       "final_url": "https://link.springer.com/content/pdf/10.1007/s00431-026-06790-0.pdf?error=cookies_not_supported&code=b79ff718-0bbf-408b-a17e-2fd0eaa443cf"
     },
-    "https://acd.pressbooks.pub/consumernutrition/": {
-      "ok": true,
-      "via": "web page",
-      "evidence": "turn352246570view0",
-      "direct_get_status": "000"
-    },
-    "https://b.aun.edu.eg/nursing/sites/default/files/TrainingGuide_Compress_2_0.pdf#page=14": {
+    "https://www.aiims.edu/images/pdf/Departments_Centers/Nursing%20Services/Manual%20%20of%20Nursing%20Procedures%202022.pdf#page=9": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 206,
-      "final_url": "https://b.aun.edu.eg/nursing/sites/default/files/TrainingGuide_Compress_2_0.pdf"
+      "final_url": "https://www.aiims.edu/images/pdf/Departments_Centers/Nursing%20Services/Manual%20%20of%20Nursing%20Procedures%202022.pdf"
+    },
+    "https://www.ilo.org/ar/media/420251/download": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.ilo.org/ar/media/420251/download"
+    },
+    "https://www.mhlw.go.jp/content/12000000/001471475.pdf#page=37": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://www.mhlw.go.jp/content/12000000/001471475.pdf"
+    },
+    "https://www.heti.nsw.gov.au/__data/assets/pdf_file/0007/897388/HETI-Nursing-Midwifery-Superguide.pdf#page=86": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.heti.nsw.gov.au/__data/assets/pdf_file/0007/897388/HETI-Nursing-Midwifery-Superguide.pdf"
+    },
+    "https://link.springer.com/book/10.1007/978-3-031-81931-5": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://link.springer.com/book/10.1007/978-3-031-81931-5?error=cookies_not_supported&code=775acc44-3103-4b0a-8ef6-d94dfb1dd124"
+    },
+    "https://ecampusontario.pressbooks.pub/practicalnursingprogramstudenthandbook/": {
+      "ok": true,
+      "via": "web page",
+      "evidence": "turn313099770view0",
+      "direct_get_status": "403"
+    },
+    "https://pressbooks.pub/app/uploads/sites/4177/2022/09/Exercise-1.-Phrases.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://pressbooks.pub/app/uploads/sites/4177/2022/09/Exercise-1.-Phrases.pdf"
     },
     "https://nursingandmidwiferycareersni.hscni.net/career-pathways/service-specific-career-pathways/critical-care-nursing/": {
       "ok": true,
@@ -7688,23 +7449,101 @@
       "status": 200,
       "final_url": "https://nursingandmidwiferycareersni.hscni.net/career-pathways/service-specific-career-pathways/critical-care-nursing/"
     },
-    "https://www.mdpi.com/1660-4601/21/8/968/pdf?version=1721821523#page=1": {
+    "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/162344/ACI-Burn-model-of-care.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0020/162344/ACI-Burn-model-of-care.pdf"
+    },
+    "https://pressbooks.pub/app/uploads/sites/4177/2022/09/Exercise-1.-Phrases.pdf#page=2": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 200,
-      "final_url": "https://mdpi-res.com/d_attachment/ijerph/ijerph-21-00968/article_deploy/ijerph-21-00968.pdf?version=1721821523"
+      "final_url": "https://pressbooks.pub/app/uploads/sites/4177/2022/09/Exercise-1.-Phrases.pdf"
     },
-    "https://www.khcc.jo/uploads/2022/03/childhood-liver-cancer.pdf": {
+    "https://applications.emro.who.int/dsaf/dsa473.pdf#page=1": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://applications.emro.who.int/dsaf/dsa473.pdf"
+    },
+    "https://www.unicef.org/media/69776/file/Transforming-care-for-every-small-and-sick-newborn-2020.pdf#page=70": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.unicef.org/media/69776/file/Transforming-care-for-every-small-and-sick-newborn-2020.pdf"
+    },
+    "https://applications.emro.who.int/dsaf/dsa473.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://applications.emro.who.int/dsaf/dsa473.pdf"
+    },
+    "https://journals.khalijlibya.edu.ly/index.php/ojs/article/download/20/19/28": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 200,
-      "final_url": "https://www.khcc.jo/uploads/2022/03/childhood-liver-cancer.pdf"
+      "final_url": "https://journals.khalijlibya.edu.ly/index.php/ojs/article/download/20/19/28"
     },
-    "https://pressbooks.pub/pcnp/front-matter/introduction/": {
+    "https://www.unicef.org/namibia/media/846/file/Guidelines%20for%20management%20of%20neonates.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.unicef.org/namibia/media/846/file/Guidelines%20for%20management%20of%20neonates.pdf"
+    },
+    "https://ecampusontario.pressbooks.pub/practicalnursingprogramstudenthandbook/open/download?type=pdf": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn917453487view0",
+      "direct_get_status": "000"
+    },
+    "https://www.leukaemia.org.au/wp-content/uploads/2025/08/LF_Health-Services_MDS-Booklet24_translation_digital_Arabic.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://www.leukaemia.org.au/wp-content/uploads/2025/08/LF_Health-Services_MDS-Booklet24_translation_digital_Arabic.pdf"
+    },
+    "https://journal.utripoli.edu.ly/index.php/Alqalam/article/download/1795/1396": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://journal.utripoli.edu.ly/index.php/Alqalam/article/download/1795/1396"
+    },
+    "https://cjos.histr.edu.ly/index.php/journal/en/article/view/1096": {
       "ok": true,
       "via": "HTTPS HTML",
       "status": 200,
-      "final_url": "https://pressbooks.pub/pcnp/front-matter/introduction/"
+      "final_url": "https://cjos.histr.edu.ly/index.php/journal/en/article/view/1096"
+    },
+    "https://www.mohp.gov.eg/UserFiles/LibraryFiles/58805.pdf?csrt=1604286107870435272#page=91": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn899451718view0",
+      "direct_get_status": "000"
+    },
+    "https://link.springer.com/content/pdf/10.1007/978-3-031-81931-5.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-81931-5.pdf?error=cookies_not_supported&code=51e33fcc-85d6-40cf-85e4-38f18e140cf1"
+    },
+    "https://nursing.najah.edu/media/filer_public/6d/d4/6dd41bb3-54a6-44e4-a310-bae8daf4a726/student_clinical_portfolio_1.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://nursing.najah.edu/media/filer_public/6d/d4/6dd41bb3-54a6-44e4-a310-bae8daf4a726/student_clinical_portfolio_1.pdf"
+    },
+    "https://mouthcarematters.hee.nhs.uk/wp-content/uploads/sites/6/2019/12/MCM-toolkit-2019-V9.pdf#page=26": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn740119110view0",
+      "direct_get_status": "503"
+    },
+    "https://www.aiims.edu/images/pdf/Departments_Centers/Nursing%20Services/Manual%20%20of%20Nursing%20Procedures%202022.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.aiims.edu/images/pdf/Departments_Centers/Nursing%20Services/Manual%20%20of%20Nursing%20Procedures%202022.pdf"
     },
     "https://www.resus.org.uk/library/quality-standards-cpr/quality-standards-acute-care": {
       "ok": true,
@@ -7718,35 +7557,251 @@
       "status": 206,
       "final_url": "https://www.moh.gov.sa/en/ministry/mediacenter/publications/pages/clinical-guideline-for-gerontological-nursing-care.pdf"
     },
+    "https://b.aun.edu.eg/nursing/sites/default/files/TrainingGuide_Compress_2_0.pdf#page=14": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://b.aun.edu.eg/nursing/sites/default/files/TrainingGuide_Compress_2_0.pdf"
+    },
+    "https://link.springer.com/article/10.1186/s12912-025-03955-4": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://link.springer.com/article/10.1186/s12912-025-03955-4?error=cookies_not_supported&code=595cffdd-dcee-4960-a580-96e7ff3cb13e"
+    },
+    "https://www.eeaa.gov.eg/Uploads/Reports/Files/20230801173522375.pdf": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn475731790view0",
+      "direct_get_status": "200"
+    },
+    "https://uot.edu.ly/showfile.php?filename=%2Fedg%2Frct%2Flocal%2Ffiles%2Fdocuments%2F1747946979_doc.pdf#page=10": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://uot.edu.ly/showfile.php?filename=%2Fedg%2Frct%2Flocal%2Ffiles%2Fdocuments%2F1747946979_doc.pdf"
+    },
+    "https://mdpi-res.com/d_attachment/nursrep/nursrep-15-00236/article_deploy/nursrep-15-00236.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://mdpi-res.com/d_attachment/nursrep/nursrep-15-00236/article_deploy/nursrep-15-00236.pdf"
+    },
+    "https://www.mdpi.com/1660-4601/21/8/968/pdf?version=1721821523#page=1": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://mdpi-res.com/d_attachment/ijerph/ijerph-21-00968/article_deploy/ijerph-21-00968.pdf?version=1721821523"
+    },
+    "https://ecampusontario.pressbooks.pub/practicalnursingprogramstudenthandbook/open/download?type=pdf#page=48": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn917453487view0",
+      "direct_get_status": "000"
+    },
+    "https://www.khcc.jo/uploads/2022/03/childhood-liver-cancer.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://www.khcc.jo/uploads/2022/03/childhood-liver-cancer.pdf"
+    },
+    "https://archives.univ-biskra.dz/bitstream/123456789/33001/1/%D8%A8%D9%86_%D8%B4%D8%B9%D9%8A%D8%A8_%D8%A7%D8%AD%D9%85%D8%AF.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://archives.univ-biskra.dz/bitstream/123456789/33001/1/%D8%A8%D9%86_%D8%B4%D8%B9%D9%8A%D8%A8_%D8%A7%D8%AD%D9%85%D8%AF.pdf"
+    },
+    "https://uomosul.edu.iq/agriculture/wp-content/uploads/sites/11/2023/09/%D9%86%D8%B8%D8%B1%D9%8A_compressed-2.pdf#page=30": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://uomosul.edu.iq/agriculture/wp-content/uploads/sites/11/2023/09/%D9%86%D8%B8%D8%B1%D9%8A_compressed-2.pdf"
+    },
+    "https://www.neletn.nhs.uk/_files/ugd/830212_671b1ce3bcec485fa72d21736f5fcb1b.pdf#page=40": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.neletn.nhs.uk/_files/ugd/830212_671b1ce3bcec485fa72d21736f5fcb1b.pdf"
+    },
+    "https://dp.uod.edu.ly/index.php/dujms/article/download/57/42": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://dp.uod.edu.ly/index.php/dujms/en/article/download/57/42"
+    },
+    "https://archives.univ-biskra.dz/bitstream/123456789/33001/1/%D8%A8%D9%86_%D8%B4%D8%B9%D9%8A%D8%A8_%D8%A7%D8%AD%D9%85%D8%AF.pdf#page=3": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://archives.univ-biskra.dz/bitstream/123456789/33001/1/%D8%A8%D9%86_%D8%B4%D8%B9%D9%8A%D8%A8_%D8%A7%D8%AD%D9%85%D8%AF.pdf"
+    },
+    "https://applications.emro.who.int/dsaf/EMROPUB_2016_ar_18965.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://applications.emro.who.int/dsaf/EMROPUB_2016_ar_18965.pdf"
+    },
+    "https://faculty.ksu.edu.sa/sites/default/files/unit_10.docxlifting_position_2c_bed_making_0.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://faculty.ksu.edu.sa/sites/default/files/unit_10.docxlifting_position_2c_bed_making_0.pdf"
+    },
+    "https://admin.publichealth.lacounty.gov/phn/docs/Core%20Competencies/Core%20Competency%20Assessments%20for%20DPH%20Nursing%20Workforce%20Self%20Study%20Guide-FINAL_12-01-22.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://admin.publichealth.lacounty.gov/phn/docs/Core%20Competencies/Core%20Competency%20Assessments%20for%20DPH%20Nursing%20Workforce%20Self%20Study%20Guide-FINAL_12-01-22.pdf"
+    },
+    "https://static.nsta.org/case_study_docs/case_studies/lactase_persistence.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://static.nsta.org/case_study_docs/case_studies/lactase_persistence.pdf"
+    },
     "https://mouthcarematters.hee.nhs.uk/wp-content/uploads/sites/6/2019/12/MCM-toolkit-2019-V9.pdf": {
       "ok": true,
       "via": "web PDF",
       "evidence": "turn740119110view0",
       "direct_get_status": "503"
     },
-    "https://www.heti.nsw.gov.au/__data/assets/pdf_file/0007/897388/HETI-Nursing-Midwifery-Superguide.pdf": {
+    "https://www.heti.nsw.gov.au/resources-and-links/resource-library/the-superguide-a-supervison-continuum-for-nurses-and-midwives": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://www.heti.nsw.gov.au/resources-and-links/resource-library/the-superguide-a-supervison-continuum-for-nurses-and-midwives"
+    },
+    "https://www.adphc.gov.ae/-/media/Project/ADPHC/ADPHC/PDF/Child-Injury-prevention/Child-Safety-Home-Ar.pdf": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 206,
-      "final_url": "https://www.heti.nsw.gov.au/__data/assets/pdf_file/0007/897388/HETI-Nursing-Midwifery-Superguide.pdf"
+      "final_url": "https://www.adphc.gov.ae/-/media/Project/ADPHC/ADPHC/PDF/Child-Injury-prevention/Child-Safety-Home-Ar.pdf"
     },
-    "https://b.aun.edu.eg/nursing/sites/default/files/TrainingGuide_Compress_2_0.pdf": {
+    "https://j.tu.edu.ly/tujms/index.php/tujms/article/download/34/114": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://j.tu.edu.ly/tujms/index.php/tujms/article/download/34/114"
+    },
+    "https://www.neletn.nhs.uk/_files/ugd/830212_671b1ce3bcec485fa72d21736f5fcb1b.pdf": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 206,
-      "final_url": "https://b.aun.edu.eg/nursing/sites/default/files/TrainingGuide_Compress_2_0.pdf"
+      "final_url": "https://www.neletn.nhs.uk/_files/ugd/830212_671b1ce3bcec485fa72d21736f5fcb1b.pdf"
     },
-    "https://pressbooks.pub/app/uploads/sites/4177/2022/09/Exercise-1.-Phrases.pdf#page=2": {
+    "https://uomosul.edu.iq/agriculture/wp-content/uploads/sites/11/2023/09/%D9%86%D8%B8%D8%B1%D9%8A_compressed-2.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://uomosul.edu.iq/agriculture/wp-content/uploads/sites/11/2023/09/%D9%86%D8%B8%D8%B1%D9%8A_compressed-2.pdf"
+    },
+    "https://www.phsa.ca/Documents/Trauma-Services/TNAR%20Guide%20for%20Use%20Feb%202025.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.phsa.ca/Documents/Trauma-Services/TNAR%20Guide%20for%20Use%20Feb%202025.pdf"
+    },
+    "https://aci.health.nsw.gov.au/networks/burn-injury/resources/model-of-care": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://aci.health.nsw.gov.au/networks/burn-injury/resources/model-of-care"
+    },
+    "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/mental-health/nursing-observation-through-engagement-in-psychiatric-inpatient-care": {
+      "ok": true,
+      "via": "web page",
+      "evidence": "turn883617351view0",
+      "direct_get_status": "000"
+    },
+    "https://ecampusontario.pressbooks.pub/biol2010/open/download?type=pdf#page=46": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn404663465view0",
+      "direct_get_status": "000"
+    },
+    "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/CriticalCareAndResuscitation/CareOfTheAdultPatientWithATracheostomyPolicy.pdf": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn495044954view0",
+      "direct_get_status": "503"
+    },
+    "https://link.springer.com/chapter/10.1007/978-3-031-81931-5_1": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 200,
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-031-81931-5_1?error=cookies_not_supported&code=99fe2f3d-7b4c-448d-b7b2-cc6a8a675039"
+    },
+    "https://www.leukaemia.org.au/wp-content/uploads/2025/08/LF_Health-Services_MDS-Booklet24_translation_digital_Arabic.pdf#page=50": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 200,
-      "final_url": "https://pressbooks.pub/app/uploads/sites/4177/2022/09/Exercise-1.-Phrases.pdf"
+      "final_url": "https://www.leukaemia.org.au/wp-content/uploads/2025/08/LF_Health-Services_MDS-Booklet24_translation_digital_Arabic.pdf"
     },
-    "https://uot.edu.ly/showfile.php?filename=%2Fedg%2Frct%2Flocal%2Ffiles%2Fdocuments%2F1747946979_doc.pdf": {
+    "https://www.mhlw.go.jp/content/12000000/001471475.pdf": {
       "ok": true,
       "via": "HTTPS PDF",
       "status": 200,
-      "final_url": "https://uot.edu.ly/showfile.php?filename=%2Fedg%2Frct%2Flocal%2Ffiles%2Fdocuments%2F1747946979_doc.pdf"
+      "final_url": "https://www.mhlw.go.jp/content/12000000/001471475.pdf"
+    },
+    "https://dergipark.org.tr/en/download/article-file/2554651#page=1": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://dergipark.org.tr/en/download/article-file/2554651"
+    },
+    "https://worldburn.org/_userfiles/pages/files/Documents/isbi_burn_center_assessment_program_recommendations_final_feb_2026.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://worldburn.org/_userfiles/pages/files/Documents/isbi_burn_center_assessment_program_recommendations_final_feb_2026.pdf"
+    },
+    "https://link.springer.com/content/pdf/10.1186/s12912-025-03271-x.pdf": {
+      "ok": true,
+      "via": "web PDF",
+      "evidence": "turn898839275view0",
+      "direct_get_status": "303"
+    },
+    "https://link.springer.com/content/pdf/10.1186/s12912-025-03955-4.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://link.springer.com/content/pdf/10.1186/s12912-025-03955-4.pdf?error=cookies_not_supported&code=8a766fc4-54bc-4883-8fd0-5639abcf3d70"
+    },
+    "https://ecampusontario.pressbooks.pub/biol2010/": {
+      "ok": true,
+      "via": "web page",
+      "evidence": "turn152506014view0",
+      "direct_get_status": "000"
+    },
+    "https://acd.pressbooks.pub/consumernutrition/": {
+      "ok": true,
+      "via": "web page",
+      "evidence": "turn352246570view0",
+      "direct_get_status": "000"
+    },
+    "https://www.nsta.org/ncss-case-study/i-scream-ice-cream": {
+      "ok": true,
+      "via": "HTTPS HTML",
+      "status": 206,
+      "final_url": "https://www.nsta.org/ncss-case-study/i-scream-ice-cream"
+    },
+    "https://journal.qiu.edu.ly/index.php/Files/en/article/download/80/73/140": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 200,
+      "final_url": "https://journal.qiu.edu.ly/index.php/Files/en/article/download/80/73/140"
+    },
+    "https://www.moh.gov.sa/Ministry/Rules/Documents/GCC-Unified-System-for-medical-Waste-Management.pdf": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://www.moh.gov.sa/Ministry/Rules/Documents/GCC-Unified-System-for-medical-Waste-Management.pdf"
+    },
+    "https://applications.emro.who.int/dsaf/EMROPUB_2016_ar_18965.pdf#page=7": {
+      "ok": true,
+      "via": "HTTPS PDF",
+      "status": 206,
+      "final_url": "https://applications.emro.who.int/dsaf/EMROPUB_2016_ar_18965.pdf"
     }
   },
   "next_priority_ar": [
