@@ -77,6 +77,7 @@ const SignLanguageLessons = (() => {
     time: { choices: ['thursday', 'saturday'], answer: 'saturday' },
     colors: { choices: ['brown', 'grey'], answer: 'grey' },
   };
+  const aboveBelowComparison = { id: 'signKidsAboveBelow', choices: ['above', 'below'], answer: 'below' };
   const numberComparisons = [
     { id: 'signKidsThreeTha', textKey: 'threeTha', choices: ['letter-tha', 'three'], answer: 'three' },
     { id: 'signKidsElevenTwelveEight', textKey: 'elevenTwelveEight', choices: ['eight', 'twelve', 'eleven'], answer: 'twelve' },
@@ -164,6 +165,12 @@ const SignLanguageLessons = (() => {
           prompt: 'وضعتَ لعبتك داخل الصندوق. أيّ رسم يمثّل «داخل»؟ انظر إلى اتجاه السهم.',
           retry: 'في «داخل»، يشير السهم نحو الفراغ تحت اليد الثابتة. جرّب الرسم الآخر.',
           correct: 'أحسنت! في «داخل» تتحرّك اليد اليمنى نحو الفراغ تحت اليد اليسرى. في «خارج» تبتعد عنه.',
+        },
+        aboveBelow: {
+          title: 'فوق الكرسي أم تحته؟',
+          prompt: 'تدحرجت الكرة تحت الكرسي. أيّ رسم يمثّل كلمة «تحت»؟ قارن ارتفاع اليد اليمنى باليسرى.',
+          retry: 'ابحث عن الرسم الذي فيه اليد اليمنى أسفل اليد اليسرى.',
+          correct: 'أحسنت! في «تحت» تكون اليمنى أسفل اليسرى. في «فوق» تكون اليمنى أعلى اليسرى، وتبقى اليسرى ثابتة عند علامة ⊗.',
         },
         daily: {
           title: 'كرة التنس أم تنس الطاولة؟',
@@ -281,6 +288,12 @@ const SignLanguageLessons = (() => {
           prompt: 'You put your toy inside the box. Which drawing shows “Inside”? Look at the direction of the arrow.',
           retry: 'For “Inside”, the arrow points towards the space under the still hand. Try the other drawing.',
           correct: 'Well done! For “Inside”, the right hand moves into the space under the left hand. For “Outside”, it moves away.',
+        },
+        aboveBelow: {
+          title: 'Above or below the chair?',
+          prompt: 'The ball rolled under the chair. Which drawing shows “Below”? Compare the height of the right hand with the left.',
+          retry: 'Look for the drawing with the right hand lower than the left.',
+          correct: 'Well done! For “Below”, the right hand is under the left hand. For “Above”, the right hand is higher and the left hand stays still at the ⊗ mark.',
         },
         daily: {
           title: 'Tennis or table tennis?',
@@ -673,6 +686,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'alphabet' ? spelling(text) : ''}
       ${comparisons[unit.id] ? contrast(comparisons[unit.id].choices, english, text.compare[unit.id]) : ''}
       ${unit.id === 'alphabet' ? alphabetComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
+      ${unit.id === 'places' ? contrast(aboveBelowComparison.choices, english, text.compare.aboveBelow, aboveBelowComparison.id) : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? numberComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
@@ -761,6 +775,7 @@ const SignLanguageLessons = (() => {
       alphabetComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     }
     if (unit.id === 'numbers') numberComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
+    if (unit.id === 'places') bindContrast(main, aboveBelowComparison.answer, text.compare.aboveBelow, aboveBelowComparison.id);
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
 
