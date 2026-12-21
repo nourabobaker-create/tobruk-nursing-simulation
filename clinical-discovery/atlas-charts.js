@@ -169,3 +169,30 @@ window.ATLAS_CHARTS.push({
   refs: ["jpDrainMSK"],
   related: ["jp-bulb-drain", "chart-fluid"]
 });
+
+window.ATLAS_SOURCES.headacheDiaryNICE = [
+  "NICE · Headaches in over 12s, CG150 (recommendations 1.1.3–1.1.4)",
+  "https://www.nice.org.uk/guidance/cg150/chapter/recommendations"
+];
+window.ATLAS_CHARTS.push({
+  id: "chart-headache-diary",
+  cat: "charts",
+  art: "chart",
+  title: "Headache diary|مفكّرة الصداع",
+  checked: "21 Dec 2026|21 ديسمبر 2026",
+  about: "These two entries come from a fictional adult’s headache diary. Which episode lasted longer? Which did the person rate as more painful?|هذان قيدان من مفكّرة صداع لشخص بالغ افتراضي. أيّ النوبتين استمرّت مدة أطول؟ وأيّهما وصفها الشخص بأنها أشدّ ألمًا؟",
+  fields: [
+    {label: "Onset|بداية النوبة", help: "Start with the date and time the person recalls the headache beginning.|ابدأ بتاريخ ووقت بدء الصداع بحسب ما يتذكّره الشخص."},
+    {label: "End|نهاية النوبة", help: "Check the date as well as the clock time. One continuous headache can extend into the next day.|اقرأ التاريخ مع الساعة. فقد تمتد نوبة الصداع الواحدة إلى اليوم التالي."},
+    {label: "Peak pain (0–10)|أعلى شدة للألم (0–10)", help: "Here the person rated the strongest pain in each episode on the same scale, from 0 for no pain to 10 for the worst pain imaginable.|في هذا المثال قيّم الشخص أشدّ ألم شعر به في كل نوبة على المقياس نفسه، من 0 لغياب الألم إلى 10 لأشدّ ألم يمكن تخيّله."},
+    {label: "Associated symptoms|الأعراض المصاحبة", help: "Keep the person’s description of other symptoms with the episode in which they occurred.|اربط وصف الشخص للأعراض الأخرى بالنوبة التي شعر بها خلالها."}
+  ],
+  rows: [
+    ["5 Oct · 23:30|5 أكتوبر · 23:30", "6 Oct · 00:50|6 أكتوبر · 00:50", "4", "None reported|لم يذكر أعراضًا أخرى"],
+    ["8 Oct · 14:00|8 أكتوبر · 14:00", "8 Oct · 14:45|8 أكتوبر · 14:45", "7", "Nausea|غثيان"]
+  ],
+  read: "The first episode lasted 80 minutes: 30 minutes before midnight plus 50 after. It counts as one continuous episode across two dates. The second lasted 45 minutes, but its peak pain rating was higher (7/10 versus 4/10). Nausea was reported during the second episode.|استمرّت النوبة الأولى 80 دقيقة، منها 30 دقيقة قبل منتصف الليل و50 دقيقة بعده. تُحسب نوبة واحدة متصلة امتدّت عبر تاريخين. واستمرّت الثانية 45 دقيقة، لكن شدة الألم فيها بلغت 7 من 10 مقابل 4 من 10 في الأولى. وذكر الشخص شعوره بالغثيان أثناء النوبة الثانية.",
+  pitfalls: "Report duration, peak pain and accompanying symptoms separately. These two entries illustrate how to read an episode. A fuller diary also records medicines taken for headache, possible triggers and any relationship to menstruation when relevant.|عند تسليم الملاحظات، اذكر مدة النوبة وأعلى شدة للألم والأعراض المصاحبة كلًّا على حدة. يوضّح هذان القيدان طريقة قراءة النوبة. وتُسجَّل في المفكّرة الكاملة أيضًا أدوية الصداع التي تناولها الشخص، والمحفّزات المحتملة، وأي علاقة بالدورة الشهرية عند انطباق ذلك.",
+  refs: ["headacheDiaryNICE"],
+  related: ["chart-pain"]
+});
