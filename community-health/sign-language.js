@@ -78,6 +78,7 @@ const SignLanguageLessons = (() => {
     colors: { choices: ['brown', 'grey'], answer: 'grey' },
   };
   const aboveBelowComparison = { id: 'signKidsAboveBelow', choices: ['above', 'below'], answer: 'below' };
+  const redWhiteGreenComparison = { id: 'signKidsRedWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' };
   const numberComparisons = [
     { id: 'signKidsThreeTha', textKey: 'threeTha', choices: ['letter-tha', 'three'], answer: 'three' },
     { id: 'signKidsElevenTwelveEight', textKey: 'elevenTwelveEight', choices: ['eight', 'twelve', 'eleven'], answer: 'twelve' },
@@ -183,6 +184,12 @@ const SignLanguageLessons = (() => {
           prompt: 'موعد اللعب يوم السبت. أيّ رسم يمثّل «السبت»؟ انظر أين تشير السبّابة.',
           retry: 'في «السبت»، تشير السبّابة إلى الخدّ قرب الفم. جرّب الرسم الآخر.',
           correct: 'أحسنت! السبّابة قرب الفم في «السبت»، وقرب أعلى الأنف في «الخميس».',
+        },
+        redWhiteGreen: {
+          title: 'إشارة الأبيض بين ثلاثة ألوان',
+          prompt: 'اخترتَ ورقة بيضاء للرسم. أيّ رسم يمثّل «أبيض»؟ لاحظ موضع الإبهام والسبّابة.',
+          retry: 'ابحث عن الإبهام والسبّابة المفتوحين على جانبي الذقن.',
+          correct: 'أحسنت! في «أبيض» يحيط الإبهام والسبّابة بالذقن من الجانبين. في «أخضر» تمتدّ السبّابة والوسطى معًا تحت الذقن. وفي «أحمر» يشير السهم المتقطّع إلى حركة متكرّرة نحو الشفتين وبعيدًا عنهما.',
         },
         colors: {
           title: 'بني أم رمادي؟',
@@ -306,6 +313,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Play time is on Saturday. Which drawing shows “Saturday”? Look where the index finger points.',
           retry: 'For “Saturday”, the index finger points to the cheek near the mouth. Try the other drawing.',
           correct: 'Well done! The index finger is near the mouth for “Saturday” and near the top of the nose for “Thursday”.',
+        },
+        redWhiteGreen: {
+          title: 'Find White among three colours',
+          prompt: 'You chose white paper for your drawing. Which picture shows “White”? Look at the thumb and index finger.',
+          retry: 'Look for the thumb and index finger spread on either side of the chin.',
+          correct: 'Well done! For “White”, the thumb and index finger are on either side of the chin. For “Green”, the index and middle fingers extend together under the chin. For “Red”, the dashed arrow shows repeated movement towards and away from the lips.',
         },
         colors: {
           title: 'Brown or grey?',
@@ -687,6 +700,7 @@ const SignLanguageLessons = (() => {
       ${comparisons[unit.id] ? contrast(comparisons[unit.id].choices, english, text.compare[unit.id]) : ''}
       ${unit.id === 'alphabet' ? alphabetComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'places' ? contrast(aboveBelowComparison.choices, english, text.compare.aboveBelow, aboveBelowComparison.id) : ''}
+      ${unit.id === 'colors' ? contrast(redWhiteGreenComparison.choices, english, text.compare.redWhiteGreen, redWhiteGreenComparison.id) : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? numberComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
@@ -776,6 +790,7 @@ const SignLanguageLessons = (() => {
     }
     if (unit.id === 'numbers') numberComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'places') bindContrast(main, aboveBelowComparison.answer, text.compare.aboveBelow, aboveBelowComparison.id);
+    if (unit.id === 'colors') bindContrast(main, redWhiteGreenComparison.answer, text.compare.redWhiteGreen, redWhiteGreenComparison.id);
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
 
