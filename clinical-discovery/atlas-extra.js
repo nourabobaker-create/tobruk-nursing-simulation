@@ -144,3 +144,16 @@ add(
   '1 · Flexible drainage tube. 2 · Compressible collection bulb. 3 · Stopper on the emptying port.|1 · أنبوب التصريف المرن. 2 · خزان تجميع قابل للضغط. 3 · سدادة فتحة التفريغ.',
   ['jpDrainMSK'], {checked: '20 Dec 2026|20 ديسمبر 2026', related: ['chart-surgical-drain-output']}
 );
+
+window.ATLAS_SOURCES.otoscopyMedline = [
+  'MedlinePlus Medical Encyclopedia · Otoscopic exam of the ear',
+  'https://medlineplus.gov/ency/imagepages/8991.htm'
+];
+add(
+  'otoscope', 'tools', 'Otoscope|منظار الأذن', 'otoscope',
+  'On a skills-lab tray, you see an instrument with a handle, a lighted head and a cone-shaped tip. Which end faces the ear, and where does the examiner look?|على صينية الأدوات في معمل المهارات أداة ذات مقبض ورأس مضيء وطرف مخروطي. أيّ طرف يتجه نحو الأذن، ومن أيّ جهة ينظر الفاحص؟',
+  'An otoscope lets the examiner look at the ear canal and the eardrum (tympanic membrane). Light travels through the open tip to illuminate the area being viewed.|يُتيح منظار الأذن للفاحص رؤية القناة السمعية الخارجية وطبلة الأذن (الغشاء الطبلي). يمر الضوء عبر فتحة الطرف المخروطي ليضيء الموضع الذي ينظر إليه الفاحص.',
+  'In the drawing, follow the cone (1) to its narrow opening. This end faces the ear. On the opposite side of the head is the viewing window (2), where the examiner looks. The handle (3) supports the head.|تتبّع المخروط (1) في الرسم حتى فتحته الضيّقة. هذا الطرف يتجه نحو الأذن. على الجانب المقابل من رأس المنظار توجد نافذة الرؤية (2) التي ينظر منها الفاحص. ويحمل المقبض (3) رأس المنظار.',
+  '1 · Ear speculum (cone-shaped tip). 2 · Viewing window. 3 · Handle. The word speculum on this instrument refers to the cone alone.|1 · قمع الأذن (الطرف المخروطي). 2 · نافذة الرؤية. 3 · المقبض. تشير كلمة speculum في هذا الجهاز إلى القمع وحده.',
+  ['otoscopyMedline'], {checked: '22 Dec 2026|22 ديسمبر 2026'}
+);

@@ -1,6 +1,6 @@
 (() => {
 'use strict';
-const VERSION='20261221-atlas-0.3.13';
+const VERSION='20261222-atlas-0.3.14';
 const $=id=>document.getElementById(id), root=document.documentElement;
 const all=[...window.ATLAS_CHARTS,...window.ATLAS_ITEMS,...window.ATLAS_EXTRA];
 const categories=Object.fromEntries(Object.entries(window.ATLAS_CATS).map(([k,v])=>[k,v[0]+'|'+v[1]]));
