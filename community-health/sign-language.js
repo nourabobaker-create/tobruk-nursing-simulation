@@ -80,6 +80,7 @@ const SignLanguageLessons = (() => {
   const aboveBelowComparison = { id: 'signKidsAboveBelow', choices: ['above', 'below'], answer: 'below' };
   const redWhiteGreenComparison = { id: 'signKidsRedWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' };
   const numberComparisons = [
+    { id: 'signKidsFourFive', textKey: 'fourFive', choices: ['four', 'five'], answer: 'five' },
     { id: 'signKidsThreeTha', textKey: 'threeTha', choices: ['letter-tha', 'three'], answer: 'three' },
     { id: 'signKidsElevenTwelveEight', textKey: 'elevenTwelveEight', choices: ['eight', 'twelve', 'eleven'], answer: 'twelve' },
   ];
@@ -142,6 +143,12 @@ const SignLanguageLessons = (() => {
           prompt: 'ترتفع السبابة والوسطى في الرسمين. أيّ رسم يمثّل 7؟',
           retry: 'جرّب الرسم الآخر. في إشارة 7 يرى زميلك راحة يدك.',
           correct: 'أحسنت! في إشارة 7 يرى زميلك راحة يدك، وفي إشارة 2 يرى ظهرها.',
+        },
+        fourFive: {
+          title: 'أربع مكعّبات أم خمس؟',
+          prompt: 'عددتَ خمسة مكعّبات. أيّ رسم يُظهر الرقم 5؟ انظر إلى الإبهام.',
+          retry: 'ابحث عن الإبهام الممدود إلى الجانب.',
+          correct: 'أحسنت! في الرقم 5 يمتدّ الإبهام إلى الجانب، وفي الرقم 4 يبقى مطويًّا. في الرسمين يرى صديقك ظهر اليد.',
         },
         threeTha: {
           title: 'الرقم 3 أم الحرف ث؟',
@@ -271,6 +278,12 @@ const SignLanguageLessons = (() => {
           prompt: 'The index and middle fingers are raised in both drawings. Which drawing shows 7?',
           retry: 'Try the other drawing. For 7, your partner sees your palm.',
           correct: 'Well done! For 7, your partner sees your palm. For 2, they see the back of your hand.',
+        },
+        fourFive: {
+          title: 'Four blocks or five?',
+          prompt: 'You counted five blocks. Which drawing shows the number 5? Look at the thumb.',
+          retry: 'Look for the thumb sticking out to the side.',
+          correct: 'Well done! For 5, the thumb sticks out to the side. For 4, it stays tucked in. In both drawings, your friend sees the back of the hand.',
         },
         threeTha: {
           title: 'The number 3 or the letter Tha?',
