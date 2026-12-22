@@ -6,16 +6,29 @@
     "base": "1be12b761694d48bd6ff2a71802d9df386630940"
   },
   "summary": {
-    "screened_track_records": 137,
-    "screened_unique": 130,
+    "screened_track_records": 144,
+    "screened_unique": 137,
     "cross_track_duplicates": 7,
-    "full_text_opened": 72,
-    "qualified_unique": 50,
+    "full_text_opened": 76,
+    "qualified_unique": 52,
     "published": 40,
-    "qualified_deferred": 10,
-    "duplicates": 33,
+    "qualified_deferred": 12,
+    "duplicates": 35,
     "excluded": 16,
-    "deferred_needs_more_verification": 31,
+    "deferred_needs_more_verification": 34,
+    "books_or_substantial_manuals": 10,
+    "books_or_substantial_manual_ids": [
+      "queensland-sunshine-coast-nursing-orientation-v9-2024",
+      "egypt-mohp-kidney-unit-nursing-procedures-ar",
+      "mercer-nrs110-nursing-college-lab-manual-2010",
+      "nsw-physical-health-mental-health-issues-2021",
+      "victoria-community-mental-health-nurse-facilitator-framework-2018",
+      "who-searo-icope-nursing-trainee-handbook-2020",
+      "unicef-namibia-neonates-district-hospital-guidelines-2018",
+      "who-unicef-baby-friendly-hospital-participant-manual-2020",
+      "rnao-practice-education-nursing-2016",
+      "who-emro-icnp-version-1-ar-2006"
+    ],
     "published_by_type": {
       "guide": 20,
       "tool": 3,
@@ -79,9 +92,9 @@
       "multi": 5
     },
     "published_url_check": {
-      "HTTPS PDF": 36,
-      "web PDF": 15,
       "HTTPS HTML": 9,
+      "web PDF": 15,
+      "HTTPS PDF": 36,
       "web page": 2
     }
   },
@@ -125,8 +138,8 @@
     {
       "date": "2026-12-22",
       "published": 40,
-      "confirmed_log": false,
-      "confirmed_runs": 0
+      "confirmed_log": true,
+      "confirmed_runs": 1
     }
   ],
   "verified_prior_followups": {
@@ -445,7 +458,7 @@
     }
   ],
   "report_ar": {
-    "الحصيلة": "فُرز 130 مرشحًا وفُتح متن 72 منها. تأهل 50 واختير 40 للدفعة. أدلة ومراجع (20)، أدوات تعليمية (3)، كتب كاملة (2)، أبحاث بنص كامل (14)، فصول مستقلة (1). العربية في 6 مصدرًا ومتعددة اللغات في 1. تكرر 33 واستُبعد 16 وأُجل 31 للتحقق. وبقي 10 مؤهلًا. دعم جزئي لموضوعات في 27 مقررًا. المجموع 4399 مدخلًا، وحصيلة 16–22 ديسمبر 289 إضافة بعد تأكيد النشر.",
+    "الحصيلة": "فُرز 137 مرشحًا وفُتح متن 76 منها. تأهل 52 واختير 40 للدفعة. أدلة ومراجع (20)، أدوات تعليمية (3)، كتب كاملة (2)، أبحاث بنص كامل (14)، فصول مستقلة (1). منها مصادر عربية (6) ومتعددة اللغات (1). تكرر 35 واستُبعد 16 وأُجل 34 للتحقق. وبقي 12 مؤهلًا. دعم جزئي لموضوعات في 27 مقررًا. المجموع 4399 مدخلًا، وحصيلة النشر في 16–22 ديسمبر 289 إضافة.",
     "المقررات": [
       "التشريح ووظائف الأعضاء 1",
       "الكيمياء الحيوية",
@@ -477,14 +490,20 @@
     ],
     "تحديثات الطبعات والروابط": 0,
     "موضع العناوين": "source-report.html#search-20261222",
-    "مقارنة بالهدف": "40 من هدف 25–40؛ عدد الكتب الكاملة 2، وترد الأدلة الموسعة في قائمة اليوم.",
+    "مقارنة بالهدف": "40 من هدف 25–40؛ عدد الكتب الكاملة 2، ومع الأدلة المرجعية الموسعة يبلغ العدد 10 من هدف 8–12.",
     "الاستبعاد والتأجيل": "تطابق أعمال وصيغ مع المكتبة، أو نقص المتن والتوثيق، أو تعذر تثبيت الإتاحة الرسمية، أو ضعف المطابقة مع المقرر.",
     "حدود التحقق": "يميّز سجل الروابط بين ملفات PDF التي فُحصت مباشرة وبين النصوص التي تأكد فتحها عبر عارض الويب.",
-    "حالة النشر": "بانتظار مطابقة النسخة العامة",
+    "حالة النشر": "نجح نشر GitHub Pages في التشغيل 51074846394. طُوبق محتوى 71 ملفًا في النسخة العامة، واختُبر عرض البطاقات والبحث وروابط الفتح وتصدير CSV.",
     "الجولة التالية": [
-      "إعادة التحقق من المؤهل المتبقي وتحديد أهم فجوات سلامة الدواء والتقويم السريري في ضوء المقررات.",
+      "إعادة التحقق من المؤهل المتبقي بدءًا بكتابي أسس التغذية بالعربية والتغذية الحسية بالإنجليزية، ومواصلة تغطية سلامة الدواء والتقويم السريري.",
       "مواصلة متابعة المصادر العربية ذات العلاقة بالرعاية والأسرة والصحة المجتمعية."
-    ]
+    ],
+    "دليل النشر": {
+      "التشغيل": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/51074846394",
+      "المكتبة": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "تقرير المصادر": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html#search-20261222",
+      "وقت التحقق بتوقيت طبرق": "2026-12-22T15:55:09+02:00"
+    }
   },
   "candidates": [
     {
@@ -2820,6 +2839,166 @@
       "published_in_batch": true
     },
     {
+      "id": "wur-mars-kruijssen-sensory-nutrition-2025",
+      "title": "Sensory Nutrition: the role of sensory properties of foods in nutrition and health",
+      "title_ar": "التغذية الحسية — أثر خصائص الطعام الحسية في التغذية والصحة",
+      "publisher": "Wageningen University & Research",
+      "authors": "Monica Mars؛ Merel van der Kruijssen",
+      "year": 2025,
+      "type": "book",
+      "language": "en",
+      "url": "https://pressbooks.pub/sensoryscience/",
+      "evidence_url": "https://pressbooks.pub/sensoryscience/chapter/the-basic-tastes/",
+      "download_url": "",
+      "web_ref": "turn490264818view3",
+      "subjects": [
+        "الشم والتذوق",
+        "سلوك تناول الطعام",
+        "اختيار الغذاء والشبع"
+      ],
+      "courses": [
+        "CRS-010",
+        "CRS-018"
+      ],
+      "summary_ar": "كتاب جامعي كامل عن فسيولوجيا الشم والتذوق وخصائص الطعام الحسية وصلتها بالاختيار الغذائي وسلوك الأكل والشبع؛ يتضمن أسئلة للمراجعة.",
+      "summary_en": "Complete university textbook on taste, olfaction and other food properties in food choice, eating behaviour and satiety, with quizzes.",
+      "partial_ar": "دعم جزئي في وظائف الشم والتذوق واختيار الغذاء. صُمم لطلاب التغذية ويصلح كمادة منتقاة، ويُستعان بمراجع المقرر للحميات العلاجية.",
+      "evidence": "فُتح ملف الناشر الكامل في عارض الويب (114 صفحة)، كما فُتح فصل التذوق بصيغة HTML. تحققت بيانات المؤلفتين وحقوق النشر بالناشر وبموقع الجامعة. الرابط المستخدم للقراءة هو الكتاب على الويب.",
+      "doi": "",
+      "license": "CC BY-NC 4.0",
+      "edition": "",
+      "isbn": "",
+      "status": "qualified",
+      "full_text_opened": true,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "design": "",
+      "published_in_batch": false
+    },
+    {
+      "id": "msila-sghiri-principles-nutrition-ar-2025",
+      "title": "أسس التغذية",
+      "title_ar": "أسس التغذية — مطبوعة جامعية عربية",
+      "publisher": "جامعة محمد بوضياف بالمسيلة · معهد علوم وتقنيات النشاطات البدنية والرياضية",
+      "authors": "رابح صغيري",
+      "year": 2025,
+      "type": "book",
+      "language": "ar",
+      "url": "https://depot.univ-msila.dz/items/9c15dfce-fb3e-4543-a649-3fd18190dfbf",
+      "evidence_url": "https://depot.univ-msila.dz/bitstreams/07d0e8ba-6e24-4255-ae5b-489c7bedbb50/download#page=7",
+      "download_url": "https://depot.univ-msila.dz/bitstreams/07d0e8ba-6e24-4255-ae5b-489c7bedbb50/download",
+      "web_ref": "turn949378368view1",
+      "subjects": [
+        "العناصر الغذائية الكبرى والصغرى",
+        "مصادر الطاقة",
+        "مفاهيم التغذية"
+      ],
+      "courses": [
+        "CRS-018"
+      ],
+      "summary_ar": "مطبوعة عربية لمقرر جامعي تناقش المغذيات والطاقة والفيتامينات والمعادن، ثم تطبيقات مرتبطة بالنشاط البدني.",
+      "summary_en": "Complete Arabic university course publication introducing nutrients, energy sources, vitamins and minerals before their application to physical activity.",
+      "partial_ar": "دعم جزئي لمفاهيم التغذية ومصادر الطاقة والمغذيات. يقتصر الاستخدام الدراسي المقترح على أبواب الأساسيات، ويُرجع إلى مراجع التمريض في المقادير المرجعية والحميات العلاجية.",
+      "evidence": "فُتح رابط التنزيل الرسمي ونُزّل PDF كاملًا من 122 صفحة، ثم فُحصت صفحات المقدمة والغذاء والعناصر؛ أكدت بيانات المستودع المؤلف والسنة والكلية ظاهرة في صفحة الغلاف.",
+      "doi": "",
+      "license": "قراءة وتنزيل مجانيان من المستودع الجامعي؛ ترخيص إعادة التوزيع غير مثبت.",
+      "edition": "",
+      "isbn": "",
+      "status": "qualified",
+      "full_text_opened": true,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "design": "",
+      "published_in_batch": false
+    },
+    {
+      "title": "English for the purpose of Medicine and Dentistry",
+      "url": "https://repo.knmu.edu.ua/items/f622da4e-8539-4fad-a1dc-bd14bb86af22",
+      "status": "duplicate",
+      "full_text_opened": true,
+      "reason": "مطابقة مع مدخل في الفهرس الكامل.",
+      "next": "",
+      "evidence_url": "",
+      "web_ref": "turn123494236view0",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "language": null,
+      "existing_ids": [
+        "knmu-korneyko-medical-english-terminology-2024"
+      ],
+      "published_in_batch": false
+    },
+    {
+      "title": "HELP2 — Medical English learning modules",
+      "url": "https://help2project.eu/moodle/course/index.php?categoryid=12",
+      "status": "deferred",
+      "full_text_opened": false,
+      "reason": "مشروع أوروبي أكاديمي، لكن رابط متن وحدة التواصل يحيل إلى تسجيل الدخول. صفحة الفهرس لا تتيح تحققًا من المتن.",
+      "next": "تحقق من النسخ المفتوحة دون تسجيل من موقع شركاء المشروع.",
+      "evidence_url": "",
+      "web_ref": "turn123494236view1",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "language": null,
+      "published_in_batch": false
+    },
+    {
+      "title": "Medical Histology Open Textbook — OpenALG",
+      "url": "https://alg.manifoldapp.org/projects/psio-6510-au",
+      "status": "duplicate",
+      "full_text_opened": false,
+      "reason": "رابط النص الأصلي يحيل إلى augusta-interactive-histology-atlas-ii-2025 الموجود في الفهرس.",
+      "next": "",
+      "evidence_url": "",
+      "web_ref": "turn100371503view0",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "language": null,
+      "published_in_batch": false
+    },
+    {
+      "title": "Histology at Yale — MedCell",
+      "url": "https://medcell.org/histology/histology.php",
+      "status": "deferred",
+      "full_text_opened": true,
+      "reason": "فُتحت وحدتا النسيج الطلائي والجهاز العصبي، لكن الانتماء الجامعي والحقوق غير مؤكدين من مصدر رسمي مستقل.",
+      "next": "طابق الإسناد مع صفحة رسمية في Yale وأعد التحقق من الوحدة.",
+      "evidence_url": "",
+      "web_ref": "turn168254616view2",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "language": null,
+      "published_in_batch": false
+    },
+    {
+      "title": "Principles of Nutrition Textbook, Third Edition",
+      "url": "https://oer.galileo.usg.edu/health-textbooks/5/",
+      "status": "deferred",
+      "full_text_opened": false,
+      "reason": "صفحة الطبعة الثالثة تحيل إلى مواد مصاحبة وكتاب Zimmerman بعنوان مختلف. رابط تنزيل الطبعة الثانية لم يعد بملف PDF في الفحص المباشر.",
+      "next": "تحقق من النص المطابق لهذه الطبعة مع بيانات الناشر.",
+      "evidence_url": "",
+      "web_ref": "turn810629534view2",
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "language": null,
+      "published_in_batch": false
+    },
+    {
       "title": "مقياس علم التشريح ووظائف الأعضاء 1",
       "url": "https://depot.univ-msila.dz/items/5a3b1761-8203-43e2-8982-d114f94b3e2e",
       "status": "duplicate",
@@ -4064,6 +4243,81 @@
       "tracks": [
         "d"
       ]
+    },
+    {
+      "id": "wur-mars-kruijssen-sensory-nutrition-2025",
+      "title": "Sensory Nutrition: the role of sensory properties of foods in nutrition and health",
+      "title_ar": "التغذية الحسية — أثر خصائص الطعام الحسية في التغذية والصحة",
+      "publisher": "Wageningen University & Research",
+      "authors": "Monica Mars؛ Merel van der Kruijssen",
+      "year": 2025,
+      "type": "book",
+      "language": "en",
+      "url": "https://pressbooks.pub/sensoryscience/",
+      "evidence_url": "https://pressbooks.pub/sensoryscience/chapter/the-basic-tastes/",
+      "download_url": "",
+      "web_ref": "turn490264818view3",
+      "subjects": [
+        "الشم والتذوق",
+        "سلوك تناول الطعام",
+        "اختيار الغذاء والشبع"
+      ],
+      "courses": [
+        "CRS-010",
+        "CRS-018"
+      ],
+      "summary_ar": "كتاب جامعي كامل عن فسيولوجيا الشم والتذوق وخصائص الطعام الحسية وصلتها بالاختيار الغذائي وسلوك الأكل والشبع؛ يتضمن أسئلة للمراجعة.",
+      "summary_en": "Complete university textbook on taste, olfaction and other food properties in food choice, eating behaviour and satiety, with quizzes.",
+      "partial_ar": "دعم جزئي في وظائف الشم والتذوق واختيار الغذاء. صُمم لطلاب التغذية ويصلح كمادة منتقاة، ويُستعان بمراجع المقرر للحميات العلاجية.",
+      "evidence": "فُتح ملف الناشر الكامل في عارض الويب (114 صفحة)، كما فُتح فصل التذوق بصيغة HTML. تحققت بيانات المؤلفتين وحقوق النشر بالناشر وبموقع الجامعة. الرابط المستخدم للقراءة هو الكتاب على الويب.",
+      "doi": "",
+      "license": "CC BY-NC 4.0",
+      "edition": "",
+      "isbn": "",
+      "status": "qualified",
+      "full_text_opened": true,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "design": ""
+    },
+    {
+      "id": "msila-sghiri-principles-nutrition-ar-2025",
+      "title": "أسس التغذية",
+      "title_ar": "أسس التغذية — مطبوعة جامعية عربية",
+      "publisher": "جامعة محمد بوضياف بالمسيلة · معهد علوم وتقنيات النشاطات البدنية والرياضية",
+      "authors": "رابح صغيري",
+      "year": 2025,
+      "type": "book",
+      "language": "ar",
+      "url": "https://depot.univ-msila.dz/items/9c15dfce-fb3e-4543-a649-3fd18190dfbf",
+      "evidence_url": "https://depot.univ-msila.dz/bitstreams/07d0e8ba-6e24-4255-ae5b-489c7bedbb50/download#page=7",
+      "download_url": "https://depot.univ-msila.dz/bitstreams/07d0e8ba-6e24-4255-ae5b-489c7bedbb50/download",
+      "web_ref": "turn949378368view1",
+      "subjects": [
+        "العناصر الغذائية الكبرى والصغرى",
+        "مصادر الطاقة",
+        "مفاهيم التغذية"
+      ],
+      "courses": [
+        "CRS-018"
+      ],
+      "summary_ar": "مطبوعة عربية لمقرر جامعي تناقش المغذيات والطاقة والفيتامينات والمعادن، ثم تطبيقات مرتبطة بالنشاط البدني.",
+      "summary_en": "Complete Arabic university course publication introducing nutrients, energy sources, vitamins and minerals before their application to physical activity.",
+      "partial_ar": "دعم جزئي لمفاهيم التغذية ومصادر الطاقة والمغذيات. يقتصر الاستخدام الدراسي المقترح على أبواب الأساسيات، ويُرجع إلى مراجع التمريض في المقادير المرجعية والحميات العلاجية.",
+      "evidence": "فُتح رابط التنزيل الرسمي ونُزّل PDF كاملًا من 122 صفحة، ثم فُحصت صفحات المقدمة والغذاء والعناصر؛ أكدت بيانات المستودع المؤلف والسنة والكلية ظاهرة في صفحة الغلاف.",
+      "doi": "",
+      "license": "قراءة وتنزيل مجانيان من المستودع الجامعي؛ ترخيص إعادة التوزيع غير مثبت.",
+      "edition": "",
+      "isbn": "",
+      "status": "qualified",
+      "full_text_opened": true,
+      "track": "e",
+      "tracks": [
+        "e"
+      ],
+      "design": ""
     },
     {
       "id": "roussi-mena-clinical-nursing-education-review-2026",
@@ -6438,11 +6692,65 @@
     }
   },
   "next_priority_ar": [
-    "إعادة التحقق من المؤهل المتبقي وتحديد أهم فجوات سلامة الدواء والتقويم السريري في ضوء المقررات.",
+    "إعادة التحقق من المؤهل المتبقي بدءًا بكتابي أسس التغذية بالعربية والتغذية الحسية بالإنجليزية، ومواصلة تغطية سلامة الدواء والتقويم السريري.",
     "مواصلة متابعة المصادر العربية ذات العلاقة بالرعاية والأسرة والصحة المجتمعية."
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
-    "course_mapping": "partial course-level support"
+    "publication_status": "published",
+    "course_mapping": "partial course-level support",
+    "public_verification": {
+      "verified_at": "2026-12-22T15:55:09+02:00",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "matched_file_count": 71,
+      "files": [
+        {
+          "ok": true,
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "sha256": "23dcab888132b72861e7d0f40d7d90f0ae79b68cff165838077263d58910130e"
+        },
+        {
+          "ok": true,
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+          "sha256": "904b06926b6462d2aa5f58c9da1b834ed62e96f7ab2bce5118082eae1e1d5f9f"
+        },
+        {
+          "ok": true,
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "sha256": "609401b624265a2d1f726e71cebd5cae149a903a0e9500954cc635c6e5b11472"
+        },
+        {
+          "ok": true,
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "sha256": "c3dc5096a8a800f089ed1919dd68ac44daf4a8f0b0ee37e27d6d68b076f76901"
+        },
+        {
+          "ok": true,
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "sha256": "f4fe231e01e9be4bb47f38b2e5028946080e0a2a543fda779a8118694d0463a0"
+        },
+        {
+          "ok": true,
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-58.js?v=20261222-1",
+          "sha256": "864b06c5767a3572a0bea113c0dc7203c15bd57262c210263c38ccba9d4ba4b5"
+        },
+        {
+          "ok": true,
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261222.json",
+          "sha256": "ef9120b6edfc9952fb7ba80ae0b07835674fe52b8026106469b6de1c2e51ae5f"
+        }
+      ],
+      "render_tests": {
+        "rendered": 40,
+        "resources": 4399,
+        "open_papers": 448,
+        "metrics_links": 40,
+        "csv_rows": 4399,
+        "saved_listing_loaded": true
+      },
+      "commit": "3871a57b81365170a906528adbb8d1eede1c705f",
+      "pages_run_id": 51074846394,
+      "pages_run_url": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/51074846394",
+      "evidence_scope_ar": "بصمات النسخة العامة عند النشر الأول للدفعة. حُدّثت الإحصاءات الختامية والتوثيق بعد هذا التحقق."
+    }
   }
 }
