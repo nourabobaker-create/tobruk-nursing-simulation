@@ -124,6 +124,9 @@ const SignKidsCommunityArt = (() => {
     card('sunset', 'time', 177, 'المغرب', 'Sunset',
       'اجعل يدك اليسرى مفتوحة وشبه أفقيّة فوق اليمنى. وجّه أطراف أصابع اليدين نحو بعضهما، كما في الرسم.',
       'Hold your open left hand almost horizontal above your right. Point the fingertips of the two hands towards each other, as shown.'),
+    card('isha', 'time', 177, 'العشاء', 'Isha (night prayer time)',
+      'مدّ يدك اليسرى أفقيًا أمام صدرك وراحتها إلى أسفل. أبقِها ثابتة عند علامة ⊗. اجمع أطراف أصابع اليمنى إلى أعلى تحت اليسرى، وأنزل اليمنى من النقطة في اتجاه السهم.',
+      'Hold your left hand flat in front of your chest, palm down. Keep it still at the ⊗ mark. Bring your right fingertips together pointing up below your left hand. Move the right hand down from the dot, following the arrow.'),
     card('black', 'colors', 227, 'أسود', 'Black',
       'قرّب قبضة يدك اليمنى من جانب الوجه وحرّكها حوله في دائرة باتجاه السهم.',
       'Bring your right fist beside your face and move it in a circle in the direction of the arrow.'),
@@ -416,6 +419,19 @@ const SignKidsCommunityArt = (() => {
       ${sleeve('186 144', '214 192', '182 153')}${hand('flat', 182, 153, leftAngle, false, .95, leftAngle === 0 ? 1 : .55)}`;
   }
 
+  function isha() {
+    return `${body(150)}${face(150)}
+      ${sleeve('186 144', '218 188', '185 134')}${hand('flat', 185, 134, -88, true, .97, .51)}
+      ${sleeve('116 144', '98 207', '135 198')}
+      <path d="M126 198Q122 190 129 184L143 173Q146 170 148 173Q152 171 153 176Q159 176 158 183Q159 191 151 196L140 202Z"
+        fill="${palette.skin}" stroke="${palette.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M136 190Q144 183 148 175M143 191Q150 185 153 178"
+        fill="none" stroke="${palette.detail}" stroke-width="1.65" stroke-linecap="round"/>
+      ${stationary(207, 154)}
+      <circle cx="147" cy="141" r="3.4" fill="${palette.motion}"/>
+      ${move('M147 141V167', 147, 169, 90)}`;
+  }
+
   function timeByMouth(isYear) {
     const wrist = isYear ? 91 : 123;
     return `${body(187)}${face(181, 'side')}${sleeve('150 142', '104 199', `${wrist} 153`)}
@@ -510,7 +526,7 @@ const SignKidsCommunityArt = (() => {
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
     saturday, sunday, monday, tuesday, wednesday, thursday, friday,
     'clock-time': clockTime, minute: () => timeByMouth(false), year: () => timeByMouth(true),
-    noon: () => timeOfDay(0), afternoon: () => timeOfDay(-49), sunset: () => timeOfDay(-84),
+    noon: () => timeOfDay(0), afternoon: () => timeOfDay(-49), sunset: () => timeOfDay(-84), isha,
     black, brown, blue, red, white, green, yellow, pink, grey, 'orange-colour': orange, silver, purple,
   };
 
