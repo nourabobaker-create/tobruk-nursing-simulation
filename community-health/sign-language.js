@@ -418,6 +418,15 @@ const SignLanguageLessons = (() => {
       feedback: ['أحسنت! في «ممحاة» تتّبع السبّابة سهمًا متقطّعًا على راحة اليد. في «مسطرة» تشير السبّابة إلى أسفل فوق السبّابة الأخرى، وفي «كرّاسة» تظهر راحَتان مفتوحتان.', 'Well done! For “Eraser”, the index finger follows a dashed arrow on the palm. For “Ruler”, the index finger points down above the other index finger. For “Notebook”, both palms are open.'],
     },
     {
+      id: 'thunder-at-school',
+      title: ['صوت الرعد', 'A clap of thunder'],
+      prompt: ['سمع صديقك صوت الرعد وهو في الصفّ وشعر بالخوف. أيّ رسم يُظهر إشارة «خائف»؟', 'Your friend hears thunder while in class and feels afraid. Which drawing shows the sign for “Afraid”?'],
+      choices: ['happy', 'afraid'],
+      answer: 'afraid',
+      retry: ['ابحث عن إصبعين يشيران إلى راحة اليد اليسرى الثابتة عند علامة ⊗.', 'Look for two fingers pointing down towards the left palm, held still at the ⊗ mark.'],
+      feedback: ['أحسنت! في «خائف» تبقى راحة اليسرى إلى أعلى، وتتحرّك السبّابة والوسطى اليمنيان ذهابًا وإيابًا فوقها. في «سعيد» تبتعد اليدان المفتوحتان نحو الجانبين.', 'Well done! For “Afraid”, the left palm stays facing up while the right index and middle fingers move back and forth above it. For “Happy”, the two open hands move out to the sides.'],
+    },
+    {
       id: 'snack',
       title: ['استراحة صغيرة', 'A short break'],
       prompt: ['عطشت بعد اللعب ورأيت كوبًا. أيّ رسم يمثّل كلمة «ماء»؟', 'You are thirsty after playing and see a cup. Which drawing shows the sign for “Water”?'],
@@ -605,6 +614,7 @@ const SignLanguageLessons = (() => {
       'a-guest': '<path d="M123 123h80m-63 0v13m47-13v13" fill="none" stroke="#946237" stroke-width="3" stroke-linecap="round"/><path d="M141 96h16l-2 22h-12zm29 0h16l-2 22h-12z" fill="#fff7d4" stroke="#486787" stroke-width="2"/>',
       'school-toilet': '<path d="M141 130V70h43v60z" fill="#c5dbf1" stroke="#486787" stroke-width="2.5"/><path d="M151 86h23v17h-23z" fill="#fff7d4" stroke="#486787" stroke-width="2"/><circle cx="175" cy="116" r="3" fill="#486787"/>',
       reading: '<path d="M126 85q19-7 35 2 16-9 35-2v36q-19-7-35 2-16-9-35-2z" fill="#fff7d4" stroke="#486787" stroke-width="2.5" stroke-linejoin="round"/><path d="M161 87v36m-28-26q10-3 21 2m14 0q12-5 21-2" fill="none" stroke="#486787" stroke-width="2" stroke-linecap="round"/>',
+      'thunder-at-school': '<path d="M126 90q-2-12 12-15 3-15 19-15 15 0 19 13 18-2 21 12 3 13-11 16h-49q-11-1-11-11z" fill="#d0dbe9" stroke="#486787" stroke-width="2.5"/><path d="m166 96-10 17h10l-7 15 23-23h-13l6-9z" fill="#ffdb85" stroke="#946237" stroke-width="2" stroke-linejoin="round"/>',
       snack: '<path d="M127 108h67v14h-67z" fill="#e5b78a"/><path d="M151 76h32l-5 31h-22z" fill="#fff" stroke="#486787" stroke-width="2"/><path d="M153 88q7 3 15 0t13 0l-3 18h-22z" fill="#76c3dd"/>',
       fruit: '<path d="M126 110h73l-13 20h-47z" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><circle cx="162" cy="91" r="19" fill="#f4a64e" stroke="#9e542f" stroke-width="2.5"/><path d="M163 73q6-17 21-10-4 11-21 10z" fill="#6da471" stroke="#486e52" stroke-width="2"/>',
       'set-the-table': '<path d="M122 117h83" stroke="#946237" stroke-width="4" stroke-linecap="round"/><ellipse cx="164" cy="109" rx="24" ry="7" fill="#fff7d4" stroke="#486787" stroke-width="2.5"/><path d="M133 89v23m-6-23v8q6 8 12 0v-8" fill="none" stroke="#486787" stroke-width="2.5" stroke-linecap="round"/>',
