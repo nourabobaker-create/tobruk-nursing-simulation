@@ -79,6 +79,7 @@ const SignLanguageLessons = (() => {
   };
   const aboveBelowComparison = { id: 'signKidsAboveBelow', choices: ['above', 'below'], answer: 'below' };
   const redWhiteGreenComparison = { id: 'signKidsRedWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' };
+  const sunsetIshaComparison = { id: 'signKidsSunsetIsha', choices: ['sunset', 'isha'], answer: 'isha' };
   const numberComparisons = [
     { id: 'signKidsFourFive', textKey: 'fourFive', choices: ['four', 'five'], answer: 'five' },
     { id: 'signKidsThreeTha', textKey: 'threeTha', choices: ['letter-tha', 'three'], answer: 'three' },
@@ -185,6 +186,12 @@ const SignLanguageLessons = (() => {
           prompt: 'يلعب صديقك تنس الطاولة. أيّ رسم يمثّل «تنس الطاولة»؟ ابحث عن علامة اليد الثابتة ⊗.',
           retry: 'ابحث عن اليد اليسرى الممدودة والثابتة عند علامة ⊗. جرّب الرسم الآخر.',
           correct: 'أحسنت! في «تنس الطاولة» تبقى اليسرى ثابتة وتتحرّك اليمنى إلى الأمام. في «كرة التنس» تتبع اليمنى سهمًا مقوّسًا إلى أسفل.',
+        },
+        sunsetIsha: {
+          title: 'المغرب أم العشاء؟',
+          prompt: 'تريد التعرّف على إشارة وقت العشاء. أيّ رسم يُظهرها؟ انظر إلى اليد اليمنى والسهم.',
+          retry: 'ابحث عن أصابع اليمنى المتجمّعة تحت اليد اليسرى، وعن سهم يبدأ من نقطة ويتّجه إلى أسفل.',
+          correct: 'أحسنت! في «العشاء» تبقى اليسرى ثابتة عند علامة ⊗ وتنزل اليمنى باتّجاه السهم. في «المغرب» تظهر اليمنى ممدودة تحت اليسرى شبه الأفقيّة.',
         },
         time: {
           title: 'السبت أم الخميس؟',
@@ -320,6 +327,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Your friend is playing table tennis. Which drawing shows “Table tennis”? Look for the still-hand mark ⊗.',
           retry: 'Look for the flat left hand with the ⊗ mark. Try the other drawing.',
           correct: 'Well done! For “Table tennis”, the left hand stays still and the right hand moves forward. For “Tennis”, the right hand follows a curved arrow downwards.',
+        },
+        sunsetIsha: {
+          title: 'Sunset or Isha?',
+          prompt: 'Which drawing shows Isha, the night prayer time? Look at the right hand and the arrow.',
+          retry: 'Look for the right fingertips grouped below the left hand, with an arrow pointing down from a dot.',
+          correct: 'Well done! For Isha, the left hand stays still at the ⊗ mark and the right hand follows the arrow down. For Sunset, the right hand is extended below the almost horizontal left hand.',
         },
         time: {
           title: 'Saturday or Thursday?',
@@ -714,6 +727,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'alphabet' ? alphabetComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'places' ? contrast(aboveBelowComparison.choices, english, text.compare.aboveBelow, aboveBelowComparison.id) : ''}
       ${unit.id === 'colors' ? contrast(redWhiteGreenComparison.choices, english, text.compare.redWhiteGreen, redWhiteGreenComparison.id) : ''}
+      ${unit.id === 'time' ? contrast(sunsetIshaComparison.choices, english, text.compare.sunsetIsha, sunsetIshaComparison.id) : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? numberComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
@@ -804,6 +818,7 @@ const SignLanguageLessons = (() => {
     if (unit.id === 'numbers') numberComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'places') bindContrast(main, aboveBelowComparison.answer, text.compare.aboveBelow, aboveBelowComparison.id);
     if (unit.id === 'colors') bindContrast(main, redWhiteGreenComparison.answer, text.compare.redWhiteGreen, redWhiteGreenComparison.id);
+    if (unit.id === 'time') bindContrast(main, sunsetIshaComparison.answer, text.compare.sunsetIsha, sunsetIshaComparison.id);
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
 
