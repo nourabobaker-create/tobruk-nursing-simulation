@@ -97,6 +97,9 @@ const SignKidsHomeArt = (() => {
     makeItem('spoon', 'ملعقة', 'Spoon', 48,
       'اقبض يدك اليمنى أمامك. اتّبع السهم المقوّس حتى تقرّب القبضة من فمك.',
       'Make a fist with your right hand in front of you. Follow the curved arrow to bring the fist towards your mouth.'),
+    makeItem('pitcher', 'إبريق', 'Jug', 49,
+      'اثنِ أصابع اليسرى قليلًا وأبقِها ثابتة عند علامة ⊗. اقبض يدك اليمنى فوق اليسرى وإلى جانبها. حرّك اليمنى في قوس إلى أسفل باتّجاه اليسرى، كما في السهم.',
+      'Hold your left hand with the fingers slightly curved and keep it still at the ⊗ mark. Make a fist with your right hand above and to the side of the left. Move the right hand down in an arc towards the left, following the arrow.'),
     makeItem('potato', 'بطاطا', 'Potato', 59,
       'ثبّت قبضتك اليسرى عند علامة ⊗. مدّ سبّابة اليمنى إلى الأمام فوق القبضة، ثم حرّك اليمنى نحو جسمك حتى الخطّ القصير.',
       'Keep your left fist still at the ⊗ mark. Point your right index finger forwards above the fist, then move your right hand back towards your body as far as the short line.'),
@@ -276,6 +279,10 @@ const SignKidsHomeArt = (() => {
       ${arm(110, 146, 63, 112, 95, 115)}${hand('forkTines', 95, 115, -5, 1, .91)}`],
     spoon: [() => `${profile(185)}${arm(135, 150, 63, 179, 90, 125)}${hand('fist', 90, 124, -9, 1, .95)}
       ${arrow('M85 150q38-2 60-49', 146, 99, -61)}`],
+    pitcher: [() => `${front(153)}
+      ${arm(200, 149, 230, 177, 230, 193)}${hand('curvedFlat', 230, 192, -82, -1, .84)}
+      ${arm(106, 150, 65, 159, 105, 132)}${hand('fist', 105, 132, 102, 1, .91)}
+      ${arrow('M137 128Q172 128 207 175', 207, 175, 54)}${stillHand(229, 190)}`],
     potato: [() => `${profile(193)}${arm(226, 154, 205, 201, 111, 184)}
       ${hand('fist', 110, 183, -90, -1, .85)}${stillHand(121, 185)}
       ${arm(142, 146, 128, 161, 103, 154)}${hand('index', 103, 154, -93, 1, .78)}
