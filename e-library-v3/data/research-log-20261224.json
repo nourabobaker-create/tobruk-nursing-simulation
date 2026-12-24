@@ -91,18 +91,18 @@
       "CRS-049"
     ],
     "link_or_edition_updates": 0,
-    "seven_day_published_total": 249,
+    "seven_day_published_total": 289,
     "seven_day_published_by_type": {
-      "guide": 119,
-      "book": 41,
-      "tool": 31,
-      "paper": 56,
+      "guide": 137,
+      "book": 50,
+      "tool": 36,
+      "paper": 64,
       "article": 1,
       "chapter": 1
     },
     "seven_day_published_by_language": {
-      "en": 183,
-      "ar": 61,
+      "en": 213,
+      "ar": 71,
       "multi": 5
     }
   },
@@ -145,9 +145,9 @@
     },
     {
       "date": "2026-12-24",
-      "published": null,
-      "confirmed_log": false,
-      "confirmed_runs": 0
+      "published": 40,
+      "confirmed_log": true,
+      "confirmed_runs": 1
     }
   ],
   "search_matrix": [
@@ -394,11 +394,19 @@
     "موضع العناوين": "source-report.html#search-20261224",
     "مقارنة بالهدف": "40 من هدف 25–40، منها 26 كتابًا كاملًا أو دليلًا موسعًا من هدف 8–12.",
     "الاستبعاد والتأجيل": "أعمال وصيغ مدرجة سابقًا، وعناوين لم يثبت متنها أو نطاقها التعليمي، ومواد دون مراجعة مثبتة أو لم تحسم إتاحتها.",
-    "حالة النشر": "بانتظار مطابقة النسخة العامة.",
+    "حالة النشر": "نُشرت الدفعة وطُوبق محتوى 73 ملفًا مع النسخة العامة. اختُبرت 40 بطاقة، والبحث ومعرفات قياس الفتح والحفظ المحلي وتصدير الفهرس بتشغيل الشيفرة في محاكاة واجهة.",
     "الجولة التالية": [
       "إعادة فحص المرشحين المؤهلين المتبقين، مع متابعة الروابط المؤسسية العربية التي تعذر تنزيلها مباشرة.",
       "مواصلة دعم مقررات السنة الأولى ومهارات التقييم والإجراءات والتواصل مع المريض."
-    ]
+    ],
+    "دليل النشر": {
+      "المكتبة": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "تقرير المصادر": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html#search-20261224",
+      "GitHub Pages": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/51598897685"
+    },
+    "حصيلة سبعة أيام": "289 إضافة موثقة من 18 إلى 24 ديسمبر 2026.",
+    "حدود التحقق": "سجل الروابط يفرّق بين فتح المتن في الويب والتنزيل المباشر الذي استجاب بتوقيع PDF.",
+    "الدفعة التكميلية السابقة": "طُوبق سجل الدفعة التكميلية المنشورة في 20 ديسمبر مع النسخة العامة. شمل حساب الأسبوع إضافاتها التسع."
   },
   "candidates": [
     {
@@ -8158,8 +8166,59 @@
     }
   },
   "validation": {
-    "publication_status": "pending_public_verification",
+    "publication_status": "published",
     "baseline_mapping_rows": 126,
-    "course_mapping": "partial course-level support"
+    "course_mapping": "partial course-level support",
+    "public_verification": {
+      "checked_at": "2026-12-24T15:55:44+02:00",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "matched_files": 73,
+      "files": {
+        "README.md": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "sha256": "3e296a824625555bc55a3b4fa22b8aa7be143274539145e15242f2d7c0ee33c1"
+        },
+        "index.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+          "sha256": "385842442c87af9e1949efee4831f9427bbbddc48c9e91957b9a4c911acbaed5"
+        },
+        "data/source-report.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "sha256": "5aeb684a67cca62f5da0af4f253271e28e7fd2e88ea6d862e2f7fe0daefdf774"
+        },
+        "data/research-papers.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "sha256": "79ceaa5ef88ed2bb1cd78767011da36d1ec39025d2659ac9f6fa2075c7fedaa1"
+        },
+        "data/catalog.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "sha256": "ac6c36ca45b1ff408cc776a5aa4a5032f0d23cb67ea8ebef11dee80c73a7fa2b"
+        },
+        "data/resources-60.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-60.js?v=20261224-1",
+          "sha256": "6b0a638e1c36e2d5c71f6cd0ef05c9270939f38208047539c4f094e4d4af0635"
+        },
+        "data/research-log-20261224.json": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261224.json",
+          "sha256": "c7b57ebc810c7b8ccd47b393a9beb305e8482cc0b1037603a2b1e6c218062396"
+        }
+      },
+      "render": {
+        "resources": 4479,
+        "cards": 40,
+        "metrics": 40,
+        "local_saved": true,
+        "csv_export": true,
+        "test": "DOM simulation of production JS"
+      },
+      "commit": "08633e720f8aab345ff894b02301cdbc0fee0726",
+      "workflow_id": 51598897685,
+      "scope_ar": "بصمات النسخة العامة الأولى قبل إضافة دليل التحقق إلى سجل الجولة.",
+      "links": {
+        "المكتبة": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+        "تقرير المصادر": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html#search-20261224",
+        "GitHub Pages": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/51598897685"
+      }
+    }
   }
 }
