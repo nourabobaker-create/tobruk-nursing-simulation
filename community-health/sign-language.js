@@ -80,6 +80,7 @@ const SignLanguageLessons = (() => {
   const aboveBelowComparison = { id: 'signKidsAboveBelow', choices: ['above', 'below'], answer: 'below' };
   const redWhiteGreenComparison = { id: 'signKidsRedWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' };
   const sunsetIshaComparison = { id: 'signKidsSunsetIsha', choices: ['sunset', 'isha'], answer: 'isha' };
+  const spoonJugComparison = { id: 'signKidsSpoonJug', choices: ['spoon', 'pitcher'], answer: 'pitcher' };
   const numberComparisons = [
     { id: 'signKidsFourFive', textKey: 'fourFive', choices: ['four', 'five'], answer: 'five' },
     { id: 'signKidsThreeTha', textKey: 'threeTha', choices: ['letter-tha', 'three'], answer: 'three' },
@@ -180,6 +181,12 @@ const SignLanguageLessons = (() => {
           prompt: 'تدحرجت الكرة تحت الكرسي. أيّ رسم يمثّل كلمة «تحت»؟ قارن ارتفاع اليد اليمنى باليسرى.',
           retry: 'ابحث عن الرسم الذي فيه اليد اليمنى أسفل اليد اليسرى.',
           correct: 'أحسنت! في «تحت» تكون اليمنى أسفل اليسرى. في «فوق» تكون اليمنى أعلى اليسرى، وتبقى اليسرى ثابتة عند علامة ⊗.',
+        },
+        spoonJug: {
+          title: 'إبريق أم ملعقة؟',
+          prompt: 'ترى إبريق الماء على المائدة. أيّ رسم يُظهر إشارة «إبريق»؟ لاحظ اتجاه السهم المقوّس.',
+          retry: 'ابحث عن السهم الذي ينزل نحو اليد اليسرى الثابتة عند علامة ⊗.',
+          correct: 'أحسنت! في «إبريق» تتّجه القبضة اليمنى إلى أسفل نحو اليسرى الثابتة. في «ملعقة» تتّجه القبضة اليمنى إلى أعلى نحو الفم.',
         },
         daily: {
           title: 'كرة التنس أم تنس الطاولة؟',
@@ -321,6 +328,12 @@ const SignLanguageLessons = (() => {
           prompt: 'The ball rolled under the chair. Which drawing shows “Below”? Compare the height of the right hand with the left.',
           retry: 'Look for the drawing with the right hand lower than the left.',
           correct: 'Well done! For “Below”, the right hand is under the left hand. For “Above”, the right hand is higher and the left hand stays still at the ⊗ mark.',
+        },
+        spoonJug: {
+          title: 'Jug or spoon?',
+          prompt: 'You see a water jug on the table. Which drawing shows the sign for “Jug”? Look at where the curved arrow points.',
+          retry: 'Look for an arrow curving down towards the left hand, held still at the ⊗ mark.',
+          correct: 'Well done! For “Jug”, the right fist moves down towards the still left hand. For “Spoon”, the right fist moves up towards the mouth.',
         },
         daily: {
           title: 'Tennis or table tennis?',
@@ -738,6 +751,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'places' ? contrast(aboveBelowComparison.choices, english, text.compare.aboveBelow, aboveBelowComparison.id) : ''}
       ${unit.id === 'colors' ? contrast(redWhiteGreenComparison.choices, english, text.compare.redWhiteGreen, redWhiteGreenComparison.id) : ''}
       ${unit.id === 'time' ? contrast(sunsetIshaComparison.choices, english, text.compare.sunsetIsha, sunsetIshaComparison.id) : ''}
+      ${unit.id === 'family' ? contrast(spoonJugComparison.choices, english, text.compare.spoonJug, spoonJugComparison.id) : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? numberComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
@@ -829,6 +843,7 @@ const SignLanguageLessons = (() => {
     if (unit.id === 'places') bindContrast(main, aboveBelowComparison.answer, text.compare.aboveBelow, aboveBelowComparison.id);
     if (unit.id === 'colors') bindContrast(main, redWhiteGreenComparison.answer, text.compare.redWhiteGreen, redWhiteGreenComparison.id);
     if (unit.id === 'time') bindContrast(main, sunsetIshaComparison.answer, text.compare.sunsetIsha, sunsetIshaComparison.id);
+    if (unit.id === 'family') bindContrast(main, spoonJugComparison.answer, text.compare.spoonJug, spoonJugComparison.id);
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
 
