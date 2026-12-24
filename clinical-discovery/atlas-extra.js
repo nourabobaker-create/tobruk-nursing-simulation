@@ -157,3 +157,16 @@ add(
   '1 · Ear speculum (cone-shaped tip). 2 · Viewing window. 3 · Handle. The word speculum on this instrument refers to the cone alone.|1 · قمع الأذن (الطرف المخروطي). 2 · نافذة الرؤية. 3 · المقبض. تشير كلمة speculum في هذا الجهاز إلى القمع وحده.',
   ['otoscopyMedline'], {checked: '22 Dec 2026|22 ديسمبر 2026'}
 );
+
+window.ATLAS_SOURCES.spacerSussex = [
+  'University Hospitals Sussex NHS Foundation Trust · Metered dose inhalers with an aerochamber spacer',
+  'https://www.uhsussex.nhs.uk/resources/inhaler-technique-metered-dose-inhalers-with-aerochamber-spacer/'
+];
+add(
+  'inhaler-spacer', 'devices', 'Inhaler spacer|حجرة المباعدة للبخّاخ', 'inhaler-spacer',
+  'On a skills-lab tray, a pressurised metered-dose inhaler sits beside a hollow chamber. Both have a mouthpiece. When the two devices are paired, which mouthpiece faces the person?|على صينية الأدوات في معمل المهارات بخّاخ مضغوط محدّد الجرعة وبجواره حجرة مجوّفة. لكلٍّ منهما قطعة فم. عند توصيلهما، أيّ قطعة فم تتجه نحو الشخص؟',
+  'A compatible metered-dose inhaler releases a spray into the spacer. The chamber holds the spray briefly so the person can breathe the medicine in through the mouthpiece at its far end.|يطلق البخّاخ محدّد الجرعة المتوافق رذاذ الدواء داخل حجرة المباعدة. تحتفظ الحجرة بالرذاذ فترة قصيرة ليتمكّن الشخص من استنشاقه عبر قطعة الفم في طرفها المقابل.',
+  'Trace the route in the drawing. The inhaler mouthpiece (1) fits into the opening in the back of the spacer (2). The person breathes through the spacer mouthpiece (3). The gap in the drawing shows where the two pieces join.|تتبّع المسار في الرسم. تدخل قطعة فم البخّاخ (1) في فتحة التوصيل خلف حجرة المباعدة (2). ويستنشق الشخص الدواء عبر قطعة فم الحجرة (3). تظهر مسافة صغيرة في الرسم لتوضيح موضع اتصال القطعتين.',
+  '1 · Inhaler mouthpiece. 2 · Inhaler port on the chamber. 3 · Spacer mouthpiece. Open the related inhaler card to identify the medicine canister.|1 · قطعة فم البخّاخ. 2 · فتحة توصيل البخّاخ بالحجرة. 3 · قطعة فم حجرة المباعدة. انتقل إلى بطاقة البخّاخ للتعرّف إلى عبوة الدواء.',
+  ['spacerSussex'], {checked: '24 Dec 2026|24 ديسمبر 2026', related: ['inhaler']}
+);
