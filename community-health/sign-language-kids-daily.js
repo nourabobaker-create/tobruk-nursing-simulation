@@ -132,6 +132,9 @@ const SignKidsDailyArt = (() => {
       ${arms('195 143', '226 194', '143 166')}${hand('flatThumb', 143, 166, -12, true, true)}
       ${arms('106 145', '83 189', '107 175')}${hand('point', 107, 175, -13)}
       ${arrow('M150 140l38 9', [[150,140,193],[188,149,13]], true)}`,
+    'board-eraser': () => `${person(175)}
+      ${arms('126 145', '75 183', '90 104')}${hand('fist', 90, 104, -69)}
+      ${arrow('M69 65H120', [[69,65,180],[120,65,0]], true)}`,
     'school-question': () => `${person(174)}${arms('136 139', '88 178', '91 122')}
       ${hand('point', 91, 122, -85, false, true)}
       <text x="88" y="60" fill="${palette.outline}" font-size="27" font-weight="700" text-anchor="middle">؟</text>`,
@@ -293,6 +296,9 @@ const SignKidsDailyArt = (() => {
     ['headache', 'health', 'صداع', 'Headache', 110, 'في اللقطة الأولى، وجّه سبّابة اليمنى إلى صدغك الأيمن. في اللقطة الثانية، افتح اليد بجانب الوجه والأصابع متباعدة وراحة اليد للأمام. اتّبع السهم المتقطّع إلى أعلى وأسفل.', 'In panel 1, point your right index finger at your right temple. In panel 2, open the hand beside your face, fingers apart and palm forwards. Follow the dashed arrow up and down.'],
     ['camel', 'animals', 'جمل', 'Camel', 135, 'ضع يدك اليسرى تحت مرفق اليمنى. ارفع اليمنى أمام وجهك وأصابعها متقاربة وتشير إلى الأمام. حرّك اليمنى إلى الأمام والخلف على امتداد السهم المستقيم.', 'Place your left hand under your right elbow. Raise your right hand in front of your face, fingers together and pointing forwards. Move the right hand forwards and back along the straight arrow.'],
     ['duck', 'animals', 'بطّة', 'Duck', 135, 'قرّب يدك اليمنى من فمك، واجعل السبّابة والإبهام أمامك مثل منقار. افتح وأغلق الفراغ بينهما باتّباع السهم المتقطّع.', 'Bring your right hand to your mouth, with your index finger and thumb pointing forwards like a bill. Open and close the gap between them, following the dashed arrow.'],
+    ['board-eraser', 'school', 'ممحاة سبّورة', 'Board eraser', 78,
+      'ارفع يدك اليمنى بجانب وجهك واثنِ أصابعها في قبضة خفيفة. حرّك اليد يمينًا ويسارًا عدّة مرّات، كما يوضّح السهم المتقطّع ذو الرأسين.',
+      'Raise your right hand beside your face and curl the fingers into a loose fist. Move it side to side repeatedly, following the dashed double-headed arrow.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({
