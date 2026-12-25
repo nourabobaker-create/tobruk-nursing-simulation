@@ -424,11 +424,11 @@ const SignLanguageLessons = (() => {
     {
       id: 'eraser-at-school',
       title: ['ممحاة للكرّاسة', 'An eraser for the notebook'],
-      prompt: ['رسمتَ خطًّا بقلم الرصاص وتريد مسحه. أيّ رسم يُظهر إشارة «ممحاة»؟', 'You want to rub out a pencil line. Which drawing shows the sign for “Eraser”?'],
-      choices: ['ruler', 'eraser', 'notebook'],
+      prompt: ['تريد مسح خطّ بقلم الرصاص من كرّاستك. أيّ رسم يُظهر إشارة ممحاة القلم؟', 'You want to rub out a pencil line in your notebook. Which drawing shows the sign for a pencil eraser?'],
+      choices: ['ruler', 'eraser', 'board-eraser'],
       answer: 'eraser',
-      retry: ['ابحث عن السبّابة على راحة اليد الأخرى والسهم المتقطّع ذا الرأسين.', 'Look for the index finger on the other palm and a dashed arrow with two heads.'],
-      feedback: ['أحسنت! في «ممحاة» تتّبع السبّابة سهمًا متقطّعًا على راحة اليد. في «مسطرة» تشير السبّابة إلى أسفل فوق السبّابة الأخرى، وفي «كرّاسة» تظهر راحَتان مفتوحتان.', 'Well done! For “Eraser”, the index finger follows a dashed arrow on the palm. For “Ruler”, the index finger points down above the other index finger. For “Notebook”, both palms are open.'],
+      retry: ['انظر أين تتحرّك اليد اليمنى. في إشارة ممحاة القلم، تتحرّك السبّابة فوق راحة اليد اليسرى.', 'Look where the right hand moves. For the pencil eraser, the index finger moves across the left palm.'],
+      feedback: ['أحسنت! السهم المتقطّع ذو الرأسين يعني حركة متكرّرة ذهابًا وإيابًا في الإشارتين. في «ممحاة» القلم تتحرّك السبّابة فوق راحة اليسرى. في «ممحاة سبّورة» تتحرّك قبضة خفيفة بجانب الوجه.', 'Well done! Both dashed double-headed arrows show repeated back-and-forth movement. For the pencil eraser, the index finger moves across the left palm. For the board eraser, a loose fist moves beside the face.'],
     },
     {
       id: 'thunder-at-school',
