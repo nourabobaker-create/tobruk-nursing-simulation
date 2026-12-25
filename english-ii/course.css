@@ -38,3 +38,49 @@ button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:inherit}
 .panelMark{margin-top:16px;padding-top:8px;border-top:1px solid #dce8ef;text-align:center;font-size:.68rem;font-weight:850;color:#6a8292;letter-spacing:.01em}
 .panelMark span{display:block;direction:rtl;font-weight:800;margin-top:2px}
 .quizCard:after{content:"© 2026 Faculty of Nursing · Tobruk University  |  كلية التمريض · جامعة طبرق";display:block;margin-top:14px;padding-top:8px;border-top:1px solid #dce8ef;text-align:center;font-size:.68rem;font-weight:850;color:#6a8292}
+
+/* English II · bilingual simulations */
+#app,#english2-assessment,#english2-course-references,.lessonMain>section,.quizCard{scroll-margin-top:105px}
+.lessonGrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.panel,.lessonMain,.lessonMain>*,.side,.lessonLayout,.toolCard,.termSearch input{min-width:0}
+.lessonMain,.lessonGrid,.lessonLayout,.courseTools,.lessonCard,.side{overflow-wrap:anywhere}
+.toolJumps{display:flex;justify-content:center;gap:10px;margin-top:8px;flex-wrap:wrap}
+.toolJumps button{font-weight:700;color:var(--blue);background:transparent;border:0;text-decoration:underline;text-underline-offset:.2em}
+.reviewFlag{padding:10px 15px;border:1px solid #edd5a5;background:#fff9e9;color:#634b1a;font-size:.92rem;border-radius:12px;margin:10px 0 14px}
+.lessonMain>.reviewFlag{margin:0}
+.warmup{border-left:5px solid var(--accent)}
+.warmup .btn.primary{background:var(--accent);display:inline-block}
+.warmup details,.finalCase details{margin:12px 0;padding:10px 13px;background:#f3f6fa;border-radius:12px}
+.warmup summary,.finalCase summary{cursor:pointer;color:var(--accent);font-weight:750}
+.warmup .model,.finalCase .model{background:var(--accentLight)}
+.warmup textarea,.finalCase textarea{width:100%;display:block;background:#fff;border-radius:10px;border:1px solid #a7bfcd;padding:10px;resize:vertical;margin-top:6px}
+.warmup label,.finalCase label[for]{display:block;font-weight:650;margin-top:12px}
+.lessonHero:after,.hero:after{pointer-events:none}
+.lessonHero .arLesson,.hero .heroAr{text-align:right}
+.rights a{color:var(--blue)}
+.side{max-height:calc(100vh - 96px);overflow:auto}
+@media(max-width:1020px){
+ .lessonGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .lessonLayout,.lessonMain{grid-template-columns:minmax(0,1fr)}
+ .side{max-height:none;overflow:visible}
+}
+@media(max-width:720px){
+ .lessonGrid{grid-template-columns:1fr}
+ .topin{align-items:center;padding:7px 10px;gap:8px;flex-wrap:wrap}
+ .brand{gap:6px;width:100%;justify-content:center}
+ .brandText{text-align:center}.brandText strong{font-size:.8rem;line-height:1.2;display:block}
+ .brandText small{display:none}.brandAr{font-size:.75rem}
+ .toptools{justify-content:center;width:100%;gap:8px}
+ .toptools .btn:nth-child(2){display:inline-block}
+ .toptools .btn{padding:5px 10px;font-size:.86rem}
+ #app,#english2-assessment,#english2-course-references,.lessonMain>section,.quizCard{scroll-margin-top:118px}
+ .lessonMain .panel,.quizCard{padding:14px}
+ .lessonMain h2{font-size:1.23rem}
+ .lessonMain .dataTable{overflow-wrap:normal}
+ .lessonMain .dataTable td,.lessonMain .dataTable th{padding:7px}
+ .lessonMain .sectionTranslate{flex-shrink:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Keep the practice prompt above the companion, including on a small screen. */
+.lessonMain>.reviewFlag{order:-3}
+.lessonMain>.warmup{order:-2}

@@ -50,15 +50,46 @@ function panelSection(s,l,idx){
  return '<section class="panel '+esc(s.type)+'" id="sec-'+idx+'"><div class="kicker">Lesson '+l.number+'</div><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><h2>'+esc(s.title)+'</h2>'+tr+'</div><div class="arBlock">'+esc(s.ar||'')+'</div>'+inner+rights()+'</section>';
 }
 function quizHTML(l){
- return '<section class="quizCard" id="quiz"><div class="kicker">Interactive check</div><h3>Test your understanding</h3>'+l.quiz.map((q,i)=>'<div class="qitem" data-q="'+i+'"><b>'+(i+1)+'. '+esc(q.q)+'</b><div>'+q.choices.map((c,ci)=>'<label class="choice"><input type="radio" name="'+l.id+'q'+i+'" value="'+ci+'">'+esc(c)+'</label>').join('')+'</div><button class="btn checkQ" data-i="'+i+'">Check</button><div class="feedback" id="fb-'+l.id+'-'+i+'"></div></div>').join('')+rights()+'</section>';
+ return '<section class="quizCard" id="quiz"><div class="kicker">Interactive check</div><h3>Test your understanding</h3>'+l.quiz.map((q,i)=>'<div class="qitem" data-q="'+i+'"><b>'+(i+1)+'. '+esc(q.q)+'</b><div>'+q.choices.map((c,ci)=>'<label class="choice"><input type="radio" name="'+l.id+'q'+i+'" value="'+ci+'">'+esc(c)+'</label>').join('')+'</div><button class="btn checkQ" data-i="'+i+'">Check</button><div class="feedback" role="status" id="fb-'+l.id+'-'+i+'"></div></div>').join('')+rights()+'</section>';
 }
 function challengeHTML(l){
  return '<section class="panel challenge" id="spot"><div class="kicker">Spot what is wrong</div><h2>'+esc(l.spot.title)+'</h2><div class="promptBox">'+esc(l.spot.body)+'</div><button class="btn reveal" data-target="spotAns">Reveal reasoning</button><div class="answerBox" id="spotAns">'+esc(l.spot.answer)+'<div class="arBlock">'+esc(l.spot.ar)+'</div></div>'+rights()+'</section>';
 }
 function scenarioHTML(l){
- return '<section class="panel scenario" id="scenario"><div class="kicker">Decision point</div><h2>'+esc(l.scenario.title)+'</h2><p>'+esc(l.scenario.body)+'</p><div>'+l.scenario.choices.map((c,i)=>'<label class="choice"><input type="radio" name="'+l.id+'scenario" value="'+i+'">'+esc(c)+'</label>').join('')+'</div><button class="btn checkScenario">Check decision</button><div class="feedback" id="scenarioFb"></div><div class="arBlock">'+esc(l.scenario.ar)+'</div>'+rights()+'</section>';
+ return '<section class="panel scenario" id="scenario"><div class="kicker">Decision point</div><h2>'+esc(l.scenario.title)+'</h2><p>'+esc(l.scenario.body)+'</p><div>'+l.scenario.choices.map((c,i)=>'<label class="choice"><input type="radio" name="'+l.id+'scenario" value="'+i+'">'+esc(c)+'</label>').join('')+'</div><button class="btn checkScenario">Check decision</button><div class="feedback" role="status" id="scenarioFb"></div><div class="arBlock">'+esc(l.scenario.ar)+'</div>'+rights()+'</section>';
+}
+function warmup(l){
+ const t=l.starter;
+ if(!t)return '';
+ return `<section class="panel warmup" id="start"><div class="kicker">Try this first · 1 minute</div>
+ <h2>${esc(t.role)}</h2>
+ <button class="btn primary" id="listenClip" type="button">▶ Listen · استمع</button>
+ <span id="voiceStatus" class="small" role="status"></span>
+ <details class="scriptClip"><summary>Read the message · اقرأ النص</summary><p>“${esc(t.script)}”</p></details>
+ <p><strong>${esc(t.prompt)}</strong></p><div class="arBlock" lang="ar">${esc(t.ar)}</div>
+ <details><summary>What does the question ask? · افهم المطلوب</summary><p>${esc(t.hint)}</p></details>
+ <label for="firstTry">Say it aloud or try one sentence · جرّب إجابتك</label>
+ <textarea id="firstTry" rows="2" autocomplete="off" placeholder="Fictional details only · أمثلة افتراضية فقط"></textarea>
+ <details class="model"><summary>Compare your answer · قارن إجابتك</summary><p><b>${esc(t.model)}</b></p><p>${esc(t.reason)}</p></details>
+ </section>`;
+}
+function sources(l){
+ const unit=l.unit||'Intermediate Plus, Unit '+(l.number+2);
+ return `<div class="rights"><b>Faculty of Nursing · Tobruk University</b><br>Course topic · Cambridge English for Nursing ${esc(unit)}${l.pages?' · Faculty workbook, Lessons 6–12, pp. '+esc(l.pages):''}<br>No publisher audio embedded.
+ ${l.references?'<p>Background reading · '+l.references.map(([title,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(title)+'</a>').join(' · ')+'</p>':''}</div>`;
 }
 function finalCaseHTML(l){
+ const t=l.transfer;
+ if(t)return `<section class="panel finalCase" id="final"><div class="kicker">New situation · Try it without the example</div>
+ <h2>Put the lesson together</h2><div class="promptBox">${esc(l.finalCase)}</div>
+ <div class="arBlock" lang="ar">${esc(t.ar)}</div>
+ <label for="transferTry">Your answer · محاولتك</label>
+ <textarea id="transferTry" rows="4" autocomplete="off" placeholder="Practise with this case only. This answer is not saved."></textarea>
+ <details class="model"><summary>Compare and revise · قارن وعدّل</summary>
+ <p>${esc(t.model)}</p><h3>Check your wording</h3>
+ ${t.checks.map(c=>'<label class="choice"><input type="checkbox">'+esc(c)+'</label>').join('')}
+ <p class="small">Use the checklist to revise one phrase. Your wording can differ. No automatic mark.</p></details>${rights()}</section>`;
+
  return '<section class="panel finalCase" id="final"><div class="kicker">Final case</div><h2>Put the lesson together</h2><div class="promptBox">'+esc(l.finalCase)+'</div><div class="writeLines">'+Array.from({length:5},()=>'<span></span>').join('')+'</div>'+rights()+'</section>';
 }
 
@@ -73,11 +104,12 @@ function home(){
   <div class="heroAr"><b>${esc(DATA.course.titleAr)}</b><br>${esc(DATA.course.subtitleAr)}</div>
   <div class="heroActions"><button class="btn primary" id="continueBtn">Continue learning</button><button class="btn" id="challengeBtn">Mixed challenge</button><button class="btn" id="termsBtn">Terminology bank</button></div>
  </section>
- <div class="courseStats"><div class="stat"><b>5</b><span>rich clinical lessons</span></div><div class="stat"><b>${complete}/5</b><span>lessons mastered</span></div><div class="stat"><b>${pct}%</b><span>interactive progress</span></div><div class="stat"><b>Offline</b><span>notes + study coach</span></div></div>
+ <div class="courseStats"><div class="stat"><b>${DATA.lessons.length}</b><span>clinical English lessons</span></div><div class="stat"><b>${complete}/${DATA.lessons.length}</b><span>task sets completed</span></div><div class="stat"><b>${pct}%</b><span>interactive progress</span></div><div class="stat"><b>Offline</b><span>notes + study coach</span></div></div>
  <div class="sectionTitle"><div><h2>Your lessons</h2><p>Choose a clinical topic and study at your own pace.</p></div></div>
- <div class="lessonGrid">${DATA.lessons.map(l=>`<article class="lessonCard" style="--cardAccent:${l.accent}" data-open="${l.id}"><div class="lessonNum"><span>LESSON 0${l.number}</span><span class="lessonIcon">${l.icon}</span></div><h3>${esc(l.title)}</h3><p>${esc(l.subtitle)}</p><div class="arMini"><b>${esc(l.titleAr)}</b><br>${esc(l.subtitleAr)}</div><div class="cardProgress"><div class="bar"><span style="width:${lessonScore(l)}%"></span></div><div class="progressLabel"><span>Progress</span><span>${lessonScore(l)}%</span></div></div><button class="btn primary openLesson">Open lesson</button></article>`).join('')}</div>
+ <p class="reviewFlag" dir="rtl" lang="ar">الدروس 6–12 مواد مساندة بانتظار مراجعة أستاذة المقرر. الأسئلة للتدريب، ولا تتنبأ بمحتوى الامتحان.</p>
+ <div class="lessonGrid">${DATA.lessons.map(l=>`<article class="lessonCard" style="--cardAccent:${l.accent}" data-open="${l.id}"><div class="lessonNum"><span>LESSON ${String(l.number).padStart(2,'0')}</span><span class="lessonIcon">${l.icon}</span></div><h3>${esc(l.title)}</h3><p>${esc(l.subtitle)}</p><div class="arMini"><b>${esc(l.titleAr)}</b><br>${esc(l.subtitleAr)}</div><div class="cardProgress"><div class="bar"><span style="width:${lessonScore(l)}%"></span></div><div class="progressLabel"><span>Progress</span><span>${lessonScore(l)}%</span></div></div><button class="btn primary openLesson">Open lesson</button></article>`).join('')}</div>
  <div class="courseTools" id="tools">
-  <section class="toolCard"><h3>Terminology bank</h3><p>Search terms from all five lessons. Arabic appears when bilingual mode is on.</p><div class="termSearch"><input id="termSearch" placeholder="Try: exudate, INR, oliguria, KVO..."><button class="btn" id="clearSearch">Clear</button></div><div class="termResults" id="termResults"></div></section>
+  <section class="toolCard"><h3>Terminology bank</h3><p>Search terms from all lessons. Arabic appears when bilingual mode is on.</p><div class="termSearch"><input id="termSearch" placeholder="Try: exudate, INR, oliguria, KVO..."><button class="btn" id="clearSearch">Clear</button></div><div class="termResults" id="termResults"></div></section>
   <section class="toolCard"><h3>Study principle</h3><p>English is the vehicle. Observation, classification, comparison, error detection and clinical reasoning are the real learning skills.</p></section>
   <section class="toolCard"><h3>Audio policy</h3><p>Publisher audio is not embedded. 🔊 buttons use the device's English text-to-speech voice for selected terms.</p></section>
  </div>
@@ -95,7 +127,7 @@ function bindHome(){
 function renderTermResults(q){
  const out=[];const nq=q.trim().toLowerCase();
  DATA.lessons.forEach(l=>l.sections.filter(s=>s.type==='terms').forEach(s=>s.terms.forEach(t=>{if(!nq||t.join(' ').toLowerCase().includes(nq))out.push({l,t})})));
- $('#termResults').innerHTML=(out.slice(0,40).map(x=>'<div class="termHit"><strong>'+esc(x.t[0])+'</strong> — '+esc(x.t[1])+'<small>Lesson '+x.l.number+' · '+esc(x.l.title)+'</small><div class="arHit">'+esc(x.t[2])+'</div></div>').join('')||'<div class="small">No matching term.</div>');
+ $('#termResults').innerHTML=(out.map(x=>'<div class="termHit"><strong>'+esc(x.t[0])+'</strong> — '+esc(x.t[1])+'<small>Lesson '+x.l.number+' · '+esc(x.l.title)+'</small><div class="arHit">'+esc(x.t[2])+'</div></div>').join('')||'<div class="small">No matching term.</div>');
 }
 function openLesson(id){state.last=id;localStorage.setItem('e2last',id);location.hash=id}
 function lesson(id){
@@ -103,13 +135,15 @@ function lesson(id){
  $('#app').innerHTML=`
  <div class="institution">${esc(DATA.course.institution)} &nbsp;|&nbsp; ${esc(DATA.course.institutionAr)}<small>© 2026 · Free educational use with attribution</small></div>
  <section class="lessonHero">
-   <div class="crumb"><button class="btn" id="homeBtn">← Course home</button> &nbsp; Lesson 0${l.number}</div>
+   <div class="crumb"><button class="btn" id="homeBtn">← Course home</button> &nbsp; Lesson ${String(l.number).padStart(2,'0')}</div>
    <h1>${l.icon} ${esc(l.title)}</h1><p>${esc(l.subtitle)}</p>
    <div class="arLesson"><b>${esc(l.titleAr)}</b><br>${esc(l.subtitleAr)}</div>
-   <div class="heroMeta"><span class="chip">${lessonScore(l)}% interactive progress</span><span class="chip">Bilingual help</span><span class="chip">Offline notes</span><span class="chip">Study coach</span></div>
+   <div class="heroMeta"><span class="chip" id="livePct">${lessonScore(l)}% interactive progress</span><span class="chip">Bilingual help</span><span class="chip">Offline notes</span><span class="chip">Study coach</span></div>
  </section>
  <div class="lessonLayout">
   <main class="lessonMain">
+   ${l.starter?'<p class="reviewFlag" dir="rtl" lang="ar">مادة مساندة بانتظار مراجعة أستاذة المقرر. المواقف افتراضية للتدريب اللغوي فقط. هذه التمارين لا تتنبأ بأسئلة الامتحان.</p>':''}
+   ${warmup(l)}
    <section class="panel"><div class="kicker">Learning outcomes</div><h2>What you should be able to do</h2><div class="outcomes">${l.outcomes.map((x,i)=>'<div class="outcome"><b>'+(i+1)+'.</b> '+esc(x)+'</div>').join('')}</div>${rights()}</section>
    ${l.sections.map((s,i)=>panelSection(s,l,i)).join('')}
    ${quizHTML(l)}
@@ -117,21 +151,36 @@ function lesson(id){
    ${scenarioHTML(l)}
    ${finalCaseHTML(l)}
    <section class="panel notes" id="notesMain"><div class="kicker">Your study space</div><h2>My notes / translation</h2><p class="small">Saved only on this device.</p><textarea id="notesBox" placeholder="My notes..."></textarea><div class="saveState" id="saveState">Saved locally.</div>${rights()}</section>
-   <div class="lessonNav"><button class="btn" id="prevLesson">← Previous</button><button class="btn primary" id="nextLesson">Next lesson →</button></div>
+   <p class="reviewFlag" dir="rtl"><a href="../study-companion/guides/english2.html#try-${l.number}" style="color:inherit" target="_blank" rel="noopener">طبّق الفكرة على موقف آخر · مع شرح بالعربية ↗</a></p><div class="lessonNav"><button class="btn" id="prevLesson">← Previous</button><button class="btn primary" id="nextLesson">Next lesson →</button></div>
   </main>
   <aside class="side">
-   <section class="studyCard"><h3>Lesson map</h3><div class="jump">${l.sections.map((s,i)=>'<button data-jump="sec-'+i+'">'+(i+1)+'. '+esc(s.title)+'</button>').join('')}<button data-jump="quiz">Interactive check</button><button data-jump="spot">Spot what is wrong</button><button data-jump="scenario">What would you do?</button><button data-jump="final">Final case</button></div></section>
+   <section class="studyCard"><h3>Lesson map</h3><div class="jump">${l.starter?'<button data-jump="start">Listen and try</button>':''}${l.sections.map((s,i)=>'<button data-jump="sec-'+i+'">'+(i+1)+'. '+esc(s.title)+'</button>').join('')}<button data-jump="quiz">Interactive check</button><button data-jump="spot">Spot what is wrong</button><button data-jump="scenario">What would you do?</button><button data-jump="final">Final case</button></div></section>
    <section class="studyCard"><h3>Progress</h3><div class="bar"><span id="lessonBar" style="width:${lessonScore(l)}%"></span></div><div class="progressLabel"><span>Interactive tasks</span><span id="lessonPct">${lessonScore(l)}%</span></div></section>
    <section class="studyCard notes"><h3>Quick notes</h3><textarea id="sideNotes" placeholder="A memory trick, translation, question..."></textarea><div class="saveState">Auto-saved</div></section>
   </aside>
  </div>
- <div class="rights"><b>Faculty of Nursing · Tobruk University</b><br>Lesson source foundation: Cambridge English for Nursing Intermediate Plus, Unit ${l.number+2}. Content reorganized for learning. No publisher audio embedded.</div>`;
+ ${sources(l)}`;
  bindLesson(l);
 }
 function bindLesson(l){
+ if(l.starter){
+   $('#listenClip').onclick=()=>{
+      const status=$('#voiceStatus');
+      const fallback=()=>{status.textContent='Voice unavailable · اقرأ النص';$('.scriptClip')?.setAttribute('open','')};
+      if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){fallback();return;}
+      speechSynthesis.cancel();
+      const msg=new SpeechSynthesisUtterance(l.starter.script);
+      msg.lang='en-GB';msg.rate=.86;
+      msg.onerror=e=>{if(!['interrupted','canceled'].includes(e.error)&&state.current===l.id)fallback()};
+      msg.onend=()=>{status.textContent=''};
+      status.textContent='Device voice · صوت الجهاز';
+      speechSynthesis.speak(msg);
+   };
+ }
+
  $('#homeBtn').onclick=()=>{location.hash=''};
  $$('.speak').forEach(b=>b.onclick=()=>speak(b.dataset.speak));
- $$('.sectionTranslate').forEach(b=>b.onclick=()=>{const p=b.closest('.panel');p.querySelectorAll(':scope .arBlock,:scope .termAr').forEach(x=>x.style.display=x.style.display==='block'?'':'block')});
+ $$('.sectionTranslate').forEach(b=>b.onclick=()=>{const p=b.closest('.panel'),items=p.querySelectorAll('.arBlock,.termAr');const show=getComputedStyle(items[0]).display==='none';items.forEach(x=>x.style.display=show?'block':'none')});
  $$('.jump button').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.jump)?.scrollIntoView({behavior:'smooth',block:'start'}));
  $$('.checkQ').forEach(b=>b.onclick=()=>checkQ(l,+b.dataset.i));
  $$('.reveal').forEach(b=>b.onclick=()=>{document.getElementById(b.dataset.target).classList.toggle('show');mark(l.id+':spot')});
@@ -153,17 +202,23 @@ function checkScenario(l){
  const ok=+sel.value===l.scenario.a;fb.className='feedback show '+(ok?'good':'bad');fb.textContent=(ok?'Good decision. ':'Reconsider. ')+l.scenario.why;if(ok)mark(l.id+':scenario')
 }
 function refreshProgress(){
- if(state.current){const l=lessonById(state.current),p=lessonScore(l);if($('#lessonBar'))$('#lessonBar').style.width=p+'%';if($('#lessonPct'))$('#lessonPct').textContent=p+'%'}
+ if(state.current){const l=lessonById(state.current),p=lessonScore(l);if($('#livePct'))$('#livePct').textContent=p+'% interactive progress';if($('#lessonBar'))$('#lessonBar').style.width=p+'%';if($('#lessonPct'))$('#lessonPct').textContent=p+'%'}
 }
 function challenge(){
  setAccent(null);state.current=null;const pool=[];DATA.lessons.forEach(l=>l.quiz.forEach(q=>pool.push({l,q})));pool.sort(()=>.5-Math.random());const qs=pool.slice(0,8);
- $('#app').innerHTML='<div class="institution">'+esc(DATA.course.institution)+' &nbsp;|&nbsp; '+esc(DATA.course.institutionAr)+'</div><section class="hero"><div class="eyebrow">Mixed Challenge</div><h1>Five lessons · one brain workout</h1><p>Use what you learned across wound care, diabetes, specimens, medications and IV therapy.</p><div class="heroAr">تحدٍ مختلط من الدروس الخمسة.</div><div class="heroActions"><button class="btn primary" id="challengeHome">Course home</button></div></section><section class="quizCard" style="margin-top:16px"><h3>Mixed clinical-language challenge</h3>'+qs.map((x,i)=>'<div class="qitem"><small>Lesson '+x.l.number+' · '+esc(x.l.title)+'</small><b style="display:block">'+(i+1)+'. '+esc(x.q.q)+'</b>'+x.q.choices.map((c,ci)=>'<label class="choice"><input type="radio" name="mix'+i+'" value="'+ci+'">'+esc(c)+'</label>').join('')+'<button class="btn mixCheck" data-i="'+i+'">Check</button><div class="feedback" id="mixfb'+i+'"></div></div>').join('')+'</section><div class="rights"><b>Faculty of Nursing · Tobruk University</b></div>';
+ $('#app').innerHTML='<div class="institution">'+esc(DATA.course.institution)+' &nbsp;|&nbsp; '+esc(DATA.course.institutionAr)+'</div><section class="hero"><div class="eyebrow">Mixed Challenge</div><h1>Mixed practice across 12 lessons</h1><p>Read the task, find the relevant detail and check your reasoning. Lessons 6–12 await instructor review.</p><div class="heroAr">تدريب من الدروس الاثني عشر. الدروس 6–12 بانتظار مراجعة أستاذة المقرر.</div><div class="heroActions"><button class="btn primary" id="challengeHome">Course home</button></div></section><section class="quizCard" style="margin-top:16px"><h3>Mixed clinical-language challenge</h3>'+qs.map((x,i)=>'<div class="qitem"><small>Lesson '+x.l.number+' · '+esc(x.l.title)+'</small><b style="display:block">'+(i+1)+'. '+esc(x.q.q)+'</b>'+x.q.choices.map((c,ci)=>'<label class="choice"><input type="radio" name="mix'+i+'" value="'+ci+'">'+esc(c)+'</label>').join('')+'<button class="btn mixCheck" data-i="'+i+'">Check</button><div class="feedback" role="status" id="mixfb'+i+'"></div></div>').join('')+'</section><div class="rights"><b>Faculty of Nursing · Tobruk University</b></div>';
  $('#challengeHome').onclick=()=>location.hash='';
  $$('.mixCheck').forEach(b=>b.onclick=()=>{const i=+b.dataset.i,sel=document.querySelector('input[name="mix'+i+'"]:checked'),fb=$('#mixfb'+i);if(!sel){fb.className='feedback show bad';fb.textContent='Choose an answer first.';return}const ok=+sel.value===qs[i].q.a;fb.className='feedback show '+(ok?'good':'bad');fb.textContent=(ok?'Correct. ':'Try again. ')+qs[i].q.ex});
 }
-function route(){const h=decodeURIComponent(location.hash.slice(1));if(h==='challenge')challenge();else if(lessonById(h))lesson(h);else home()}
+function route(){
+ const h=location.hash.slice(1);
+ if(state.current)window.speechSynthesis?.cancel();
+ if(h==='challenge')challenge();else if(lessonById(h))lesson(h);else home();
+ if(h||document.readyState!=='loading')$('#app').scrollIntoView({block:'start',behavior:'instant'});
+}
 function syncLanguage(){
  const arabic=state.lang==='ar';
+ $$('.panel .arBlock,.panel .termAr').forEach(x=>x.style.removeProperty('display'));
  document.body.classList.toggle('arabic-on',arabic);
  $('#langBtn').classList.toggle('active',arabic);
  const assessment=$('[data-course-assessment="english2"]');
@@ -174,6 +229,8 @@ function syncLanguage(){
 }
 function toggleLang(){state.lang=state.lang==='en'?'ar':'en';localStorage.setItem('e2lang',state.lang);syncLanguage()}
 function init(){
+ $$('[data-tool]').forEach(btn=>btn.onclick=()=>document.getElementById(btn.dataset.tool)?.scrollIntoView({block:'start'}));
+
  $('#langBtn').onclick=toggleLang;$('#homeTopBtn').onclick=()=>{location.hash=''};syncLanguage();window.addEventListener('hashchange',route);route()
 }
 init();

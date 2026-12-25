@@ -7,7 +7,7 @@
 <title>English II · Faculty of Nursing · Tobruk University</title>
 <meta name="description" content="Interactive English II clinical learning course for nursing students at Tobruk University.">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="course.css?v=20261012-1">
+<link rel="stylesheet" href="course.css?v=20261225-12">
 <link rel="stylesheet" href="../study-companion/companion.css?v=20261012-1">
 <link rel="stylesheet" href="../study-companion/course-references.css?v=20261113">
 <link rel="stylesheet" href="../study-companion/course-assessment.css?v=20261113-assessment-1">
@@ -45,13 +45,15 @@
   <span><b>Room / القاعة:</b> N5</span>
   <span style="color:#6f684f">Supplementary learning and revision support only. Please refer to the course instructor and approved official materials. · محتوى مساند للتعلّم والمراجعة فقط؛ يرجى الرجوع إلى أستاذ المادة والمواد الرسمية المعتمدة.</span>
  </div>
+ <nav class="toolJumps" aria-label="Course tools"><button data-tool="english2-assessment">التقييم · Assessment</button><button data-tool="english2-course-references">المراجع · References</button></nav>
 </div>
-<div class="shell" data-course-assessment="english2"></div>
-<div class="shell" id="english2-course-references"></div>
 <main class="shell" id="app"></main>
+<div class="shell" id="english2-assessment" data-course-assessment="english2"></div>
+<div class="shell" id="english2-course-references"></div>
 <noscript><div class="shell"><p>This interactive course requires JavaScript.</p></div></noscript>
 <script src="course-data.js?v=20261012-1"></script>
-<script src="course.js?v=20261113-assessment-1"></script>
+<script src="practice.js?v=20261225-12"></script>
+<script src="course.js?v=20261225-12"></script>
 <script src="../study-companion/qa-corpus.js?v=20261012-1"></script>
 <script src="../study-companion/tools-core.js?v=20261012-1"></script>
 <script src="../study-companion/qa-engine.js?v=20261012-1"></script>
@@ -63,7 +65,7 @@
 <script src="../student-learning-hub/data/assessment-weights.js?v=20261113-assessment-1"></script>
 <script src="../study-companion/course-assessment.js?v=20261113-assessment-1"></script>
 <script>
-if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js?v=20261113-assessment-1').catch(()=>{}))}
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js?v=20261225-12').catch(()=>{}))}
 </script>
 </body>
 </html>
