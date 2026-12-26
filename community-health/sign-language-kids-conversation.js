@@ -39,6 +39,9 @@ const SignKidsConversationArt = (() => {
     ['neighbour', 'جار', 'Neighbour', 235,
       'في اللقطة الأولى ثبّت اليسرى مفتوحة والأصابع إلى أعلى عند علامة ⊗. قرّب قبضة اليمنى منها في اتجاه السهم. في اللقطة الثانية تظهر اليدان مفتوحتين ومتباعدتين والأصابع إلى أعلى.',
       'In panel 1, keep your open left hand still at the ⊗ mark with its fingers pointing up. Move your right fist towards it along the arrow. In panel 2, both hands are open and apart, with the fingers pointing up.'],
+    ['how-many', 'كم؟', 'How many?', 214,
+      'وجّه راحة اليمنى إلى الأمام. مدّ السبّابة مائلةً إلى أعلى وافتح الإبهام، واثنِ الأصابع الثلاثة الباقية. حرّك اليد في قوس إلى أسفل باتّجاه الخطّ القصير.',
+      'Face your right palm forward. Point the index finger diagonally up, extend the thumb and curl the other three fingers. Move the hand down in an arc towards the short line.'],
   ].map(([id, ar, en, page, arDescription, enDescription]) => ({
     id, group: 'conversation', ar, en, page, describe: [arDescription, enDescription],
   }));
@@ -152,6 +155,10 @@ const SignKidsConversationArt = (() => {
       () => `${child(103, 80, .78)}${sleeve('M77 125Q58 167 39 145', 19)}${hand('little', 40, 145, 5, .83)}`,
       spreadPalmQuestion,
     ],
+    'how-many': () => `${child(180, 79, 1, true)}${sleeve('M137 141Q124 190 100 166')}
+      ${hand('arcPoint', 100, 166, -42, .93, false, true)}
+      ${arrow('M55 130Q52 154 84 169', [[84,169,30]])}
+      <path d="M85 181l13-20" fill="none" stroke="${motion}" stroke-width="3.3" stroke-linecap="round"/>`,
     guest: () => `${child(117, 77)}${sleeve('M153 136Q160 179 216 154')}${sleeve('M82 138Q68 183 113 176')}
       ${hand('flat', 216, 155, 66, .93, true, true, .64)}${hand('flat', 113, 177, 73, .91, false, true, .64)}
       ${arrow('M123 147l31-7', [[154, 140, -13]])}${arrow('M219 116l33-7', [[252, 109, -12]])}`,
