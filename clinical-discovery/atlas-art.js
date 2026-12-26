@@ -4,7 +4,10 @@ const P=(d,extra='')=>`<path d="${d}" ${extra}/>`;
 const R=(x,y,w,h,fill='#e5eee9',r=8)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}"/>`;
 const T=(x,y,s,size=16)=>`<text x="${x}" y="${y}" font-size="${size}" fill="#173d35" stroke="none" text-anchor="middle" font-family="Arial,sans-serif">${s}</text>`;
 let shapes={
-stethoscope:`${P('M93 43 Q74 65 85 111 Q94 139 127 139 Q160 137 166 110 Q177 70 158 43','fill="none" stroke="#759690" stroke-width="9"')}${P('M126 139 V165 C126 228 240 228 240 162 V145','fill="none" stroke="#135642" stroke-width="12"')}<circle cx="240" cy="125" r="27" fill="#c4d1d0"/><circle cx="240" cy="125" r="18" fill="#fdfefe"/>${R(80,35,26,13,'#183c34')}${R(146,35,26,13,'#183c34')}`,
+stethoscope:`${P('M93 43 Q74 65 85 111 Q94 139 127 139 Q160 137 166 110 Q177 70 158 43','fill="none" stroke="#759690" stroke-width="9"')}${P('M126 139 V165 C126 228 240 228 240 162 V145','fill="none" stroke="#135642" stroke-width="12"')}<circle cx="240" cy="125" r="27" fill="#c4d1d0"/><circle cx="240" cy="125" r="18" fill="#fdfefe"/>${R(80,35,26,13,'#183c34')}${R(146,35,26,13,'#183c34')}
+  ${P('M256 111 L273 88 H284','fill="none"')}${T(288,82,'1',22)}
+  ${P('M186 210 L207 230 H219','fill="none"')}${T(232,236,'2',22)}
+  ${P('M168 39 L189 25 H199','fill="none"')}${T(212,31,'3',22)}`,
 syringe:`<g transform="rotate(-24 160 125)">${R(75,101,131,49,'#eef8f6',2)}${R(59,93,14,65,'#cddfda',2)}${P('M30 125 H108','stroke-width="8"')}${R(24,103,9,44,'#98b9b0',2)}${R(207,111,23,28,'#63a1bb',2)}${P('M230 125 H276','stroke-width="3"')}${[0,1,2,3,4].map(i=>P(`M${120+i*17} 104 V${i%2?116:121}`,'stroke-width="2"')).join('')}</g>`,
 forceps:`${P('M98 44 Q107 28 116 44 L220 204 L200 211 Z','fill="#d1dddd"')}${P('M116 44 L237 189 L222 199 Z','fill="#a4beb6"')}${[0,1,2,3,4].map(i=>P(`M${119+i*6} ${88+i*9} l15 -8`)).join('')}`,
 scissors:`<circle cx="88" cy="177" r="23" fill="none" stroke-width="9"/><circle cx="159" cy="187" r="23" fill="none" stroke-width="9"/>${P('M100 156 L204 53 L219 68 L144 151 L157 162','fill="#c8d6d2"')}${P('M147 162 L185 96 L224 105 L234 125 Q235 132 223 134 L194 125 L169 166','fill="#e3ebe8"')}<circle cx="152" cy="141" r="6" fill="#799a91"/>`,
