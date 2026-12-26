@@ -81,6 +81,7 @@ const SignLanguageLessons = (() => {
   const redWhiteGreenComparison = { id: 'signKidsRedWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' };
   const sunsetIshaComparison = { id: 'signKidsSunsetIsha', choices: ['sunset', 'isha'], answer: 'isha' };
   const spoonJugComparison = { id: 'signKidsSpoonJug', choices: ['spoon', 'pitcher'], answer: 'pitcher' };
+  const whatHowManyComparison = { id: 'signKidsWhatHowMany', choices: ['what', 'how-many'], answer: 'how-many' };
   const numberComparisons = [
     { id: 'signKidsFourFive', textKey: 'fourFive', choices: ['four', 'five'], answer: 'five' },
     { id: 'signKidsThreeTha', textKey: 'threeTha', choices: ['letter-tha', 'three'], answer: 'three' },
@@ -169,6 +170,12 @@ const SignLanguageLessons = (() => {
           prompt: 'تريد أن تسأل عن موعد اللعب. أيُّ رسم يمثّل «متى؟»؟ ركّز على اللقطة رقم 1.',
           retry: 'جرّب الرسم الآخر. في «متى؟» تشير السبابة إلى معصم اليد اليسرى.',
           correct: 'أحسنت! تبدأ «متى؟» بالإشارة إلى المعصم، وتبدأ «أين؟» بوضع أطراف الأصابع على راحة اليد.',
+        },
+        whatHowMany: {
+          title: 'ماذا أم كم؟',
+          prompt: 'تريد معرفة عدد المكعّبات في العلبة. أيُّ رسم يُظهر إشارة «كم؟»؟ لاحظ الأصابع والسهم.',
+          retry: 'ابحث عن السبّابة والإبهام الممدودين وسهم مقوّس يتّجه إلى أسفل نحو خطّ قصير.',
+          correct: 'أحسنت! في «كم؟» تمتدّ السبّابة والإبهام وتتبع اليد السهم النازل. في «ماذا؟» يرتفع الخنصر أولًا، ثم تنفتح اليد في اللقطة الثانية.',
         },
         places: {
           title: 'داخل الصندوق أم خارجه؟',
@@ -316,6 +323,12 @@ const SignLanguageLessons = (() => {
           prompt: 'You want to ask when it’s time to play. Which drawing shows “When?” Look at panel 1.',
           retry: 'Try the other drawing. For “When?”, the index finger points at the left wrist.',
           correct: 'Well done! “When?” starts by pointing at the wrist. “Where?” starts with the fingertips on the palm.',
+        },
+        whatHowMany: {
+          title: 'What or how many?',
+          prompt: 'You want to know the number of blocks in the box. Which drawing shows “How many?” Look at the fingers and the arrow.',
+          retry: 'Look for an extended index finger and thumb, and a curved arrow pointing down towards a short line.',
+          correct: 'Well done! For “How many?”, the index finger and thumb are extended and the hand follows the downward arrow. For “What?”, the little finger is up first, then the hand opens in panel 2.',
         },
         places: {
           title: 'Inside or outside the box?',
@@ -752,6 +765,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'colors' ? contrast(redWhiteGreenComparison.choices, english, text.compare.redWhiteGreen, redWhiteGreenComparison.id) : ''}
       ${unit.id === 'time' ? contrast(sunsetIshaComparison.choices, english, text.compare.sunsetIsha, sunsetIshaComparison.id) : ''}
       ${unit.id === 'family' ? contrast(spoonJugComparison.choices, english, text.compare.spoonJug, spoonJugComparison.id) : ''}
+      ${unit.id === 'greetings' ? contrast(whatHowManyComparison.choices, english, text.compare.whatHowMany, whatHowManyComparison.id) : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? numberComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
@@ -844,6 +858,7 @@ const SignLanguageLessons = (() => {
     if (unit.id === 'colors') bindContrast(main, redWhiteGreenComparison.answer, text.compare.redWhiteGreen, redWhiteGreenComparison.id);
     if (unit.id === 'time') bindContrast(main, sunsetIshaComparison.answer, text.compare.sunsetIsha, sunsetIshaComparison.id);
     if (unit.id === 'family') bindContrast(main, spoonJugComparison.answer, text.compare.spoonJug, spoonJugComparison.id);
+    if (unit.id === 'greetings') bindContrast(main, whatHowManyComparison.answer, text.compare.whatHowMany, whatHowManyComparison.id);
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
 
