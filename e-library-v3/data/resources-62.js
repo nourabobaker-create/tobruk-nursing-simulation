@@ -113,7 +113,7 @@ window.LIBRARY_CATALOG.resources.push(...[
     "authors": "D. E. Goodrich; I. Miake-Lye; M. Z. Braganza; N. Wawrin; A. M. Kilbourne",
     "type": "guide",
     "language": "en",
-    "url": "https://www.ncbi.nlm.nih.gov/books/NBK566228/",
+    "url": "https://www.queri.research.va.gov/tools/QUERI-Implementation-Roadmap-Guide.pdf",
     "topics": [
       "تصميم التقويم",
       "البحث شبه التجريبي",
@@ -143,10 +143,12 @@ window.LIBRARY_CATALOG.resources.push(...[
     "license": "US public domain; acknowledge source",
     "description_ar": "دليل تطبيقي لتحسين الجودة في الخدمات السريرية، يشمل تهيئة التنفيذ ومتابعته واستدامته، مع شرح مستقل للتصاميم شبه التجريبية والسلاسل الزمنية المتقطعة.",
     "description_en": "Practical healthcare implementation and quality improvement guide covering preparation, implementation and sustainment; includes rigorous experimental and quasi-experimental evaluation designs.",
-    "download_url": "",
-    "alternate_urls": [],
+    "download_url": "https://www.queri.research.va.gov/tools/QUERI-Implementation-Roadmap-Guide.pdf",
+    "alternate_urls": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK566228/"
+    ],
     "edition_note_ar": "",
-    "review_note_ar": "صفحة التقرير الأصلية وفهرسه لدى NCBI؛ فُتح النص الكامل لفصل تصميم الدراسات بما فيه السلاسل الزمنية المتقطعة، وتحدد المقدمة مراحل الدليل وترخيصه.",
+    "review_note_ar": "صفحة التقرير الأصلية وفهرسه لدى NCBI؛ فُتح النص الكامل لفصل تصميم الدراسات بما فيه السلاسل الزمنية المتقطعة، وتحدد المقدمة مراحل الدليل وترخيصه. تحقّق التنزيل الكامل من موقع VA (146 صفحة).",
     "source_collection": "daily_search_20261226_d"
   },
   {

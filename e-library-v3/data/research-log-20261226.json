@@ -77,18 +77,19 @@
       "CRS-049"
     ],
     "link_or_edition_updates": 1,
-    "seven_day_published_total": 249,
+    "seven_day_published_total": 289,
     "seven_day_published_by_type": {
-      "guide": 113,
-      "paper": 63,
-      "tool": 31,
-      "book": 39,
-      "chapter": 2,
-      "article": 1
+      "guide": 135,
+      "paper": 72,
+      "tool": 35,
+      "book": 41,
+      "chapter": 4,
+      "article": 1,
+      "course": 1
     },
     "seven_day_published_by_language": {
-      "en": 192,
-      "ar": 54,
+      "en": 224,
+      "ar": 62,
       "multi": 3
     }
   },
@@ -131,9 +132,9 @@
     },
     {
       "date": "2026-12-26",
-      "published": null,
-      "confirmed_log": false,
-      "confirmed_runs": 0
+      "published": 40,
+      "confirmed_log": true,
+      "confirmed_runs": 1
     }
   ],
   "searches": [
@@ -419,11 +420,16 @@
     "موضع العناوين": "source-report.html#search-20261226",
     "مقارنة بالهدف": "40 من هدف 25–40 إضافة، و12 كتابًا كاملًا أو دليلًا موسعًا مقارنة بهدف 8–12.",
     "الاستبعاد والتأجيل": "تكرار العمل أو الطبعة، أو تعذر فتح المتن، أو عدم استكمال التحكيم أو ضبط حدود الربط، كما في سجل كل مرشح.",
-    "حالة النشر": "بانتظار مطابقة النسخة العامة.",
+    "حالة النشر": "نجح نشر 40 مصدرًا على GitHub Pages. طوبقت بصمات 75 ملفًا بين المكتبة العامة والنسخة المعتمدة، وفُحص ظهور صفوف الدفعة في البحث وعرض العدد ومعرفات قياس فتح المصادر والحفظ المحلي وتصدير CSV.",
     "الجولة التالية": [
-      "استكمال فحص المؤهل المؤجل والمواد التي تعذّر الوصول إلى متنها مع تحديد أصل الجهة.",
-      "مواصلة البحث في المصادر العربية وحساب الجرعات وتقويم التدريب السريري ودعم مفردات السنة الأولى."
-    ]
+      "ابدأ من العشرين المؤهلة المؤجلة، وراجع سبب كل قرار وتحقق من عدم دخولها إلى الفهرس في تشغيل متزامن.",
+      "افحص طبعات التمريض بين فهارس BCcampus وPressbooks الجامعية ومجموعات الكتب في NCBI، مع أولوية الكتب الكاملة التي تدعم إجراءات التمريض وتمريض البالغين.",
+      "تابع مواد التمريض السريري العربية ذات الإتاحة المباشرة. راجع دليل الصحة النفسية الذي تعذر الوصول المباشر إليه، وافتح تصحيح دراسة المحاكاة DOI 10.1016/j.ecns.2026.101953 قبل إعادة النظر فيها."
+    ],
+    "حصيلة آخر سبعة أيام": "289 مصدرًا منشورًا في الجولات الموثّقة من 20 إلى 26 ديسمبر بتوقيت طبرق.",
+    "عائق النشر": "لا يوجد عائق يمنع النشر. سجل المرشحين يبيّن تعذر فتح بعض المتون أو استكمال التحقق في هذه الجولة.",
+    "التحميل": "أمكن التحقق مباشرة من ملفات 19 مصدرًا. باقي المصادر متاحة عبر روابط القراءة المنشورة.",
+    "روابط الدفعة": "اعتُمد أيضًا ملف VA الرسمي الكامل لدليل QUERI بعد التحقق من تنزيله. أُلحق به رابط فصل تصميم الدراسات لدى NCBI."
   },
   "candidates": [
     {
@@ -2732,9 +2738,9 @@
       "license": "US public domain; acknowledge source",
       "doi": "",
       "isbn": "",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK566223/",
+      "url": "https://www.queri.research.va.gov/tools/QUERI-Implementation-Roadmap-Guide.pdf",
       "evidence_url": "https://www.ncbi.nlm.nih.gov/books/NBK566228/",
-      "download_url": "",
+      "download_url": "https://www.queri.research.va.gov/tools/QUERI-Implementation-Roadmap-Guide.pdf",
       "web_ref": "turn431715198view0",
       "type": "guide",
       "language": "en",
@@ -2751,7 +2757,7 @@
         "CRS-045"
       ],
       "partial_ar": "يدعم اختيار تصميم تقييم الجودة وتحليل آليات تنفيذ تدخل تمريضي. يشرح سياق VA ويعرض أدوات لنقل المعرفة يمكن دراستها عبر نظم صحية مختلفة.",
-      "evidence": "صفحة التقرير الأصلية وفهرسه لدى NCBI؛ فُتح النص الكامل لفصل تصميم الدراسات بما فيه السلاسل الزمنية المتقطعة، وتحدد المقدمة مراحل الدليل وترخيصه.",
+      "evidence": "صفحة التقرير الأصلية وفهرسه لدى NCBI؛ فُتح النص الكامل لفصل تصميم الدراسات بما فيه السلاسل الزمنية المتقطعة، وتحدد المقدمة مراحل الدليل وترخيصه. تحقّق التنزيل الكامل من موقع VA (146 صفحة).",
       "retraction_check": "",
       "design": "",
       "full_text_opened": true,
@@ -2762,7 +2768,10 @@
       "tracks": [
         "d"
       ],
-      "selected_for_batch": true
+      "selected_for_batch": true,
+      "alternate_urls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK566228/"
+      ]
     },
     {
       "id": "ukhsa-quasi-experimental-digital-health-comparative-studies-2021",
@@ -5921,7 +5930,7 @@
       "authors": "D. E. Goodrich; I. Miake-Lye; M. Z. Braganza; N. Wawrin; A. M. Kilbourne",
       "type": "guide",
       "language": "en",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK566228/",
+      "url": "https://www.queri.research.va.gov/tools/QUERI-Implementation-Roadmap-Guide.pdf",
       "topics": [
         "تصميم التقويم",
         "البحث شبه التجريبي",
@@ -5951,10 +5960,12 @@
       "license": "US public domain; acknowledge source",
       "description_ar": "دليل تطبيقي لتحسين الجودة في الخدمات السريرية، يشمل تهيئة التنفيذ ومتابعته واستدامته، مع شرح مستقل للتصاميم شبه التجريبية والسلاسل الزمنية المتقطعة.",
       "description_en": "Practical healthcare implementation and quality improvement guide covering preparation, implementation and sustainment; includes rigorous experimental and quasi-experimental evaluation designs.",
-      "download_url": "",
-      "alternate_urls": [],
+      "download_url": "https://www.queri.research.va.gov/tools/QUERI-Implementation-Roadmap-Guide.pdf",
+      "alternate_urls": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK566228/"
+      ],
       "edition_note_ar": "",
-      "review_note_ar": "صفحة التقرير الأصلية وفهرسه لدى NCBI؛ فُتح النص الكامل لفصل تصميم الدراسات بما فيه السلاسل الزمنية المتقطعة، وتحدد المقدمة مراحل الدليل وترخيصه.",
+      "review_note_ar": "صفحة التقرير الأصلية وفهرسه لدى NCBI؛ فُتح النص الكامل لفصل تصميم الدراسات بما فيه السلاسل الزمنية المتقطعة، وتحدد المقدمة مراحل الدليل وترخيصه. تحقّق التنزيل الكامل من موقع VA (146 صفحة).",
       "source_collection": "daily_search_20261226_d"
     },
     {
@@ -7913,12 +7924,71 @@
       "ok": true,
       "kind": "web read",
       "evidence": "turn396118111view1"
+    },
+    "https://www.queri.research.va.gov/tools/QUERI-Implementation-Roadmap-Guide.pdf": {
+      "ok": true,
+      "kind": "PDF",
+      "final": "https://www.queri.research.va.gov/tools/QUERI-Implementation-Roadmap-Guide.pdf",
+      "source": "VA",
+      "verified_bytes": 27940074,
+      "pages": 146
     }
   },
   "validation": {
-    "publication_status": "pending_public_verification",
+    "publication_status": "published",
     "baseline_mapping_rows": 126,
-    "course_mapping": "partial course-level support"
+    "course_mapping": "partial course-level support",
+    "public_verification": {
+      "checked_at": "2026-12-26T15:55:42+02:00",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "matched_files": 75,
+      "files": {
+        "README.md": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "sha256": "e0d1c8ba548ff3538f3c3cdca954fe9be35ecbadd66abf652d322d2269f876df"
+        },
+        "index.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+          "sha256": "ba55c86794450cde85c5c1d7bb7bedc53e5ee9237e1462cc8191884e0b6a1c8a"
+        },
+        "data/source-report.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "sha256": "b53b2535e36fbcebc1c8fbfd02db0392635612987111524f10a17a0aed44ef6a"
+        },
+        "data/research-papers.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "sha256": "feb618952723b21853c3d1d80aaeb138fe320090fcb0ad80e06f1700de52cf53"
+        },
+        "data/catalog.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "sha256": "a681f7f30f19e1318be511e0cafc50a15131d0acfcfe0fe2e48981c8e00546c3"
+        },
+        "data/resources-62.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-62.js?v=20261226-1",
+          "sha256": "8a91bea5790db8b862a21e69fbbe7c20d5ffa285593d6f75080fb5335bd88fc8"
+        },
+        "data/research-log-20261226.json": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261226.json",
+          "sha256": "72b982c4ceb7e88b626db05b018beb32613a0554a36f7a2b81fe95954e681287"
+        }
+      },
+      "render": {
+        "resources": 4559,
+        "cards": 40,
+        "metrics": 40,
+        "local_saved": true,
+        "csv_export": true,
+        "test": "DOM simulation of production JS"
+      },
+      "commit": "f4da0d299c34a809ea0b2a2f314626e4314da13d",
+      "workflow_id": 51957290792,
+      "links": {
+        "المكتبة": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+        "تقرير المصادر": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html#search-20261226",
+        "GitHub Pages": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/51957290792"
+      },
+      "scope_ar": "بصمات ملفات النسخة العامة التي جرى فحصها قبل إلحاق دليل النشر. فُحص العرض بمحاكاة DOM باستخدام برمجية المكتبة المنشورة."
+    }
   },
   "edition_or_link_updates": [
     {
