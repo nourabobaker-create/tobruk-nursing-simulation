@@ -90,6 +90,7 @@ const SignLanguageLessons = (() => {
   const alphabetComparisons = [
     { id: 'signKidsBaTaTha', textKey: 'baTaTha', choices: ['letter-ba', 'letter-tha', 'letter-ta'], answer: 'letter-tha' },
     { id: 'signKidsSinShin', textKey: 'sinShin', choices: ['letter-shin', 'letter-sin'], answer: 'letter-shin' },
+    { id: 'signKidsRaZay', textKey: 'raZay', choices: ['letter-ra', 'letter-zay'], answer: 'letter-zay' },
     { id: 'signKidsSinKaf', textKey: 'sinKaf', choices: ['letter-sin', 'letter-kaf'], answer: 'letter-kaf' },
     { id: 'signKidsSadDad', textKey: 'sadDad', choices: ['letter-sad', 'letter-dad'], answer: 'letter-dad' },
     { id: 'signKidsLamMimYa', textKey: 'lamMimYa', choices: ['letter-mim', 'letter-lam', 'letter-ya'], answer: 'letter-ya' },
@@ -128,6 +129,12 @@ const SignLanguageLessons = (() => {
           prompt: 'الأصابع الأربعة متقاربة في الرسمين. أيّ رسم يمثّل حرف الكاف (ك)؟',
           retry: 'انظر إلى الإبهام. ابحث عنه مطويًّا فوق وسط راحة اليد.',
           correct: 'أحسنت! في الكاف (ك) ينثني الإبهام فوق راحة اليد، وفي السين (س) يبقى بمحاذاة جانبها.',
+        },
+        raZay: {
+          title: 'الراء أم الزاي؟',
+          prompt: 'تبدأ كلمة «زيت» بحرف الزاي. أيّ رسم يمثّل الزاي (ز)؟ انظر إلى الأصابع المرفوعة.',
+          retry: 'ابحث عن السبّابة والوسطى مرفوعتين معًا ومتقاربتين.',
+          correct: 'أحسنت! في الزاي (ز) ترتفع السبّابة والوسطى متقاربتين. في الراء (ر) ترتفع السبّابة وحدها وينثني طرفها إلى الجانب.',
         },
         sadDad: {
           title: 'تحدّي حرفَي الصاد والضاد',
@@ -281,6 +288,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Four fingers are close together in both drawings. Which drawing shows Kaf?',
           retry: 'Look for the thumb folded across the middle of the palm.',
           correct: 'Well done! For Kaf, the thumb folds across the palm. For Sin, the thumb stays along the side of the hand.',
+        },
+        raZay: {
+          title: 'Ra or Zay?',
+          prompt: 'The Arabic word zayt (oil) starts with Zay. Which drawing shows Zay? Look at the raised fingers.',
+          retry: 'Look for the index and middle fingers raised close together.',
+          correct: 'Well done! For Zay, the index and middle fingers are raised close together. For Ra, only the index finger is raised and its tip bends to the side.',
         },
         sadDad: {
           title: 'The Sad and Dad challenge',
