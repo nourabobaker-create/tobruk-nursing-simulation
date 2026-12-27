@@ -94,20 +94,20 @@
       "CRS-049"
     ],
     "link_or_edition_updates": 0,
-    "seven_day_published_total": 240,
+    "seven_day_published_total": 280,
     "seven_day_published_by_type": {
-      "guide": 111,
-      "tool": 29,
-      "book": 32,
-      "paper": 62,
-      "chapter": 4,
-      "article": 1,
+      "guide": 130,
+      "tool": 33,
+      "book": 39,
+      "paper": 69,
+      "chapter": 6,
+      "article": 2,
       "course": 1
     },
     "seven_day_published_by_language": {
-      "en": 191,
-      "ar": 46,
-      "multi": 3
+      "en": 220,
+      "ar": 56,
+      "multi": 4
     },
     "seven_day_link_or_edition_updates": 1
   },
@@ -150,9 +150,9 @@
     },
     {
       "date": "2026-12-27",
-      "published": null,
-      "confirmed_runs": 0,
-      "confirmed_log": false
+      "published": 40,
+      "confirmed_runs": 1,
+      "confirmed_log": true
     }
   ],
   "searches": [
@@ -552,11 +552,14 @@
     "موضع العناوين": "source-report.html#search-20261227",
     "مقارنة بالهدف": "40 من هدف 25–40 إضافة. وتشمل 15 كتابًا كاملًا أو دليلًا مرجعيًا موسعًا من هدف 8–12. احتُسبت الأدلة الكبرى التي تأكد أن متونها تتجاوز خمسين صفحة.",
     "الاستبعاد والتأجيل": "سُجلت المطابقة وأسباب عدم القبول لكل مرشح، ومنها تكرار العمل، أو عدم إثبات المتن، أو قصور توثيق النوع أو حدود الدعم.",
-    "حالة النشر": "بانتظار مطابقة النسخة العامة.",
+    "حالة النشر": "نُشر 40 مصدرًا وتطابقت النسخة العامة في 76 ملفًا. تم اختبار البحث وبطاقات الدفعة والعد الإجمالي ومعرّفات فتح المصادر والحفظ المحلي وتصدير CSV.",
     "الجولة التالية": [
       "تفقد المؤهل المؤجل والوثائق قيد التحقق مع مراعاة الفجوات التمريضية.",
       "توسيع البحث في فهارس الكتب الجامعية والأدلة العربية لتغطية مهارات التمريض المباشر ودعم مقررات السنة الأولى."
-    ]
+    ],
+    "حصيلة آخر سبعة أيام": "280 مصدرًا منشورًا في الجولات الموثّقة من 21 إلى 27 ديسمبر بتوقيت طبرق.",
+    "التحميل": "تحقق رابط تنزيل مباشر لدى الناشر لـ29 من الإضافات.",
+    "عائق النشر": "تم النشر والتحقق من النسخة العامة. يوضح سجل المرشحين حالات تعذّر فتح متن أو إتمام توصيفه."
   },
   "candidates": [
     {
@@ -9445,8 +9448,59 @@
     }
   },
   "validation": {
-    "publication_status": "pending_public_verification",
+    "publication_status": "published",
     "baseline_mapping_rows": 126,
-    "course_mapping": "partial course-level support"
+    "course_mapping": "partial course-level support",
+    "public_verification": {
+      "checked_at": "2026-12-27T15:59:34+02:00",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "matched_files": 76,
+      "files": {
+        "README.md": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "sha256": "09569e3a36e9a4a3825fa95fde52519d506e04b20afb0712635f923e08322d86"
+        },
+        "index.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+          "sha256": "a041e78f90795b73a763034005db8f655b9101b1635fc5af473b3e4b4b73163d"
+        },
+        "data/source-report.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "sha256": "e60a665a8eb5e396e1c50f9cc705b9057a7286d5f5b86bf82a90b56023c59011"
+        },
+        "data/research-papers.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "sha256": "46bde8034050dd08b51c9c2b6081b7172d1904dddbbaa384e53342992fb70ddf"
+        },
+        "data/catalog.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "sha256": "eca9bbd5b6da8bc965a4a65d20602f10d1decb27c2bc2b411bad0f9bf6b30e6a"
+        },
+        "data/resources-63.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-63.js?v=20261227-1",
+          "sha256": "a06f92d5ed3f6c13e3576bc84d3afb841f8996fa9e6e31401a71e0021d9d3524"
+        },
+        "data/research-log-20261227.json": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261227.json",
+          "sha256": "8a06999d5de28952d4082d4e1705884b50e2fb94a94cd13ab44b940c98d9fe2d"
+        }
+      },
+      "render": {
+        "resources": 4599,
+        "cards": 40,
+        "metrics": 40,
+        "local_saved": true,
+        "csv_export": true,
+        "test": "DOM functions checked on staged assets, identical to HTTP assets"
+      },
+      "commit": "1510df0716cb2a6d47b30ad4b3ecd26a52ffb874",
+      "workflow_id": 52119003060,
+      "links": {
+        "المكتبة": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+        "تقرير المصادر": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html#search-20261227",
+        "GitHub Pages": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/52119003060"
+      },
+      "scope_ar": "بصمات النسخة العامة قبل إلحاق دليل النشر. فُحص ظهور البطاقات والوظائف بمحاكاة DOM لبرمجية المكتبة العامة."
+    }
   }
 }
