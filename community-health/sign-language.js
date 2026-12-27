@@ -103,7 +103,7 @@ const SignLanguageLessons = (() => {
       back: 'السابقة', next: 'التالية', sources: 'مصدر الإشارات وملاحظات للأهل',
       sourceText: 'أعدّت مبادرة «تمريض من أجل المجتمع» الرسومات والتمارين للأطفال. مراجعة أداء الإشارات مع شخص أصم متمكّن من لغة الإشارة الليبية والكلية ما زالت بانتظار التوثيق.',
       pages: 'صفحات عارض القاموس في هذا الدرس', set: 'مجموعة', wordGroups: 'اختر مجموعة الكلمات', overview: ['حرفًا', 'رقمًا', 'كلمة'],
-      spelling: 'لنتهجَّ كلمة!', spellIntro: 'اختر كلمة أو اكتب كلمة قصيرة من حروف الدرس.', spellLabel: 'كلمة من ثمانية حروف أو أقل', spellButton: 'اعرض الإشارات', spellingError: 'اختر كلمة من 1 إلى 8 حروف من الأبجدية الأساسية.',
+      spelling: 'لنتهجَّ كلمة!', spellIntro: 'اختر كلمة أو اكتب كلمة قصيرة من حروف الدرس. جرّب آخر مثالين. أيّ حرف يأتي أوّلًا في كلّ كلمة؟', spellLabel: 'كلمة من ثمانية حروف أو أقل', spellButton: 'اعرض الإشارات', spellingError: 'اختر كلمة من 1 إلى 8 حروف من الأبجدية الأساسية.',
       sourceLink: 'القاموس الإشاري الليبي المصوّر', publisherLink: 'صفحة القاموس لدى الناشر', playNow: 'العب الآن', nextLesson: 'الدرس التالي',
       compare: {
         alphabet: {
@@ -262,7 +262,7 @@ const SignLanguageLessons = (() => {
       back: 'Previous', next: 'Next', sources: 'Sign reference and notes for families',
       sourceText: 'Nursing for the Community made these illustrations and activities for children. Documented review of sign performance with a fluent Deaf Libyan Sign Language user and the Faculty is pending.',
       pages: 'Dictionary viewer pages for this lesson', set: 'Set', wordGroups: 'Choose a word group', overview: ['letters', 'numbers', 'words'],
-      spelling: 'Let’s fingerspell a word!', spellIntro: 'Choose a word or enter a short word using the letters in this lesson.', spellLabel: 'An Arabic word of up to eight letters', spellButton: 'Show the signs', spellingError: 'Choose a word of 1 to 8 letters from the basic Arabic alphabet.',
+      spelling: 'Let’s fingerspell a word!', spellIntro: 'Choose a word or enter a short word using the letters in this lesson. Try the last two examples. Which letter comes first in each word?', spellLabel: 'An Arabic word of up to eight letters', spellButton: 'Show the signs', spellingError: 'Choose a word of 1 to 8 letters from the basic Arabic alphabet.',
       sourceLink: 'Illustrated Libyan Sign Language dictionary', publisherLink: 'Dictionary page on the publisher’s website', playNow: 'Play now', nextLesson: 'Next lesson',
       compare: {
         alphabet: {
@@ -729,7 +729,7 @@ const SignLanguageLessons = (() => {
 
   function spelling(text) {
     return `<details class="sign-kids-note sign-kids-spelling"><summary>${text.spelling}</summary>
-      <p>${text.spellIntro}</p><div class="sign-kids-spelling-examples">${['باب', 'قلم', 'ورد', 'بيت'].map(word => `<button type="button" lang="ar" dir="rtl" data-keep-language data-sign-kids-example="${word}">${word}</button>`).join('')}</div>
+      <p>${text.spellIntro}</p><div class="sign-kids-spelling-examples">${['باب', 'قلم', 'ورد', 'بيت', 'زِرّ', 'رُزّ'].map(word => `<button type="button" lang="ar" dir="rtl" data-keep-language data-sign-kids-example="${word}">${word}</button>`).join('')}</div>
       <form id="signKidsSpellForm"><label for="signKidsSpellInput">${text.spellLabel}</label><div class="sign-kids-spelling-controls"><input id="signKidsSpellInput" type="text" dir="rtl" lang="ar" maxlength="16" autocomplete="off" spellcheck="false"><button>${text.spellButton}</button></div></form>
       <div id="signKidsSpellingResult" aria-live="polite"></div>
     </details>`;
