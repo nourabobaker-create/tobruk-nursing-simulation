@@ -170,3 +170,16 @@ add(
   '1 · Inhaler mouthpiece. 2 · Inhaler port on the chamber. 3 · Spacer mouthpiece. Open the related inhaler card to identify the medicine canister.|1 · قطعة فم البخّاخ. 2 · فتحة توصيل البخّاخ بالحجرة. 3 · قطعة فم حجرة المباعدة. انتقل إلى بطاقة البخّاخ للتعرّف إلى عبوة الدواء.',
   ['spacerSussex'], {checked: '24 Dec 2026|24 ديسمبر 2026', related: ['inhaler']}
 );
+
+window.ATLAS_SOURCES.penlightOpenRN = [
+  'Open RN · Nursing Skills, 2nd ed., 6.5 Assessing Cranial Nerves',
+  'https://wtcs.pressbooks.pub/nursingskills/chapter/6-5-assessing-cranial-nerves/'
+];
+add(
+  'exam-penlight', 'tools', 'Examination penlight|مصباح الفحص القلمي', 'exam-penlight',
+  'On the skills-lab tray is a slim lamp with a pocket clip. Which end sends light towards the eye?|على صينية معمل المهارات مصباح رفيع مزوّد بمشبك جيب. من أيّ طرف يخرج الضوء نحو العين؟',
+  'The nurse uses the penlight to observe how each pupil responds when light reaches one eye. The lamp supplies the light. The nurse observes and records the response.|يستخدم الممرّض المصباح لملاحظة استجابة كلّ حدقة عندما يضيء إحدى العينين. يوفّر المصباح الضوء، ويلاحظ الممرّض الاستجابة ويدوّنها.',
+  'In a fictional demonstration the instructor illuminates the right eye. Both pupils become smaller. Constriction of the right pupil is the direct response. Constriction of the left pupil is the consensual response. Which response would be direct if the instructor illuminated the left eye instead? The left pupil’s constriction.|في عرض افتراضي أضاء المدرّب العين اليمنى فتضيّقت الحدقتان. تضيّق الحدقة اليمنى هو الاستجابة المباشرة، وتضيّق اليسرى هو الاستجابة التوافقية. لو أضاء المدرّب العين اليسرى، فأيّ استجابة تُسمّى مباشرة؟ تضيّق الحدقة اليسرى.',
+  '1 · Lamp opening, where the light emerges. 2 · Barrel, held in the hand. 3 · Pocket clip. Follow the beam from the opening at 1.|1 · فتحة المصباح التي يخرج منها الضوء. 2 · جسم المصباح الذي تمسكه اليد. 3 · مشبك الجيب. تتبّع شعاع الضوء بدءًا من الفتحة عند الرقم 1.',
+  ['penlightOpenRN'], {checked: '28 Dec 2026|28 ديسمبر 2026', related: ['chart-neuro']}
+);

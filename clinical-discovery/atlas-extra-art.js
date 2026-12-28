@@ -8,6 +8,17 @@ const wheel=(x,y,rad=17)=>c(x,y,rad,'#526c60')+c(x,y,rad-6,'#f7f7ee');
 const board=r(45,32,231,169,'#fdfcf3',4)+r(36,195,249,12,'#9eb6a5',2)+r(64,56,80,53,'#d8e9db',3)+r(168,56,82,53,'#eddbb4',3)+r(64,129,80,50,'#e8dfcf',3)+r(168,129,82,50,'#d5e5e8',3);
 const caseKit=r(66,83,192,128,'#507d67',15)+p('M120 81V56H198V81','fill="none" stroke-width="10"')+r(144,108,35,72,'#fcf8e7',2)+r(125,127,73,34,'#fcf8e7',2);
 const shapes={
+ 'exam-penlight': `
+   <g direction="ltr">
+     ${p('M68 116L20 98V160L68 141Z','fill="#fbefbd" stroke="none"')}
+     ${r(70,111,198,36,'#7eaa9b',15)}
+     ${r(65,109,28,40,'#4b7768',5)}
+     <ellipse cx="67" cy="129" rx="5" ry="16" fill="#fff5c9"/>
+     ${p('M252 113V99Q252 94 245 94H192Q185 94 185 102','fill="none" stroke="#487063" stroke-width="5"')}
+     ${p('M65 148L48 171','fill="none"')}${t(44,195,'1',23)}
+     ${p('M153 148V175','fill="none"')}${t(153,199,'2',23)}
+     ${p('M216 91V69','fill="none"')}${t(216,59,'3',23)}
+   </g>`,
  'inhaler-spacer': `
    <g direction="ltr">
      ${r(30,67,22,57,'#bccbc4',5)}
