@@ -77,7 +77,10 @@ const SignLanguageLessons = (() => {
     time: { choices: ['thursday', 'saturday'], answer: 'saturday' },
     colors: { choices: ['brown', 'grey'], answer: 'grey' },
   };
-  const aboveBelowComparison = { id: 'signKidsAboveBelow', choices: ['above', 'below'], answer: 'below' };
+  const placeComparisons = [
+    { id: 'signKidsAboveBelow', textKey: 'aboveBelow', choices: ['above', 'below'], answer: 'below' },
+    { id: 'signKidsFrontBehind', textKey: 'frontBehind', choices: ['in-front', 'behind'], answer: 'behind' },
+  ];
   const redWhiteGreenComparison = { id: 'signKidsRedWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' };
   const sunsetIshaComparison = { id: 'signKidsSunsetIsha', choices: ['sunset', 'isha'], answer: 'isha' };
   const spoonJugComparison = { id: 'signKidsSpoonJug', choices: ['spoon', 'pitcher'], answer: 'pitcher' };
@@ -189,6 +192,12 @@ const SignLanguageLessons = (() => {
           prompt: 'وضعتَ لعبتك داخل الصندوق. أيّ رسم يمثّل «داخل»؟ انظر إلى اتجاه السهم.',
           retry: 'في «داخل»، يشير السهم نحو الفراغ تحت اليد الثابتة. جرّب الرسم الآخر.',
           correct: 'أحسنت! في «داخل» تتحرّك اليد اليمنى نحو الفراغ تحت اليد اليسرى. في «خارج» تبتعد عنه.',
+        },
+        frontBehind: {
+          title: 'الحقيبة أمام الباب أم خلفه؟',
+          prompt: 'تركتَ حقيبتك خلف الباب. أيّ رسم يُظهر إشارة «خلف»؟ انظر إلى اليد المفتوحة.',
+          retry: 'ابحث عن اليد اليمنى المفتوحة في الرسم الذي تكون فيه أقرب إلى جسم الطفل من قبضته اليسرى.',
+          correct: 'أحسنت! في «خلف» تكون اليمنى المفتوحة أقرب إلى الجسم من اليسرى. في «أمام» تكون أبعد. تبقى اليسرى ثابتة عند علامة ⊗ في الرسمين.',
         },
         aboveBelow: {
           title: 'فوق الكرسي أم تحته؟',
@@ -348,6 +357,12 @@ const SignLanguageLessons = (() => {
           prompt: 'You put your toy inside the box. Which drawing shows “Inside”? Look at the direction of the arrow.',
           retry: 'For “Inside”, the arrow points towards the space under the still hand. Try the other drawing.',
           correct: 'Well done! For “Inside”, the right hand moves into the space under the left hand. For “Outside”, it moves away.',
+        },
+        frontBehind: {
+          title: 'In front of the door or behind it?',
+          prompt: 'You left your bag behind the door. Which drawing shows “Behind”? Look at the open hand.',
+          retry: 'Find the drawing where the open right hand is closer to the child’s body than the left fist.',
+          correct: 'Well done! For “Behind”, the open right hand is closer to the body than the left hand. For “In front”, it is farther away. In both drawings, the left hand stays still at the ⊗ mark.',
         },
         aboveBelow: {
           title: 'Above or below the chair?',
@@ -774,7 +789,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'alphabet' ? spelling(text) : ''}
       ${comparisons[unit.id] ? contrast(comparisons[unit.id].choices, english, text.compare[unit.id]) : ''}
       ${unit.id === 'alphabet' ? alphabetComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
-      ${unit.id === 'places' ? contrast(aboveBelowComparison.choices, english, text.compare.aboveBelow, aboveBelowComparison.id) : ''}
+      ${unit.id === 'places' ? placeComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'colors' ? contrast(redWhiteGreenComparison.choices, english, text.compare.redWhiteGreen, redWhiteGreenComparison.id) : ''}
       ${unit.id === 'time' ? contrast(sunsetIshaComparison.choices, english, text.compare.sunsetIsha, sunsetIshaComparison.id) : ''}
       ${unit.id === 'family' ? contrast(spoonJugComparison.choices, english, text.compare.spoonJug, spoonJugComparison.id) : ''}
@@ -867,7 +882,7 @@ const SignLanguageLessons = (() => {
       alphabetComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     }
     if (unit.id === 'numbers') numberComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
-    if (unit.id === 'places') bindContrast(main, aboveBelowComparison.answer, text.compare.aboveBelow, aboveBelowComparison.id);
+    if (unit.id === 'places') placeComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'colors') bindContrast(main, redWhiteGreenComparison.answer, text.compare.redWhiteGreen, redWhiteGreenComparison.id);
     if (unit.id === 'time') bindContrast(main, sunsetIshaComparison.answer, text.compare.sunsetIsha, sunsetIshaComparison.id);
     if (unit.id === 'family') bindContrast(main, spoonJugComparison.answer, text.compare.spoonJug, spoonJugComparison.id);
