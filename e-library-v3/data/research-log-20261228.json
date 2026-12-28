@@ -85,22 +85,22 @@
       "CRS-049"
     ],
     "link_or_edition_updates": 1,
-    "seven_day_published_total": 240,
+    "seven_day_published_total": 280,
     "seven_day_published_by_type": {
-      "guide": 109,
-      "tool": 29,
-      "book": 31,
-      "paper": 62,
+      "guide": 127,
+      "tool": 31,
+      "book": 40,
+      "paper": 73,
       "chapter": 6,
       "article": 2,
       "course": 1
     },
     "seven_day_published_by_language": {
-      "en": 190,
-      "ar": 47,
+      "en": 219,
+      "ar": 58,
       "multi": 3
     },
-    "seven_day_link_or_edition_updates": 1
+    "seven_day_link_or_edition_updates": 2
   },
   "seven_day_published": [
     {
@@ -141,9 +141,9 @@
     },
     {
       "date": "2026-12-28",
-      "published": null,
-      "confirmed_runs": 0,
-      "confirmed_log": false
+      "published": 40,
+      "confirmed_runs": 1,
+      "confirmed_log": true
     }
   ],
   "searches": [
@@ -572,11 +572,15 @@
     "موضع العناوين": "source-report.html#search-20261228",
     "مقارنة بالهدف": "40 من هدف 25–40 إضافة. تشمل 16 كتابًا كاملًا أو دليلًا مرجعيًا موسعًا مقابل هدف 8–12.",
     "الاستبعاد والتأجيل": "أسباب كل قرار مدونة مع المرشح. شملت تكرار طبعة أو عمل، أو عدم إثبات المتن وحالته العلمية، أو اختلاف صلته بالمقرر.",
-    "حالة النشر": "بانتظار فحص النسخة العامة.",
+    "حالة النشر": "نُشر 40 مصدرًا. طوبقت 77 ملفًا في النسخة العامة، وتحقق عرض البطاقات والعدد والبحث بمعيار تجريبي ومعرّفات فتح المصادر والحفظ وتصدير CSV.",
     "الجولة التالية": [
-      "ابدأ بالمؤهل المؤجل بعد مطابقة الفرع الحالي.",
-      "وسّع البحث في المراجع العربية للتمريض السريري والعلوم المساندة، وفي أدلة التقييم والتغذية الراجعة ومعاجم المصطلحات."
-    ]
+      "ابدأ بالمصادر المؤهلة المؤجلة وعددها 37 بعد مطابقتها بالنسخة المنشورة حديثًا.",
+      "واصل فحص المراجع العربية للتمريض السريري والتثقيف ودعم الكيمياء الحيوية والمصطلحات، وابحث عن نص السياسة الوطنية الليبية للتمريض والقبالة من الجهة الأصلية.",
+      "تحقّق من الروابط البديلة عند العودة إلى المصادر ذات القراءة المثبتة التي قيّد خادمها التنزيل المباشر."
+    ],
+    "حصيلة آخر سبعة أيام": "280 مصدرًا منشورًا في الجولات الموثقة من 22 إلى 28 ديسمبر بتوقيت طبرق.",
+    "التحميل": "تم التحقق من تنزيل مباشر رسمي لـ25 مصدرًا. ثبتت قراءة بقية الدفعة من الروابط المعروضة.",
+    "عائق النشر": "تم النشر والتحقق من النسخة العامة. حالات تعذر التحقق من المرشحين موضحة في السجل."
   },
   "candidates": [
     {
@@ -9670,8 +9674,73 @@
     }
   },
   "validation": {
-    "publication_status": "pending_public_verification",
+    "publication_status": "published",
     "baseline_mapping_rows": 126,
-    "course_mapping": "partial course-level support"
-  }
+    "course_mapping": "partial course-level support",
+    "public_verification": {
+      "checked_at": "2026-12-28T15:56:26+02:00",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "matched_files": 77,
+      "files": {
+        "README.md": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "sha256": "5e6c4a5d7aad1fd48bca260b9d9c3c1a63abb218f8c2e0a44a06ffc5f7844bbe"
+        },
+        "index.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+          "sha256": "70ce5198370aa1bd9f1930d9d151d7d51f34a69fbfc1750808bb5f6bf9d7dd2e"
+        },
+        "data/source-report.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "sha256": "742a7b9cb3165866160011bcff1fb100985e04519b416c7b2d74b49ca0dc9e65"
+        },
+        "data/research-papers.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "sha256": "bcd7453520193a5d70369e398507e705a0a23fa181e2fd66170604f494c22507"
+        },
+        "data/catalog.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "sha256": "a53e972b4140dfdb5849111ae1be259b42a4be0f8aaecf8818d2de97d50198b2"
+        },
+        "data/resources-64.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-64.js?v=20261228-1",
+          "sha256": "40fdff1c6c794a0ecc0d1ef343f568d40b60410e07d2545a4abedadf1c1590e3"
+        },
+        "data/research-log-20261228.json": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261228.json",
+          "sha256": "841c714729827fdadcc091664f396142b4716c583a879f643cbae71d0ae52658"
+        }
+      },
+      "render": {
+        "resources": 4639,
+        "cards": 40,
+        "metrics": 40,
+        "local_saved": true,
+        "csv_export": true,
+        "test": "Production DOM functions for cards, representative search, open metrics, saved items and export on byte-identical staged and public assets"
+      },
+      "commit": "2fea0cc3ceb98b1adaaa9d91e95062f82e87db1b",
+      "workflow_id": 52309379876,
+      "links": {
+        "المكتبة": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+        "سجل المصادر": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html#search-20261228",
+        "GitHub Pages": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/52309379876"
+      },
+      "scope_ar": "تحققت مطابقة ملفات المكتبة العامة للنسخة التي اجتازت اختبار واجهة المكتبة، قبل إلحاق هذا الدليل بالسجل."
+    }
+  },
+  "alternate_reading_followup": [
+    {
+      "id": "ropponen-vr-nursing-students-rct-meta-2025",
+      "url": "https://oulurepo.oulu.fi/server/api/core/bitstreams/fcbeaacd-1b5c-456d-b959-38435856b561/content",
+      "observed": "turn400031446view0",
+      "reason": "نسخة مؤسسية من العمل نفسه ظهرت كاملة في أداة القراءة؛ يعاد فحص الوصول المباشر."
+    },
+    {
+      "id": "au-get-up-grow-staff-carer-book-ar-2010",
+      "url": "https://www.health.gov.au/resources/publications/staff-and-carer-book?language=ar",
+      "observed": "turn725380206view0",
+      "reason": "صفحة الناشر للنسخة العربية. يفحص عرضها وتنزيلها مرة أخرى عند مراجعة الروابط."
+    }
+  ]
 }
