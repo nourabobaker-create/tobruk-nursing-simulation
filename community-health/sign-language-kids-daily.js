@@ -238,7 +238,8 @@ const SignKidsDailyArt = (() => {
       ${arrow('M74 95l12 24', [[74,95,-117],[86,119,63]], true)}`,
     worried: () => `${person()}${arms('106 146', '76 181', '100 151')}${arms('194 145', '231 205', '203 185')}
       ${hand('cupped', 100, 151, -14, true)}${hand('cupped', 203, 185, 194, false)}
-      ${arrow('M124 189v-24m50-30v29', [[124,164,-90],[174,165,90]], true)}`,
+      ${arrow('M124 189v-24m50-30v29', [[124,164,-90],[174,165,90]], true)}
+      <path d="M117 161h14m36 7h14" stroke="${palette.arrow}" stroke-width="2.6" stroke-linecap="round"/>`,
     confused: () => `${person()}${arms('105 144', '64 137', '79 90')}${arms('195 145', '240 150', '210 112')}
       ${hand('spread', 79, 90, -53, true)}${hand('flatThumb', 210, 112, -98, true)}
       ${arrow('M73 46l33-8m112 62 25 21', [[73,46,166],[106,38,-14],[218,100,-140],[243,121,40]], true)}`,
@@ -287,7 +288,7 @@ const SignKidsDailyArt = (() => {
     ['fish', 'animals', 'سمك', 'Fish', 135, 'ضع يديك أمام صدرك بحيث تكون اليمنى أمام اليسرى والأصابع متقاربة. حرّك اليمنى إلى الأمام بحركة متموّجة كما يبيّن السهم.', 'Hold your hands in front of your chest with the right hand ahead of the left, fingers together. Move your right hand forward along the wavy arrow.'],
     ['bird', 'animals', 'عصفور', 'Bird', 136, 'قرّب يدك اليمنى من فمك. وجّه السبّابة والإبهام إلى أعلى وأمامك مثل منقار صغير.', 'Bring your right hand near your mouth. Point your index finger and thumb forwards and up like a small beak.'],
     ['turtle', 'animals', 'سلحفاة', 'Turtle', 136, 'ضع اليمنى فوق اليسرى أمامك والراحتان إلى أسفل. اجعل الأصابع متقاربة والإبهامين بارزين على الجانبين كما في الرسم.', 'Place your right hand on top of your left in front of you, with both palms down. Keep the fingers together and let the thumbs stick out at the sides as shown.'],
-    ['worried', 'feelings', 'قلق', 'Worried', 94, 'قرّب يديك من صدرك وأصابعك منحنية قليلًا. حرّك اليمنى إلى أعلى واليسرى إلى أسفل وفق السهمين المتقطّعين.', 'Hold your hands near your chest with the fingers slightly curved. Move your right hand up and your left hand down, following the two dashed arrows.'],
+    ['worried', 'feelings', 'قلق', 'Worried', 94, 'قرّب يديك من صدرك وأصابعك منحنية قليلًا. حرّك اليمنى إلى أعلى واليسرى إلى أسفل وفق السهمين المتقطّعين. لاحظ الخطّ القصير عند رأس كلّ سهم.', 'Hold your hands near your chest with the fingers slightly curved. Move your right hand up and your left hand down, following the two dashed arrows. Look for the short line at each arrowhead.'],
     ['confused', 'feelings', 'مرتبك', 'Confused', 94, 'افتح أصابع يديك، وقرّب اليسرى من جانب رأسك وارفع اليمنى قرب الجبهة. حرّك كلّ يد ذهابًا وإيابًا بحسب سهمها المتقطّع.', 'Open your fingers, bringing your left hand beside your head and raising your right near your forehead. Move each hand back and forth along its dashed arrow.'],
     ['crying', 'feelings', 'بكاء', 'Crying', 98, 'قرّب يدك اليمنى من وجهك مع ترك فراغ بين السبّابة والإبهام. حرّك اليد صعودًا ونزولًا باتجاه السهم المتقطّع.', 'Bring your right hand near your face with a gap between your index finger and thumb. Move the hand up and down along the dashed arrow.'],
     ['break-apart', 'actions', 'يكسر', 'Break', 221, 'اقبض يديك أمامك. ابدأ عند النقطتين المتقاربتين، ثم باعد بين القبضتين باتّباع السهمين المقوّسين.', 'Make two fists in front of you. Start at the two dots close together, then move your fists apart along the curved arrows.'],
