@@ -86,6 +86,7 @@ const SignLanguageLessons = (() => {
   const spoonJugComparison = { id: 'signKidsSpoonJug', choices: ['spoon', 'pitcher'], answer: 'pitcher' };
   const whatHowManyComparison = { id: 'signKidsWhatHowMany', choices: ['what', 'how-many'], answer: 'how-many' };
   const numberComparisons = [
+    { id: 'signKidsSixEightNine', textKey: 'sixEightNine', choices: ['nine', 'eight', 'six'], answer: 'six' },
     { id: 'signKidsFourFive', textKey: 'fourFive', choices: ['four', 'five'], answer: 'five' },
     { id: 'signKidsThreeTha', textKey: 'threeTha', choices: ['letter-tha', 'three'], answer: 'three' },
     { id: 'signKidsElevenTwelveEight', textKey: 'elevenTwelveEight', choices: ['eight', 'twelve', 'eleven'], answer: 'twelve' },
@@ -156,6 +157,12 @@ const SignLanguageLessons = (() => {
           prompt: 'ترتفع السبابة والوسطى في الرسمين. أيّ رسم يمثّل 7؟',
           retry: 'جرّب الرسم الآخر. في إشارة 7 يرى زميلك راحة يدك.',
           correct: 'أحسنت! في إشارة 7 يرى زميلك راحة يدك، وفي إشارة 2 يرى ظهرها.',
+        },
+        sixEightNine: {
+          title: 'أيّ إصبع يشير إلى أسفل؟',
+          prompt: 'عدّ صديقك ستّ سيارات صغيرة. أيّ رسم يُظهر الرقم 6؟ لاحظ السبّابة والإبهام.',
+          retry: 'ابحث عن سبّابة تشير إلى أسفل وإبهام ممدود إلى الجانب.',
+          correct: 'أحسنت! في 6 تشير السبّابة إلى أسفل والإبهام إلى الجانب. في 8 تشير السبّابة والوسطى إلى أسفل. في 9 يشير الإبهام وحده إلى أسفل.',
         },
         fourFive: {
           title: 'أربع مكعّبات أم خمس؟',
@@ -321,6 +328,12 @@ const SignLanguageLessons = (() => {
           prompt: 'The index and middle fingers are raised in both drawings. Which drawing shows 7?',
           retry: 'Try the other drawing. For 7, your partner sees your palm.',
           correct: 'Well done! For 7, your partner sees your palm. For 2, they see the back of your hand.',
+        },
+        sixEightNine: {
+          title: 'Which finger points down?',
+          prompt: 'Your friend counted six toy cars. Which drawing shows 6? Look at the index finger and thumb.',
+          retry: 'Look for an index finger pointing down and a thumb sticking out to the side.',
+          correct: 'Well done! For 6, the index finger points down and the thumb sticks out to the side. For 8, the index and middle fingers point down. For 9, only the thumb points down.',
         },
         fourFive: {
           title: 'Four blocks or five?',
