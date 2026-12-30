@@ -50,7 +50,7 @@ const SignLanguageLessons = (() => {
   const vocabulary = [
     makeWords('greetings', ['التحية والأسئلة', 'Greetings and questions'], ['جرّب إشارة للتحية، ثم اختَر بطاقة مثل «شكرًا» أو «أين؟».', 'Try a greeting, then choose a card for “Thank you” or “Where?”'],
       [wordById.get('thank-you'), wordById.get('please'), ...speech]),
-    makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['تدرّب على إشارات الأسرة والملابس والطعام. ابحث عن بطاقات الفاكهة في المجموعتين الرابعة والخامسة.', 'Practise signs for family, clothes and food. Look for the fruit cards in Sets 4 and 5.'],
+    makeWords('family', ['البيت والأسرة والطعام', 'Home, family and food'], ['تدرّب على إشارات الأسرة والملابس والطعام. تجد بطاقات الفاكهة في المجموعتين الثالثة والرابعة، والخضار في المجموعة السادسة.', 'Practise signs for family, clothes and food. Find fruit cards in Sets 3 and 4 and vegetables in Set 6.'],
       [...withArt(SignKidsHomeArt), wordById.get('water'), wordById.get('sleep')]),
     makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. ابحث عن بطاقات الحيوانات في المجموعات من 6 إلى 8.', 'Try a sign for how you feel or something you do during the day. Look for the animal cards in Sets 6 to 8.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد. جرّبا «يمين» و«يسار» في المجموعة الثالثة، ثم ابحثا عن أشياء في البيت في المجموعة الرابعة.', 'Show a friend something near or far. Try “Right” and “Left” in Set 3, then look for things around the house in Set 4.'],
@@ -83,7 +83,10 @@ const SignLanguageLessons = (() => {
   ];
   const redWhiteGreenComparison = { id: 'signKidsRedWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' };
   const sunsetIshaComparison = { id: 'signKidsSunsetIsha', choices: ['sunset', 'isha'], answer: 'isha' };
-  const spoonJugComparison = { id: 'signKidsSpoonJug', choices: ['spoon', 'pitcher'], answer: 'pitcher' };
+  const familyComparisons = [
+    { id: 'signKidsSpoonJug', textKey: 'spoonJug', choices: ['spoon', 'pitcher'], answer: 'pitcher' },
+    { id: 'signKidsCauliflowerBanana', textKey: 'cauliflowerBanana', choices: ['banana', 'cauliflower'], answer: 'cauliflower' },
+  ];
   const greetingsComparisons = [
     { id: 'signKidsWhatHowMany', textKey: 'whatHowMany', choices: ['what', 'how-many'], answer: 'how-many' },
     { id: 'signKidsMeYou', textKey: 'meYou', choices: ['you', 'me'], answer: 'me' },
@@ -226,6 +229,12 @@ const SignLanguageLessons = (() => {
           prompt: 'ترى إبريق الماء على المائدة. أيّ رسم يُظهر إشارة «إبريق»؟ لاحظ اتجاه السهم المقوّس.',
           retry: 'ابحث عن السهم الذي ينزل نحو اليد اليسرى الثابتة عند علامة ⊗.',
           correct: 'أحسنت! في «إبريق» تتّجه القبضة اليمنى إلى أسفل نحو اليسرى الثابتة. في «ملعقة» تتّجه القبضة اليمنى إلى أعلى نحو الفم.',
+        },
+        cauliflowerBanana: {
+          title: 'قرنبيط أم موز؟',
+          prompt: 'أيّ رسم يُظهر إشارة «قرنبيط»؟ انظر إلى اليدين والأسهم.',
+          retry: 'ابحث عن رسم فيه سهمان مقوّسان إلى أسفل، سهم لكلّ يد.',
+          correct: 'أحسنت! في «قرنبيط» تتحرّك اليدان إلى أسفل. في «موز» تتحرّك اليمنى إلى أسفل وتبقى اليسرى ثابتة عند علامة ⊗.',
         },
         daily: {
           title: 'كرة التنس أم تنس الطاولة؟',
@@ -403,6 +412,12 @@ const SignLanguageLessons = (() => {
           prompt: 'You see a water jug on the table. Which drawing shows the sign for “Jug”? Look at where the curved arrow points.',
           retry: 'Look for an arrow curving down towards the left hand, held still at the ⊗ mark.',
           correct: 'Well done! For “Jug”, the right fist moves down towards the still left hand. For “Spoon”, the right fist moves up towards the mouth.',
+        },
+        cauliflowerBanana: {
+          title: 'Cauliflower or banana?',
+          prompt: 'Which drawing shows the sign for “Cauliflower”? Look at both hands and the arrows.',
+          retry: 'Look for two arrows curving down, one for each hand.',
+          correct: 'Well done! In “Cauliflower”, both hands move down. In “Banana”, the right hand moves down and the left hand stays still at the ⊗ mark.',
         },
         daily: {
           title: 'Tennis or table tennis?',
@@ -820,7 +835,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'places' ? placeComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'colors' ? contrast(redWhiteGreenComparison.choices, english, text.compare.redWhiteGreen, redWhiteGreenComparison.id) : ''}
       ${unit.id === 'time' ? contrast(sunsetIshaComparison.choices, english, text.compare.sunsetIsha, sunsetIshaComparison.id) : ''}
-      ${unit.id === 'family' ? contrast(spoonJugComparison.choices, english, text.compare.spoonJug, spoonJugComparison.id) : ''}
+      ${unit.id === 'family' ? familyComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'greetings' ? greetingsComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
@@ -913,7 +928,7 @@ const SignLanguageLessons = (() => {
     if (unit.id === 'places') placeComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'colors') bindContrast(main, redWhiteGreenComparison.answer, text.compare.redWhiteGreen, redWhiteGreenComparison.id);
     if (unit.id === 'time') bindContrast(main, sunsetIshaComparison.answer, text.compare.sunsetIsha, sunsetIshaComparison.id);
-    if (unit.id === 'family') bindContrast(main, spoonJugComparison.answer, text.compare.spoonJug, spoonJugComparison.id);
+    if (unit.id === 'family') familyComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'greetings') greetingsComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
   }
