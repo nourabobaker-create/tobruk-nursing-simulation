@@ -7,7 +7,17 @@ const t=(x,y,s,z=16)=>`<text x="${x}" y="${y}" font-size="${z}" text-anchor="mid
 const wheel=(x,y,rad=17)=>c(x,y,rad,'#526c60')+c(x,y,rad-6,'#f7f7ee');
 const board=r(45,32,231,169,'#fdfcf3',4)+r(36,195,249,12,'#9eb6a5',2)+r(64,56,80,53,'#d8e9db',3)+r(168,56,82,53,'#eddbb4',3)+r(64,129,80,50,'#e8dfcf',3)+r(168,129,82,50,'#d5e5e8',3);
 const caseKit=r(66,83,192,128,'#507d67',15)+p('M120 81V56H198V81','fill="none" stroke-width="10"')+r(144,108,35,72,'#fcf8e7',2)+r(125,127,73,34,'#fcf8e7',2);
+// Both frames share a three-quarter view so students can compare their feet.
+const frameView=(x,label,frontWheels)=>`<g transform="translate(${x} 0)" direction="ltr">
+  ${p('M20 169L30 76Q32 68 39 73L61 87Q66 90 66 97L62 194 M94 159L99 65Q100 57 107 61L129 74Q134 77 134 85L140 184','fill="none" stroke="#67867a" stroke-width="6"')}
+  ${p('M28 107L64 127 M99 96L135 117 M65 112L135 101 M64 128L136 117','fill="none" stroke="#8da99d" stroke-width="4"')}
+  ${p('M36 72L53 82 M105 61L122 70','stroke="#385b50" stroke-width="8"')}
+  ${r(15,165,11,10,'#365a4c',2)}${r(89,155,11,10,'#365a4c',2)}
+  ${frontWheels ? wheel(62,193,9)+wheel(140,183,9) : r(57,189,11,10,'#365a4c',2)+r(135,179,11,10,'#365a4c',2)}
+  ${t(81,228,label,23)}
+</g>`;
 const shapes={
+ 'walking-frame-pair':frameView(0,'A',false)+frameView(160,'B',true),
  'exam-penlight': `
    <g direction="ltr">
      ${p('M68 116L20 98V160L68 141Z','fill="#fbefbd" stroke="none"')}
