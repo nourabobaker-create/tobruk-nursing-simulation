@@ -103,6 +103,9 @@ const SignKidsHomeArt = (() => {
     makeItem('potato', 'بطاطا', 'Potato', 59,
       'ثبّت قبضتك اليسرى عند علامة ⊗. مدّ سبّابة اليمنى إلى الأمام فوق القبضة، ثم حرّك اليمنى نحو جسمك حتى الخطّ القصير.',
       'Keep your left fist still at the ⊗ mark. Point your right index finger forwards above the fist, then move your right hand back towards your body as far as the short line.'),
+    makeItem('cauliflower', 'قرنبيط', 'Cauliflower', 59,
+      'قرّب معصميك أمام صدرك. اثنِ أصابعك قليلًا واجعل راحتيك متقابلتين. حرّك اليدين معًا إلى أسفل على القوسين، مبتعدتين عن بعضهما في بداية الحركة.',
+      'Bring your wrists close together in front of your chest. Curl your fingers slightly and face your palms towards each other. Move both hands down along the curves, moving apart as you start.'),
     makeItem('aubergine', 'باذنجان', 'Aubergine', 61,
       'ثبّت اليسرى عند علامة ⊗ وأصابعها متباعدة قليلًا كما في الرسم. اجمع أطراف أصابع اليمنى وابدأ عند النقطة قرب اليسرى، ثم حرّك اليمنى نحو يمينك.',
       'Keep your left hand still at the ⊗ mark with its fingers slightly apart as shown. Bring your right fingertips together, start at the dot beside the left hand, then move your right hand to your right.'),
@@ -114,6 +117,7 @@ const SignKidsHomeArt = (() => {
     plateEdge: ['M-5-11q12-6 25-4l18 1q6 0 6 4 0 5-7 6l-14 1 18 14q5 4 2 8-3 4-9 1L21 11q-2 6-8 5-2 5-8 3-5 3-9-2l-4-7z', 'M1 13l7 4m1-10 7 6m-2-22q5 5 10 6'],
     forkTines: ['M-11-5h22l2 15q8 8 8 20l-1 25q0 6-5 6-4 0-4-6l-2-18-2 29q0 6-5 6-5-1-5-7l-1-27-4 25q-1 5-5 5-5-1-4-7l2-25-5 3q-5 2-6-4l2-13 9-11z', 'M-13 31q5-4 6-10m3 13 1-10m11 11 1-13'],
     cupIndex: ['M-10 6v-12q-7-7-6-17 0-6 5-7 2-7 9-7l5-12q4-8 12-9l10-1q5-1 6 4 1 4-4 5l-8 1-5 10q4 5 2 12l10-3 13-2q5-1 7 4 1 4-4 6l-16 4q-2 9-10 15L8 6z', 'M-12-26q5 0 7 7m2-12q5 2 7 8m-1-14q5 1 8 6m2 10q2 4 8 5'],
+    cuppedInward: ['M-9 6v-15q-6-9-7-19l-1-15q0-5 4-6 5 0 6 5l2 13-1-20q0-5 5-5 4 0 5 5l1 18 1-14q0-5 5-5 4 0 4 5l-1 17 4-9q2-4 6-2 3 2 1 7l-5 13 4-3q5-3 7 1 2 4-2 8l-9 8q-3 6-9 9v4z', 'M-9-34l2 10m11-13-1 10m10-4-3 8m0 14q4-4 9-5'],
     curvedFlat: ['M-8 5l-4-15q-4-9-2-18 0-5 3-9l5-11q2-4 6-2 2 2 1 5l3-7q2-4 6-2 3 2 1 6l2-4q3-4 6-2 3 2 1 6 3-3 6-1 3 2 0 7l-7 20q-2 10-10 15L8 5z', 'M0-44l-5 13m15-17-7 19m15-19-6 20'],
     spectacle: ['M-9 6l-2-17q-7-4-8-14 0-6 5-7 1-4 7-4 5-8 9-11 6-4 14 0l8 5q4 3 1 7-2 2-6 0l-9-4-5 6q-3 5 0 9 3 5 10 3l9-4q5-2 7 2 2 3-3 6l-11 6-7 7-3 10z', 'M-13-29l7 4m-4-9 7 5m-1 10q5 4 10 3'],
     index: ['M-10 6v-15q-4-7-3-13 0-4 4-4 1-5 6-4 1-5 6-3l2-16q0-4 4-4t4 4l-2 27 4-4q4-2 5 2l-4 12q-1 6-6 10v8z', 'M-9-26q1 4 5 5m3-8q0 5 4 6m4-4v7m-9 5q7 2 11-4'],
@@ -288,6 +292,10 @@ const SignKidsHomeArt = (() => {
       ${arm(142, 146, 128, 161, 103, 154)}${hand('index', 103, 154, -93, 1, .78)}
       ${arrow('M70 117h51', 121, 117, 0)}
       <path d="M124 109v16" stroke="${motionColor}" stroke-width="3" stroke-linecap="round"/>`],
+    cauliflower: [() => `${front(150)}${arm(101, 148, 106, 193, 133, 175)}
+      ${arm(199, 148, 194, 193, 167, 175)}
+      ${hand('cuppedInward', 133, 174, -23, 1, .96)}${hand('cuppedInward', 167, 174, 23, -1, .96)}
+      ${arrow('M99 134q-30 27-7 59', 92, 193, 54)}${arrow('M201 134q30 27 7 59', 208, 193, 126)}`],
     aubergine: [() => `${front(150)}${arm(198, 148, 224, 176, 212, 147)}
       ${hand('spread', 212, 146, -88, -1, .79)}${stillHand(207, 126)}
       ${arm(104, 148, 65, 192, 74, 167)}${hand('bite', 74, 165, 65, 1, .84)}
