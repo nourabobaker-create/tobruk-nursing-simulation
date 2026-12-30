@@ -30,9 +30,20 @@
       "ar": 7,
       "multi": 2
     },
-    "published": 0,
-    "published_by_type": {},
-    "published_by_language": {},
+    "published": 40,
+    "published_by_type": {
+      "guide": 18,
+      "book": 4,
+      "tool": 6,
+      "article": 2,
+      "paper": 9,
+      "course": 1
+    },
+    "published_by_language": {
+      "en": 31,
+      "ar": 7,
+      "multi": 2
+    },
     "books_or_substantial_manuals": 19,
     "books_or_substantial_manual_ids": [
       "uganda-moes-teachers-guide-certificate-nursing-2018",
@@ -102,23 +113,24 @@
       "CRS-049"
     ],
     "staged_updates": 1,
-    "link_or_edition_updates": 0,
-    "seven_day_published_total": 240,
+    "link_or_edition_updates": 1,
+    "seven_day_published_total": 280,
     "seven_day_published_by_type": {
-      "guide": 107,
-      "book": 43,
-      "tool": 22,
-      "paper": 56,
-      "article": 6,
+      "guide": 125,
+      "book": 47,
+      "tool": 28,
+      "paper": 65,
+      "article": 8,
       "chapter": 5,
-      "course": 1
+      "course": 2
     },
     "seven_day_published_by_language": {
-      "en": 181,
-      "ar": 57,
-      "multi": 2
+      "en": 212,
+      "ar": 64,
+      "multi": 4
     },
-    "seven_day_link_or_edition_updates": 4
+    "seven_day_link_or_edition_updates": 5,
+    "official_download_links": 22
   },
   "seven_day_published": [
     {
@@ -225,6 +237,26 @@
       },
       "updates": 2,
       "log": "research-log-20261229.json"
+    },
+    {
+      "date": "2026-12-30",
+      "published": 40,
+      "by_type": {
+        "guide": 18,
+        "book": 4,
+        "tool": 6,
+        "article": 2,
+        "paper": 9,
+        "course": 1
+      },
+      "by_language": {
+        "en": 31,
+        "ar": 7,
+        "multi": 2
+      },
+      "updates": 1,
+      "log": "research-log-20261230.json",
+      "commit": "0a129722bec7544b64292b777fef87d18090a938"
     }
   ],
   "searches": {
@@ -1179,10 +1211,12 @@
   },
   "report_ar": [
     "فُرز 158 مرشحًا مستقلًا وفُتح متن 110 منها. تأهل 78 مصدرًا. تكرر 38 مرشحًا، واستُبعد 16، وأُجّل 26 للتحقق.",
-    "اختير 40 مصدرًا (أدلة (18)، كتب كاملة (4)، أدوات تعليمية (6)، مواد تعليمية وتثقيفية (2)، أبحاث (9)، مقررات مفتوحة (1))، منها 19 كتابًا كاملًا أو دليلًا مرجعيًا موسعًا. بقي 38 مصدرًا مؤهلًا احتياطيًا.",
-    "هدف الجولة 25–40 مصدرًا. يبلغ الفهرس مع دفعة اليوم 4719 مدخلًا. تحديثات السجلات القائمة في الدفعة: 1.",
+    "نُشر 40 مصدرًا (أدلة (18)، كتب كاملة (4)، أدوات تعليمية (6)، مواد تعليمية وتثقيفية (2)، أبحاث (9)، مقررات مفتوحة (1))، منها 19 كتابًا كاملًا أو دليلًا مرجعيًا موسعًا. بقي 38 مصدرًا مؤهلًا احتياطيًا.",
+    "حققت الجولة هدفها البالغ 25–40 مصدرًا. بلغ الفهرس 4719 مدخلًا، منها 1600 بالعربية و525 بحثًا متاحًا مجانًا. تحديثات روابط وطبعات قائمة: 1.",
     "المقررات التي تدعمها الإضافات جزئيًا: اللغة الإنجليزية 1، التشريح ووظائف الأعضاء 1، الأسس النظرية في التمريض، الكيمياء الحيوية، الخبرة التعليمية المرتبطة 1، التقييم الصحي، التشريح ووظائف الأعضاء 2، أساسيات التمريض، الخبرة التعليمية المرتبطة 2، الأحياء الدقيقة للتمريض، الفيزيولوجيا المرضية، علم الأدوية، التغذية، اللغة الإنجليزية 2، الخبرة التعليمية المرتبطة 3، التغذية العلاجية، الخبرة التعليمية المرتبطة 4، تمريض صحة المجتمع، استراتيجيات التثقيف الصحي، أخلاقيات وتشريعات التمريض، تمريض البالغين 1، تمريض الأطفال، مقدمة في الحاسوب ومعلوماتية التمريض، تدريب تمريضي مكثف 1، مصطلحات طبية 1، الإحصاء الحيوي، تمريض الصحة النفسية والعقلية، تمريض البالغين 2، تدريب تمريضي مكثف 2، مهارات التواصل 3، تمريض الأورام والطوارئ والكوارث، تمريض البالغين 3، تدريب تمريضي مكثف 3، البحث التمريضي 1، القيادة والإدارة في التمريض، تدريب تمريضي مكثف 4، رعاية المسنين، تمريض العناية الحرجة، البحث التمريضي 2.",
     "تتضمن أسباب الاستبعاد والتأجيل تطابق الأعمال والطبعات، وغياب متن مجاني ثابت، والحاجة إلى تحقق إضافي من بيانات النشر أو الملاءمة.",
+    "بلغت حصيلة 24–30 ديسمبر 280 مصدرًا منشورًا و5 تحديثات على سجلات قائمة. بقي 38 مصدرًا مؤهلاً احتياطيًا من هذه الجولة، ويحتاج 26 إلى تحقق إضافي.",
+    "نجح النشر، وطابق 80 ملفًا على الرابط العام النسخة التي فُحصت. تشتمل الدفعة على 22 رابط تنزيل رسمي، مع إتاحة القراءة عبر المواقع الأصلية لبقية المواد.",
     "تبدأ الجولة التالية بالمؤهل المؤجل، ثم تختبر آخر صفحات المجموعات المسجلة. تُعطى الأولوية لمواد السنة الأولى في المصطلحات والتشريح والكيمياء الحيوية والأحياء الدقيقة، ولمراجع تقييم المريض والرعاية التمريضية الانتقالية."
   ],
   "candidates": [
@@ -9165,9 +9199,429 @@
     "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jocn.17345": {}
   },
   "validation": {
-    "publication_status": "pending_public_verification",
+    "publication_status": "published",
     "baseline_mapping_rows": 90,
     "course_mapping": "partial course-level support",
-    "public_verification": null
+    "public_verification": {
+      "checked_at": "2026-12-30T15:57:14+02:00",
+      "public_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "build_commit": "0a129722bec7544b64292b777fef87d18090a938",
+      "workflow_id": "52764382177",
+      "workflow_result": "success",
+      "workflow_url": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/52764382177",
+      "matched_files": 80,
+      "files": {
+        "README.md": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "sha256": "dbeda33ffff5b96f534dacc81ea5267a6716045f70dbab52337a032dae29832c",
+          "bytes": 53676
+        },
+        "data/catalog.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "sha256": "5e585934af6a6f50bece6aae9ca9b1a2140054b1a0117f5062399b6c9295d2c2",
+          "bytes": 6534140
+        },
+        "data/catalog.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.js?v=20261012-gap-review-1",
+          "sha256": "eec6c25aae4594664c4da6feb144559b4e1843ff607a67289edcd33d4ad38b6e",
+          "bytes": 705096
+        },
+        "data/course-references.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/course-references.js?v=20261113-1",
+          "sha256": "63e4beda24f02547bafc7883415ae3bdf039b1b70082339b99b5e2e29663124e",
+          "bytes": 359624
+        },
+        "data/daily-resources-20261101.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/daily-resources-20261101.js?v=1",
+          "sha256": "7a2bd4b10e68c56b83522e424df5e2ca7106457957878b5598ba9605cd8e67f3",
+          "bytes": 4682
+        },
+        "data/nursing-atlas.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/nursing-atlas.js?v=20261009-atlas-entry-1",
+          "sha256": "3c3edd07703bfe3bb70126828089380b0ed47a8ffec2963582bc86e6ff6a5781",
+          "bytes": 1755
+        },
+        "data/original-pharmacology-lessons.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/original-pharmacology-lessons.js?v=20261029-batch2",
+          "sha256": "9ec9e648fddb9790cbeffe0b4c8040210ae136ee501313b361e70ab3c1c1c57d",
+          "bytes": 4583
+        },
+        "data/pharmacology-resources.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/pharmacology-resources.js?v=20261029-1",
+          "sha256": "2f327899e2fb71bd72a0ba1ff3ddd99ea4897f18c8e5c57000d0a2a292779ad7",
+          "bytes": 31617
+        },
+        "data/research-log-20261230.json": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20261230.json",
+          "sha256": "47b48356e57b44eb19c846a69df62d3894cfd1e6f5129adeb190760668d4ac44",
+          "bytes": 563128
+        },
+        "data/research-papers.csv": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "sha256": "3d8084daa7cd8dfde5a231f7e2accaf0f7ce3b2b45a581fd75e073f241c02f1e",
+          "bytes": 480898
+        },
+        "data/resources-1.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-1.js?v=20261007-research-2",
+          "sha256": "55afeb537205bf968b21c5bdcb246459d48f303b77849c2e0d1790c6ae193cf2",
+          "bytes": 412290
+        },
+        "data/resources-10.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-10.js?v=20261102-1",
+          "sha256": "0063391835db00bd1e4726e7a39740e72ef4cca4719a6e1e065170db8ad7de21",
+          "bytes": 12215
+        },
+        "data/resources-11.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-11.js?v=20261103-1",
+          "sha256": "e811dcd6be30b58431282a2ecc39ba3a55bf481f578efc4cd69ff03b96dd66b0",
+          "bytes": 9795
+        },
+        "data/resources-12.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-12.js?v=20261104-2",
+          "sha256": "df4e3184ab749a0e9f40dd383218a457662c0c9e4f1d97bcbbbbadaec3aacdad",
+          "bytes": 19950
+        },
+        "data/resources-13.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-13.js?v=20261105-1",
+          "sha256": "62e7abf1bcb296418fd9cbf422ce3d7f613d5691e6967134f339002d68861468",
+          "bytes": 14615
+        },
+        "data/resources-14.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-14.js?v=20261106-1",
+          "sha256": "7ea97d67cab4a284941af180b13dd4cb963892af874dc2943762c3cff3d10ffd",
+          "bytes": 101399
+        },
+        "data/resources-15.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-15.js?v=20261107-1",
+          "sha256": "4c61e29fc26472b13c49d3dbf0b2ff9394bfc0733f150731aa9a9bcdb483e021",
+          "bytes": 130340
+        },
+        "data/resources-16.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-16.js?v=20261108-1",
+          "sha256": "5863f3787683ad659f5d88fa40028a8f5c4caa1d867fe7106d20778a8de0503a",
+          "bytes": 114246
+        },
+        "data/resources-17.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-17.js?v=20261109-1",
+          "sha256": "fad00f9715fcdfa8717e6f9ec3e6c575b1298ea6c772f44efeff9d19e888868b",
+          "bytes": 129888
+        },
+        "data/resources-18.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-18.js?v=20261110-1",
+          "sha256": "bba8dace0c72e0ba73ca9e9c494afd04f8c29c0bd1bb4412687d605997661763",
+          "bytes": 127020
+        },
+        "data/resources-19.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-19.js?v=20261111-1",
+          "sha256": "1e935dd5e9b166eed28b669b7d9398a85fd3a8551a74a24c3c391b39bb6d70da",
+          "bytes": 150105
+        },
+        "data/resources-2.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-2.js?v=20261007-research-2",
+          "sha256": "ea84815e335d71a07471678db335360f1e40d640806e9e6a2bc5458b7c26738e",
+          "bytes": 434172
+        },
+        "data/resources-20.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-20.js?v=20261112-1",
+          "sha256": "19ec91797f3c4e66b87e9ea829bcf16763ac80046829774c1e48e3866e609062",
+          "bytes": 138359
+        },
+        "data/resources-21.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-21.js?v=20261113-1",
+          "sha256": "9d95862b6b00a1a6930ecd52bf70555b46ebac26d9daa1762bd739507e8e765c",
+          "bytes": 147629
+        },
+        "data/resources-22.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-22.js?v=20261114-1",
+          "sha256": "80449c320ddbcc9b170a966fa2b2335f26c4d23aa70fefa944484a0b35e27007",
+          "bytes": 107006
+        },
+        "data/resources-23.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-23.js?v=20261115-1",
+          "sha256": "f05e38f3e7d353a6b244f0b759e7be231defc629df077266a18a895960320d40",
+          "bytes": 118356
+        },
+        "data/resources-24.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-24.js?v=20261116-1",
+          "sha256": "c6a6caff0999fe962102722233504f6d0f8937093e74aa964e55c65f74008b63",
+          "bytes": 113044
+        },
+        "data/resources-25.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-25.js?v=20261117-1",
+          "sha256": "266af308a993ce40605cd27e45c5ad695cd000923763c9b949a3af786a67038c",
+          "bytes": 112156
+        },
+        "data/resources-26.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-26.js?v=20261118-1",
+          "sha256": "0b035d54610d021d96f5a86eee19041213177698f036b5c86e7cb105d24b0c42",
+          "bytes": 113500
+        },
+        "data/resources-27.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-27.js?v=20261119-1",
+          "sha256": "471ddb5e7bae022d9eb649e5cb71196c9992420dcdf1cb06dac8a93921be29ba",
+          "bytes": 106950
+        },
+        "data/resources-28.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-28.js?v=20261120-1",
+          "sha256": "89e51d65b9a587e3e7b4782ce81d15e8f5ccc7f6133bf89b26aa24559e702644",
+          "bytes": 101868
+        },
+        "data/resources-29.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-29.js?v=20261121-1",
+          "sha256": "49798f664600307843a9e6ea2e1cf93483c9ee10927d2d71706ee91b66839188",
+          "bytes": 109451
+        },
+        "data/resources-3.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-3.js?v=20261007-research-2",
+          "sha256": "3501804e6ff424b9e8a4d6d883afed6681e03e6262bd68bb23c02897e8f866f5",
+          "bytes": 391723
+        },
+        "data/resources-30.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-30.js?v=20261122-1",
+          "sha256": "eda7c72a03f9dbace18f6ba045320d2b13c2ff309ec087acc6ee67d81284f3d4",
+          "bytes": 114683
+        },
+        "data/resources-31.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-31.js?v=20261123-1",
+          "sha256": "f90d96f5038d6eab1d7337b8cbcb45d0fab60f03935663239b4d5c9ab0a4490a",
+          "bytes": 123748
+        },
+        "data/resources-32.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-32.js?v=20261124-1",
+          "sha256": "0bcc9b83b2f7722c040cf4c490208b5980fc4e08d89c592c771d4a240afe05e7",
+          "bytes": 124164
+        },
+        "data/resources-33.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-33.js?v=20261124-2",
+          "sha256": "d9eb8f64637092be0c4eb16df5ab5cdc50dccfdb39e1f11aa9883973dc563cb0",
+          "bytes": 63075
+        },
+        "data/resources-34.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-34.js?v=20261125-1",
+          "sha256": "cf3bf7dfb615806c7489c6684e304ce4b82d97fc62dd51c8b1a037c8db845d3b",
+          "bytes": 128236
+        },
+        "data/resources-35.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-35.js?v=20261126-1",
+          "sha256": "c5cdfd9d4173ee989d7b543756fea7e221f62d78a2404b5867df0cb42f871168",
+          "bytes": 127605
+        },
+        "data/resources-36.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-36.js?v=20261128-1",
+          "sha256": "dc75175473d79d71b0e901d572c410af7dfc5c34ccc1b1c0f88a3889cc961008",
+          "bytes": 130226
+        },
+        "data/resources-37.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-37.js?v=20261129-1",
+          "sha256": "e7d510682e22d5ce576a161027f6c7bb62470e1bd20e3bf51d0daaaddc0b64a7",
+          "bytes": 131758
+        },
+        "data/resources-38.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-38.js?v=20261130-1",
+          "sha256": "8206d0220306ccf1f6cee481a326ec5bfeac5d30be88977465aa7fc2090351ee",
+          "bytes": 130428
+        },
+        "data/resources-39.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-39.js?v=20261201-1",
+          "sha256": "c9b9bb045fa177dd19a41a7a9f4fa5dcf0199f3bc852535150a30074f8fdb3e8",
+          "bytes": 114287
+        },
+        "data/resources-4.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-4.js?v=20261007-research-2",
+          "sha256": "417b00348ee64d5b3ea5700e3b7dd4362bee5929c5ffa14fa5dc89b0608960bf",
+          "bytes": 594441
+        },
+        "data/resources-40.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-40.js?v=20261202-1",
+          "sha256": "c54e1b415b721fe8520ad39593721dcdd33491be68d552c3911ba34546806de4",
+          "bytes": 103746
+        },
+        "data/resources-41.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-41.js?v=20261203-1",
+          "sha256": "a2cc30441b2ecd17a4a0b54d41c77d03008e5832bf1b571036b0f8766cbadc51",
+          "bytes": 113106
+        },
+        "data/resources-42.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-42.js?v=20261204-1",
+          "sha256": "16568f378ca86a52b60ba72136ed25d6018a8f753c955b6d822891701904b672",
+          "bytes": 114753
+        },
+        "data/resources-43.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-43.js?v=20261205-1",
+          "sha256": "cde1b078aac8b38ed6c1081c1844a020b9befab908d213f00861aed26d109781",
+          "bytes": 111248
+        },
+        "data/resources-44.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-44.js?v=20261206-1",
+          "sha256": "e98a975c6699157ff867f9cc750ad7558caba3df80d4f9c80b4a50119a2e13f2",
+          "bytes": 113939
+        },
+        "data/resources-45.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-45.js?v=20261207-1",
+          "sha256": "eb4bc4eb495da9aee88ce9df2c385b237ef0cb21b42957d9e57ed64d35b179ed",
+          "bytes": 118512
+        },
+        "data/resources-46.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-46.js?v=20261208-1",
+          "sha256": "2e222b7c2e9c7e8ecdf426c9e920591ae83ab4eabf0fa61377e1bf8c5c71ff18",
+          "bytes": 118348
+        },
+        "data/resources-47.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-47.js?v=20261212-1",
+          "sha256": "4f6afff11782f039978d49a67479428ae60676da1db216a17d1c1bfa997d53d5",
+          "bytes": 107878
+        },
+        "data/resources-48.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-48.js?v=20261213-1",
+          "sha256": "77b473b009796d52bf4095c3fcfefd4713691051ab6d867479c781485334f454",
+          "bytes": 112141
+        },
+        "data/resources-49.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-49.js?v=20261214-1",
+          "sha256": "e3b31e3695855ad279d7113063a6a403f836b01d7277be214aa1d28b81afe76c",
+          "bytes": 111540
+        },
+        "data/resources-5.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-5.js?v=20261007-research-2",
+          "sha256": "481246447fd6e47180a4f76ef49d8c1ce1afba23d697f80f5bf562eecc15007c",
+          "bytes": 733854
+        },
+        "data/resources-50.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-50.js?v=20261215-2",
+          "sha256": "cc1c55633d7b219903dfd5da14e02335941553fb960644a7b22d9f1593d7ff6f",
+          "bytes": 110738
+        },
+        "data/resources-51.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-51.js?v=20261216-1",
+          "sha256": "c6d4af8a2121abc916e13eaacc1900788fcc010d809cf370d373ebb6e3f4c8c1",
+          "bytes": 122001
+        },
+        "data/resources-52.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-52.js?v=20261217-1",
+          "sha256": "c4a12082a809003aaf0ea8df21485706428d68efc7bbbd7f4cd768e6ef3e33e5",
+          "bytes": 113976
+        },
+        "data/resources-53.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-53.js?v=20261218-1",
+          "sha256": "2e49e8b78d5b642568dcd5ec2cab5b018b4ff79ed6163ec0ed7f6d18ec662e8b",
+          "bytes": 112986
+        },
+        "data/resources-54.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-54.js?v=20261219-1",
+          "sha256": "982e585a7c21ad11bc715219b39474c2ebe7bf498563807846d5aef73a834faf",
+          "bytes": 111745
+        },
+        "data/resources-55.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-55.js?v=20261220-2",
+          "sha256": "02483b01efb02d33fe45042371aad5289400636d6e921f05b14dc89a6376f55b",
+          "bytes": 109604
+        },
+        "data/resources-56.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-56.js?v=20261220-3",
+          "sha256": "42ed6b724500470923cbc686820e779f40546d35bfc89efa313a78dbe221755e",
+          "bytes": 23909
+        },
+        "data/resources-57.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-57.js?v=20261221-1",
+          "sha256": "5db0f686b1352bbdfba96a47c63d10d5625b45bfde9cabae3845236f529457dc",
+          "bytes": 109378
+        },
+        "data/resources-58.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-58.js?v=20261222-1",
+          "sha256": "864b06c5767a3572a0bea113c0dc7203c15bd57262c210263c38ccba9d4ba4b5",
+          "bytes": 109422
+        },
+        "data/resources-59.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-59.js?v=20261223-1",
+          "sha256": "04785ddd068b4941e1297535b619d5339651e24f556cd29b3251b979392a3657",
+          "bytes": 101601
+        },
+        "data/resources-6.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-6.js?v=20261007-research-2",
+          "sha256": "c03cd1b0a29e5875b2a119b2ace7a260ae070e0e1ae63fda829757d52a159f8a",
+          "bytes": 481634
+        },
+        "data/resources-60.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-60.js?v=20261224-1",
+          "sha256": "6b0a638e1c36e2d5c71f6cd0ef05c9270939f38208047539c4f094e4d4af0635",
+          "bytes": 103649
+        },
+        "data/resources-61.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-61.js?v=20261225-1",
+          "sha256": "25478582ed1003e2acca6425d79a729dff7cb7510bbcab3aa0ea0e3dcc990846",
+          "bytes": 105954
+        },
+        "data/resources-62.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-62.js?v=20261226-1",
+          "sha256": "b26c36846db5e48a2f3a61f3c46d86f0e70ea78f5f95762305f883b66641a7ae",
+          "bytes": 108505
+        },
+        "data/resources-63.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-63.js?v=20261227-1",
+          "sha256": "a06f92d5ed3f6c13e3576bc84d3afb841f8996fa9e6e31401a71e0021d9d3524",
+          "bytes": 108908
+        },
+        "data/resources-64.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-64.js?v=20261228-1",
+          "sha256": "40fdff1c6c794a0ecc0d1ef343f568d40b60410e07d2545a4abedadf1c1590e3",
+          "bytes": 110713
+        },
+        "data/resources-65.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-65.js?v=20261229-1",
+          "sha256": "3dce3c379170ada55e1401ee259b01a633940372ec084b6376ecd54e53f66629",
+          "bytes": 111134
+        },
+        "data/resources-66.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-66.js?v=20261230-1",
+          "sha256": "5d4177cdf949a7af0a69e267c07edea4727de9f2a1de433886df8a0e2f087240",
+          "bytes": 107076
+        },
+        "data/resources-7.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-7.js?v=20261007-research-2",
+          "sha256": "c3c003fff1da4ca67f8b1f1278e41d6ff4b4884a9fc7feb2f174eef7a42c6fb9",
+          "bytes": 179984
+        },
+        "data/resources-8.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-8.js?v=20261012-gap-review-1",
+          "sha256": "c7826fddfd69ad8e1f03ba53e892a89b38c911ae9abe3d5c97c641826d66233a",
+          "bytes": 20700
+        },
+        "data/resources-9.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-9.js?v=20261101-expanded-1",
+          "sha256": "0d7b29696ff195a003fecba50f09e0d9fa0dd3452c8ccd00d921c33476841a52",
+          "bytes": 34839
+        },
+        "data/source-report.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "sha256": "75edb3c84e72637b03c2643329ca24237d1973fbfd67b4d68b9ef816c120e3c6",
+          "bytes": 4049063
+        },
+        "index.html": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+          "sha256": "53992c44477f240bd02895ab9fa9c443f62fa85eb95f825ed81bd8d2486ac237",
+          "bytes": 29688
+        },
+        "library.css": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/library.css?v=20261113-course-references",
+          "sha256": "04b586ada5a140d8b1a6a191843fab050232eb9a235061e62b465991403fe036",
+          "bytes": 20856
+        },
+        "library.js": {
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/library.js?v=20261113-course-references",
+          "sha256": "d0cbbad70ff350736723cd09a4e48fee5ee3662db429414eacff4f9fb1aa5aa5",
+          "bytes": 46225
+        }
+      },
+      "interface_checks_on_identical_assets": {
+        "runner": "Node VM DOM harness",
+        "resources": 4719,
+        "cards": 40,
+        "tracked_links": 40,
+        "search_filter": true,
+        "personal_collection": true,
+        "catalog_csv_download": true
+      },
+      "scope_ar": "استجابت ملفات النسخة العامة برمز HTTP 200 وطابقت بايتات النسخة المختبرة. اختُبر العرض والبحث ومعرفات فتح المصادر والحفظ وتنزيل CSV في محاكاة DOM بتشغيل شيفرة العرض نفسها. بصمة سجل البحث تخص النسخة السابقة لإلحاق دليل النشر."
+    }
   }
 }
