@@ -99,6 +99,7 @@ const SignLanguageLessons = (() => {
     { id: 'signKidsFourFive', textKey: 'fourFive', choices: ['four', 'five'], answer: 'five' },
     { id: 'signKidsThreeTha', textKey: 'threeTha', choices: ['letter-tha', 'three'], answer: 'three' },
     { id: 'signKidsElevenTwelveEight', textKey: 'elevenTwelveEight', choices: ['eight', 'twelve', 'eleven'], answer: 'twelve' },
+    { id: 'signKidsTenTwenty', textKey: 'tenTwenty', choices: ['ten', 'twenty'], answer: 'twenty' },
   ];
   const alphabetComparisons = [
     { id: 'signKidsBaTaTha', textKey: 'baTaTha', choices: ['letter-ba', 'letter-tha', 'letter-ta'], answer: 'letter-tha' },
@@ -184,6 +185,12 @@ const SignLanguageLessons = (() => {
           prompt: 'في الرسمين ثلاثة أصابع مرفوعة. أيّ رسم يمثّل الرقم 3؟ ابحث عن الأظافر.',
           retry: 'جرّب الرسم الآخر. عندما يرى صديقك الأظافر، فهو يرى ظهر يدك.',
           correct: 'أحسنت! في الرقم 3 يرى صديقك ظهر اليد، والأصابع الثلاثة متباعدة قليلًا. في الحرف ث يرى راحة اليد، والأصابع الثلاثة متقاربة.',
+        },
+        tenTwenty: {
+          title: 'عشرة أم عشرون؟',
+          prompt: 'عددتَ 20 خرزة. أيّ رسم يُظهر إشارة 20؟ لاحظ الإصبعين الممدودين والسهم.',
+          retry: 'ابحث عن السبّابة والوسطى مع سهم مقوّس.',
+          correct: 'أحسنت! في 20 تمتدّ السبّابة والوسطى وتتحرّك اليد على القوس نحو يمينك. في 10 ترتفع السبّابة والخنصر ويظهر ظهر اليد.',
         },
         elevenTwelveEight: {
           title: 'الأصابع والسهم في 8 و11 و12',
@@ -373,6 +380,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Three fingers are raised in both drawings. Which drawing shows the number 3? Look for the fingernails.',
           retry: 'Try the other drawing. If your friend sees your fingernails, they see the back of your hand.',
           correct: 'Well done! For the number 3, your friend sees the back of your hand, with three fingers slightly apart. For the letter Tha (ث), they see your palm, with three fingers close together.',
+        },
+        tenTwenty: {
+          title: 'Ten or twenty?',
+          prompt: 'You counted 20 beads. Which drawing shows the sign for 20? Look at the two extended fingers and the arrow.',
+          retry: 'Look for the index and middle fingers with a curved arrow.',
+          correct: 'Well done! In 20, the index and middle fingers are extended and the hand moves in an arc towards your right. In 10, the index and little fingers point up and your partner sees the back of your hand.',
         },
         elevenTwelveEight: {
           title: 'Fingers and arrows in 8, 11 and 12',
