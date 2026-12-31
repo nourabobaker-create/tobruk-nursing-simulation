@@ -81,7 +81,10 @@ const SignLanguageLessons = (() => {
     { id: 'signKidsAboveBelow', textKey: 'aboveBelow', choices: ['above', 'below'], answer: 'below' },
     { id: 'signKidsFrontBehind', textKey: 'frontBehind', choices: ['in-front', 'behind'], answer: 'behind' },
   ];
-  const redWhiteGreenComparison = { id: 'signKidsRedWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' };
+  const colourComparisons = [
+    { id: 'signKidsRedWhiteGreen', textKey: 'redWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' },
+    { id: 'signKidsBlueRed', textKey: 'blueRed', choices: ['red', 'blue'], answer: 'blue' },
+  ];
   const sunsetIshaComparison = { id: 'signKidsSunsetIsha', choices: ['sunset', 'isha'], answer: 'isha' };
   const familyComparisons = [
     { id: 'signKidsSpoonJug', textKey: 'spoonJug', choices: ['spoon', 'pitcher'], answer: 'pitcher' },
@@ -259,6 +262,12 @@ const SignLanguageLessons = (() => {
           prompt: 'اخترتَ ورقة بيضاء للرسم. أيّ رسم يمثّل «أبيض»؟ لاحظ موضع الإبهام والسبّابة.',
           retry: 'ابحث عن الإبهام والسبّابة المفتوحين على جانبي الذقن.',
           correct: 'أحسنت! في «أبيض» يحيط الإبهام والسبّابة بالذقن من الجانبين. في «أخضر» تمتدّ السبّابة والوسطى معًا تحت الذقن. وفي «أحمر» يشير السهم المتقطّع إلى حركة متكرّرة نحو الشفتين وبعيدًا عنهما.',
+        },
+        blueRed: {
+          title: 'أزرق أم أحمر؟',
+          prompt: 'تريد القلم الأزرق. أيّ رسم يُظهر إشارة «أزرق»؟ قارن السهمين عند الفم.',
+          retry: 'ابحث عن سهم يبدأ عند نقطة وينتهي عند خطّ قصير.',
+          correct: 'أحسنت! في «أزرق» تتّجه السبّابة من يسار الفم إلى يمينه حتى الخطّ القصير. في «أحمر» تقترب السبّابة من الشفتين وتبتعد عنهما أكثر من مرّة.',
         },
         colors: {
           title: 'بني أم رمادي؟',
@@ -442,6 +451,12 @@ const SignLanguageLessons = (() => {
           prompt: 'You chose white paper for your drawing. Which picture shows “White”? Look at the thumb and index finger.',
           retry: 'Look for the thumb and index finger spread on either side of the chin.',
           correct: 'Well done! For “White”, the thumb and index finger are on either side of the chin. For “Green”, the index and middle fingers extend together under the chin. For “Red”, the dashed arrow shows repeated movement towards and away from the lips.',
+        },
+        blueRed: {
+          title: 'Blue or red?',
+          prompt: 'You want the blue pencil. Which drawing shows the sign for “Blue”? Compare the arrows at the mouth.',
+          retry: 'Look for the arrow that starts at a dot and ends at a short line.',
+          correct: 'Well done! In “Blue”, the index finger moves from the left side of the mouth to the short line on the right. In “Red”, the index finger moves towards and away from the lips more than once.',
         },
         colors: {
           title: 'Brown or grey?',
@@ -833,7 +848,7 @@ const SignLanguageLessons = (() => {
       ${comparisons[unit.id] ? contrast(comparisons[unit.id].choices, english, text.compare[unit.id]) : ''}
       ${unit.id === 'alphabet' ? alphabetComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'places' ? placeComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
-      ${unit.id === 'colors' ? contrast(redWhiteGreenComparison.choices, english, text.compare.redWhiteGreen, redWhiteGreenComparison.id) : ''}
+      ${unit.id === 'colors' ? colourComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'time' ? contrast(sunsetIshaComparison.choices, english, text.compare.sunsetIsha, sunsetIshaComparison.id) : ''}
       ${unit.id === 'family' ? familyComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'greetings' ? greetingsComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
@@ -926,7 +941,7 @@ const SignLanguageLessons = (() => {
     }
     if (unit.id === 'numbers') numberComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'places') placeComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
-    if (unit.id === 'colors') bindContrast(main, redWhiteGreenComparison.answer, text.compare.redWhiteGreen, redWhiteGreenComparison.id);
+    if (unit.id === 'colors') colourComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'time') bindContrast(main, sunsetIshaComparison.answer, text.compare.sunsetIsha, sunsetIshaComparison.id);
     if (unit.id === 'family') familyComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'greetings') greetingsComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));

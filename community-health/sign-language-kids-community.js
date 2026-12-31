@@ -134,8 +134,8 @@ const SignKidsCommunityArt = (() => {
       'ارفع سبّابة اليمنى بجانب الخد الأيمن وأبقِ الأصابع الأخرى مثنية. حرّك اليد صعودًا ونزولًا بين الخطّين القصيرين.',
       'Raise your right index finger beside your right cheek and keep the other fingers curled. Move your hand up and down between the two short lines.'),
     card('blue', 'colors', 227, 'أزرق', 'Blue',
-      'اثنِ طرف سبّابة اليمنى قرب مستوى الشفتين، واطوِ باقي الأصابع. اتبع السهم من النقطة عند يسار فمك إلى اليمين.',
-      'Curve the tip of your right index finger at lip level and fold the other fingers. Follow the arrow from the dot at the left side of your mouth to the right.'),
+      'اثنِ طرف سبّابة اليمنى قرب مستوى الشفتين، واطوِ باقي الأصابع. اتبع السهم من النقطة عند يسار فمك حتى الخطّ القصير عند يمينه.',
+      'Curve the tip of your right index finger at lip level and fold the other fingers. Follow the arrow from the dot at the left side of your mouth to the short line on the right.'),
     card('red', 'colors', 228, 'أحمر', 'Red',
       'وجّه طرف سبّابة اليمنى نحو الشفتين. كرّر تقريب السبّابة من الشفتين وإبعادها قليلًا باتّباع السهم المتقطّع ذي الرأسين.',
       'Point the tip of your right index finger towards your lips. Move your index finger a little towards and away from your lips repeatedly, following the dashed double-headed arrow.'),
@@ -458,7 +458,8 @@ const SignKidsCommunityArt = (() => {
   function blue() {
     return `${body(161)}${face(161)}${sleeve('119 140', '93 176', '125 144')}
       ${hand('bentPoint', 125, 146, 12, false, .76, 1)}
-      ${move('M181 101h-38', 143, 101, 180)}<circle cx="181" cy="101" r="3.4" fill="${palette.motion}"/>`;
+      ${move('M181 101h-38', 143, 101, 180)}<circle cx="181" cy="101" r="3.4" fill="${palette.motion}"/>
+      <path d="M139 94v14" stroke="${palette.motion}" stroke-width="3" stroke-linecap="round"/>`;
   }
 
   function white() {
