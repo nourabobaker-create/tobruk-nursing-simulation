@@ -1303,7 +1303,7 @@ window.LIBRARY_CATALOG.resources.push(...[
     "authors": "Multicultural Health Service, Sydney Local Health District · Chinese Australian Services Society",
     "type": "guide",
     "language": "en",
-    "url": "https://www.mhcs.health.nsw.gov.au/publications/health-literacy/talking-good-health/talkingGoodHealthInternetVersion.pdf",
+    "url": "https://www.mhcs.health.nsw.gov.au/publications/health-literacy/talking-good-health/talkingGoodHealthInternetVersion.pdf/@@download/file",
     "topics": [
       "الإنجليزية الصحية",
       "تثقيف المريض",
@@ -1311,11 +1311,11 @@ window.LIBRARY_CATALOG.resources.push(...[
     ],
     "level": "all",
     "access": "free",
-    "access_note_ar": "قراءة مجانية من الجهة الأصلية أو مستودعها الرسمي.",
+    "access_note_ar": "قراءة وتنزيل مجانيان من موقع الجهة الأصلية.",
     "certificate_ar": "",
     "verified_at": "2026-12-31",
     "verification": "full_text_checked",
-    "evidence_url": "https://www.mhcs.health.nsw.gov.au/publications/health-literacy/talking-good-health/talkingGoodHealthInternetVersion.pdf#page=3",
+    "evidence_url": "https://www.mhcs.health.nsw.gov.au/publications/health-literacy/talking-good-health/talkingGoodHealthInternetVersion.pdf/@@download/file#page=3",
     "course_ids": [
       "CRS-002",
       "CRS-019",
@@ -1334,10 +1334,10 @@ window.LIBRARY_CATALOG.resources.push(...[
     "license": "Free official download. Source permits copies without changes.",
     "description_ar": "دليل تدريسي يضم تمارين مفردات واستماع وحوار بين العامل الصحي والمريض في ثماني وحدات، منها السكري والوقاية والاستخدام المأمون للأدوية.",
     "description_en": "An eight-unit health literacy and ESL handbook with vocabulary, clinician–patient listening dialogues and preventive-health conversation practice.",
-    "download_url": "",
+    "download_url": "https://www.mhcs.health.nsw.gov.au/publications/health-literacy/talking-good-health/talkingGoodHealthInternetVersion.pdf/@@download/file",
     "alternate_urls": [],
     "edition_note_ar": "",
-    "review_note_ar": "فُتح النص الكامل في خادم NSW. مقدمة الدليل تنسب التطوير إلى خدمة الصحة متعددة الثقافات في سيدني والجمعية الأسترالية الصينية وتذكر المراجعة الاختصاصية وتجريب الدروس مع الطلاب والمدرسين. أدرج رابط القراءة، ولم يثبت رابط تنزيل PDF مستقل.",
+    "review_note_ar": "فُتح النص الكامل في خادم NSW. مقدمة الدليل تنسب التطوير إلى خدمة الصحة متعددة الثقافات في سيدني والجمعية الأسترالية الصينية وتذكر المراجعة الاختصاصية وتجريب الدروس مع الطلاب والمدرسين. تحقق فريق الفحص من رابط ملف PDF المباشر (46 صفحة) بعد فتح صفحة الناشر ونسخة التحميل.",
     "source_collection": "daily_search_20261231_e"
   },
   {
