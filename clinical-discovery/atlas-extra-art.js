@@ -17,6 +17,18 @@ const frameView=(x,label,frontWheels)=>`<g transform="translate(${x} 0)" directi
   ${t(81,228,label,23)}
 </g>`;
 const shapes={
+ 'oral-syringe': `<g direction="ltr">
+   ${r(44,100,207,54,'#f7f9f2',3)}
+   ${p('M44 104L32 119H15V135H32L44 150Z','fill="#a8d8df"')}
+   <rect x="45" y="102" width="99" height="50" fill="#a8d8df" stroke="none"/>
+   ${r(151,120,139,14,'#bdcfc5',2)}${r(287,102,10,49,'#819c8e',4)}
+   <rect x="144" y="102" width="12" height="50" fill="#32554b" stroke="none"/>
+   ${r(247,89,7,76,'#c0d2c7',3)}
+   ${Array.from({length:11},(_,i)=>p('M'+(44+20*i)+' 101 v'+(i%2?10:18),'stroke="#274e47"')).join('')}
+   ${[0,1,2,3,4,5].map(i=>t(44+40*i,90,String(i),17)).join('')}
+   ${t(218,65,'mL',18)}
+   ${p('M144 181V159m-4 6 4-6 4 6','fill="none" stroke="#335e52"')}
+ </g>`,
  'walking-frame-pair':frameView(0,'A',false)+frameView(160,'B',true),
  'exam-penlight': `
    <g direction="ltr">

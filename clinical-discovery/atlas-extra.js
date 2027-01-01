@@ -194,3 +194,16 @@ add(
   '1 · Lamp opening, where the light emerges. 2 · Barrel, held in the hand. 3 · Pocket clip. Follow the beam from the opening at 1.|1 · فتحة المصباح التي يخرج منها الضوء. 2 · جسم المصباح الذي تمسكه اليد. 3 · مشبك الجيب. تتبّع شعاع الضوء بدءًا من الفتحة عند الرقم 1.',
   ['penlightOpenRN'], {checked: '28 Dec 2026|28 ديسمبر 2026', related: ['chart-neuro']}
 );
+
+window.ATLAS_SOURCES.oralSyringeCW = [
+  "Children’s Wisconsin · How to Read a Syringe",
+  "https://childrenswi.org/teaching-sheet/ed-services/how-to-read-a-syringe"
+];
+add(
+  'oral-syringe', 'tools', 'Oral measuring syringe|المحقنة الفموية المدرّجة', 'oral-syringe',
+  'In the skills lab, a 5 mL oral syringe contains coloured water. How much water does the drawing show?|في معمل المهارات محقنة فموية سعتها 5 مل تحتوي على ماء ملوّن. ما حجم الماء الظاهر في الرسم؟',
+  'An oral syringe measures liquid to be given by mouth. The barrel carries the volume scale in millilitres (mL). Check the unit and the spacing of the marks on the syringe in front of you.|تُستخدم المحقنة الفموية لقياس السوائل التي تُعطى عن طريق الفم. على أسطوانتها تدريج للحجم بالمليلتر (mL). تحقّق من الوحدة وقيمة المسافة بين العلامات على المحقنة التي أمامك.',
+  'Find 2 and 3 on the scale. The short mark halfway between them is 2.5 mL. The straight edge of the dark stopper nearest the tip lines up with that mark, so the syringe holds 2.5 mL of water. The 5 mL mark shows its capacity.|حدّد الرقمين 2 و3 على التدريج. تشير العلامة القصيرة في منتصف المسافة بينهما إلى 2.5 مل. تنطبق الحافة المستقيمة للسدادة الداكنة الأقرب إلى فوهة المحقنة على هذه العلامة، فيكون حجم الماء 2.5 مل. أمّا علامة 5 مل فتبيّن سعة المحقنة.',
+  'Tip · graduated barrel · plunger. Follow the plunger rod from the thumb rest to the dark stopper inside the barrel. On this model, read the edge that touches the water.|فوهة · أسطوانة مدرّجة · مكبس. تتبّع ساق المكبس من مسند الإبهام إلى السدادة الداكنة داخل الأسطوانة. في هذا النموذج تُقرأ العلامة عند الحافة الملامسة للماء.',
+  ['oralSyringeCW'], {checked: '1 Jan 2027|1 يناير 2027', related: ['graduated-medicine-cup']}
+);
