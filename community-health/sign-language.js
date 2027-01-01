@@ -108,6 +108,7 @@ const SignLanguageLessons = (() => {
     { id: 'signKidsRaZay', textKey: 'raZay', choices: ['letter-ra', 'letter-zay'], answer: 'letter-zay' },
     { id: 'signKidsSinKaf', textKey: 'sinKaf', choices: ['letter-sin', 'letter-kaf'], answer: 'letter-kaf' },
     { id: 'signKidsSadDad', textKey: 'sadDad', choices: ['letter-sad', 'letter-dad'], answer: 'letter-dad' },
+    { id: 'signKidsFaQaf', textKey: 'faQaf', choices: ['letter-fa', 'letter-qaf'], answer: 'letter-qaf' },
     { id: 'signKidsLamMimYa', textKey: 'lamMimYa', choices: ['letter-mim', 'letter-lam', 'letter-ya'], answer: 'letter-ya' },
   ];
   const aliases = { everyday: 'family', questions: 'greetings', health: 'conversations' };
@@ -156,6 +157,12 @@ const SignLanguageLessons = (() => {
           prompt: 'الأصابع الأربعة مثنيّة في الرسمين. أيّ رسم يمثّل حرف الضاد؟',
           retry: 'انظر إلى الإبهام. في الضاد يمتدّ الإبهام مائلًا إلى الجانب.',
           correct: 'أحسنت! يمتدّ الإبهام إلى الجانب في الضاد (ض)، ويُطوى فوق الأصابع في الصاد (ص).',
+        },
+        faQaf: {
+          title: 'الفاء أم القاف؟',
+          prompt: 'تبدأ كلمة «قلم» بحرف القاف (ق). أيّ رسم يمثّل القاف؟ انظر إلى الأصابع التي تلتقي بالإبهام.',
+          retry: 'ابحث عن السبّابة والوسطى معًا عند طرف الإبهام.',
+          correct: 'أحسنت! في القاف (ق) تلتقي السبّابة والوسطى بالإبهام. في الفاء (ف) تلتقي السبّابة وحدها بالإبهام.',
         },
         lamMimYa: {
           title: 'أين الخنصر؟ تحدّي اللام والميم والياء',
@@ -357,6 +364,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Four fingers are curled in both drawings. Which drawing shows Dad?',
           retry: 'Look at the thumb. For Dad, it extends diagonally to the side.',
           correct: 'Well done! The thumb extends sideways for Dad and folds over the fingers for Sad.',
+        },
+        faQaf: {
+          title: 'Fa or Qaf?',
+          prompt: 'The Arabic word qalam (pen) starts with Qaf. Which drawing shows Qaf? Look at the fingers that meet the thumb.',
+          retry: 'Look for both the index and middle fingers touching the thumb tip.',
+          correct: 'Well done! For Qaf (ق), the index and middle fingers meet the thumb. For Fa (ف), only the index finger meets the thumb.',
         },
         lamMimYa: {
           title: 'Find the little finger: Lam, Mim and Ya',
