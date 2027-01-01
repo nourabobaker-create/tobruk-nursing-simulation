@@ -29,9 +29,19 @@
       "multi": 4,
       "en": 27
     },
-    "published": 0,
-    "published_by_type": {},
-    "published_by_language": {},
+    "published": 40,
+    "published_by_type": {
+      "guide": 17,
+      "tool": 8,
+      "paper": 10,
+      "chapter": 3,
+      "book": 2
+    },
+    "published_by_language": {
+      "ar": 9,
+      "multi": 4,
+      "en": 27
+    },
     "books_or_substantial_manuals": 17,
     "books_or_substantial_manual_ids": [
       "jordan-moh-nursing-job-descriptions-ar",
@@ -96,20 +106,20 @@
     "staged_updates": 0,
     "link_or_edition_updates": 0,
     "official_download_links": 28,
-    "seven_day_published_total": 240,
+    "seven_day_published_total": 280,
     "seven_day_published_by_type": {
-      "guide": 109,
-      "paper": 55,
-      "book": 35,
-      "tool": 23,
-      "chapter": 7,
+      "guide": 126,
+      "paper": 65,
+      "book": 37,
+      "tool": 31,
+      "chapter": 10,
       "course": 2,
       "article": 9
     },
     "seven_day_published_by_language": {
-      "en": 181,
-      "ar": 54,
-      "multi": 5
+      "en": 208,
+      "ar": 63,
+      "multi": 9
     },
     "seven_day_link_or_edition_updates": 6
   },
@@ -222,6 +232,24 @@
       },
       "link_or_edition_updates": 1,
       "record": "research-log-20261231.json"
+    },
+    {
+      "date": "2027-01-01",
+      "published": 40,
+      "by_type": {
+        "guide": 17,
+        "tool": 8,
+        "paper": 10,
+        "chapter": 3,
+        "book": 2
+      },
+      "by_language": {
+        "ar": 9,
+        "multi": 4,
+        "en": 27
+      },
+      "link_or_edition_updates": 0,
+      "record": "research-log-20270101.json"
     }
   ],
   "searches": [
@@ -259,7 +287,8 @@
         "https://lms.ehc.gov.eg/lms/mod/book/tool/print/index.php?id=582"
       ],
       "screened_records": 32,
-      "matrix": []
+      "matrix": [],
+      "last_page_recorded": "https://lms.ehc.gov.eg/lms/mod/book/tool/print/index.php?id=582"
     },
     {
       "track": "b",
@@ -322,7 +351,12 @@
         }
       ],
       "screened_records": 21,
-      "matrix": []
+      "matrix": [],
+      "last_page_recorded": {
+        "publisher": "eClinicalMedicine",
+        "url": "https://www.thelancet.com/article/S2589537024000208/pdf",
+        "last": "النص الأصلي ودراسة دلفي ومطابقة الحالة في Crossref"
+      }
     },
     {
       "track": "c",
@@ -408,7 +442,12 @@
         }
       ],
       "screened_records": 31,
-      "matrix": []
+      "matrix": [],
+      "last_page_recorded": {
+        "publisher": "منظمة العمل الدولية",
+        "url": "https://www.ilo.org/ar/media/412331/download",
+        "last": "دليل المفتش المتدرب والحر في العمل وإعلان الدليل الزراعي الأردني"
+      }
     },
     {
       "track": "d",
@@ -430,7 +469,8 @@
         "https://journals.uob.edu.ly/index.php/sjuob/article/view/256"
       ],
       "screened_records": 28,
-      "matrix": []
+      "matrix": [],
+      "last_page_recorded": "https://journals.uob.edu.ly/index.php/sjuob/article/view/256"
     },
     {
       "track": "e",
@@ -454,7 +494,8 @@
         "https://dspace.uzhnu.edu.ua/jspui/bitstream/lib/50837/1/EMP%20Interactive%20Activities%20Nad%20K.O..pdf#page=23"
       ],
       "screened_records": 19,
-      "matrix": []
+      "matrix": [],
+      "last_page_recorded": "https://dspace.uzhnu.edu.ua/jspui/bitstream/lib/50837/1/EMP%20Interactive%20Activities%20Nad%20K.O..pdf#page=23"
     },
     {
       "track": "f",
@@ -486,7 +527,8 @@
         "https://uotinitiative.org/ar/health-textbooks"
       ],
       "screened_records": 28,
-      "matrix": []
+      "matrix": [],
+      "last_page_recorded": "https://uotinitiative.org/ar/health-textbooks"
     },
     {
       "track": "g",
@@ -517,7 +559,8 @@
         "https://health.gov.ng/wp-content/uploads/2026/11/National-Guideline-for-the-Control-and-Management-of-Sickle-Cell-Disease-2nd-Edition.pdf"
       ],
       "screened_records": 87,
-      "matrix": []
+      "matrix": [],
+      "last_page_recorded": "https://health.gov.ng/wp-content/uploads/2026/11/National-Guideline-for-the-Control-and-Management-of-Sickle-Cell-Disease-2nd-Edition.pdf"
     }
   ],
   "search_matrix": [
@@ -578,13 +621,15 @@
   ],
   "report_ar": [
     "فُرز 242 مرشحًا مستقلًا وفُتح متن 144 منها. تأهل 85، وتكرر 56 مع الفهرس، واستُبعد 24، وأُجّل 77 للتحقق. أزيل 4 تكرارًا بين نتائج المسارات.",
-    "تضم الدفعة 40 مصدرًا مستقلاً (أدلة (17)، أدوات تعليمية (8)، أبحاث (10)، فصول مستقلة (3)، كتب كاملة (2))، منها 17 كتابًا كاملاً أو دليلاً مرجعيًا موسعًا، و9 مصدرًا بالعربية و4 متعدد اللغات. بقي 45 مؤهلًا احتياطيًا.",
-    "إجمالي الفهرس عند تحميل الدفعة 4799 مدخلًا. الهدف 25–40 مصدرًا في الجولة. نتيجة فحص النشر العام تُحفظ في سجل الجولة بعد التحقق.",
+    "نُشر 40 مصدرًا مستقلاً في المكتبة (أدلة (17)، أدوات تعليمية (8)، أبحاث (10)، فصول مستقلة (3)، كتب كاملة (2))، منها 17 كتابًا كاملاً أو دليلاً مرجعيًا موسعًا، و9 مصدرًا بالعربية و4 متعدد اللغات. بقي 45 مؤهلًا احتياطيًا.",
+    "بلغ إجمالي الفهرس 4799 مدخلًا، منها 1617 بالعربية و545 بحثًا مجانيًا. حققت الجولة هدفها البالغ 25–40 مصدرًا مستقلًا منشورًا.",
     "دعم جزئي لموضوعات في المقررات التالية: التشريح ووظائف الأعضاء 1، الخبرة التعليمية المرتبطة 1، التقييم الصحي، التشريح ووظائف الأعضاء 2، أساسيات التمريض، الخبرة التعليمية المرتبطة 2، التغذية، اللغة الإنجليزية 2، تمريض الأمومة، الخبرة التعليمية المرتبطة 3، التغذية العلاجية، الخبرة التعليمية المرتبطة 4، تمريض صحة المجتمع، مهارات التواصل 2، استراتيجيات التثقيف الصحي، أخلاقيات وتشريعات التمريض، تمريض البالغين 1، تمريض الأطفال، مقدمة في الحاسوب ومعلوماتية التمريض، تدريب تمريضي مكثف 1، مصطلحات طبية 1، علم الوبائيات، الإحصاء الحيوي، تمريض البالغين 2، تدريب تمريضي مكثف 2، مهارات التواصل 3، تمريض الأورام والطوارئ والكوارث، تدريب تمريضي مكثف 3، البحث التمريضي 1، القيادة والإدارة في التمريض، تدريب تمريضي مكثف 4، رعاية المسنين، تمريض العناية الحرجة، البحث التمريضي 2.",
     "شملت أسباب الفرز تكرار الكتب أو الطبعات أو الصيغ، محدودية الصلة، وعدم اكتمال الوصول للنص أو توثيق جودة الإشراف العلمي.",
     "لم تسجّل الجولة تحديث طبعة أو رابط لسجل سابق.",
-    "الحصيلة المنشورة المثبتة من سجلات الأيام السابقة ضمن نافذة 26 ديسمبر–1 يناير: 240 مصدرًا و6 تحديثًا.",
-    "تبدأ الجولة التالية بإعادة فتح المرشحين المؤهلين المؤجلين والمحجوبة متونهم، ثم تستأنف بحث الإنجليزية الصحية الثنائية ومختبرات التشريح والجرعات الآمنة والرعاية الأولية للأم والوليد في المجموعات الجامعية والصحية الموثقة."
+    "حصيلة النشر من 26 ديسمبر إلى 1 يناير 280 مصدرًا و6 تحديثات طبعة أو رابط. لا تدخل الأعمال المؤهلة المؤجلة أو قيد التحقق في هذه الحصيلة.",
+    "نجح نشر GitHub Pages. طابق 82 ملفًا على الرابط العام البيانات التي فُحصت قبل النشر. سجلُ المصادر يبين 28 رابط تنزيل رسميًا ومصادر القراءة التي فُتح متنها.",
+    "تبدأ الجولة التالية بإعادة فتح المرشحين المؤهلين المؤجلين والمحجوبة متونهم، ثم تستأنف بحث الإنجليزية الصحية الثنائية ومختبرات التشريح والجرعات الآمنة والرعاية الأولية للأم والوليد في المجموعات الجامعية والصحية الموثقة.",
+    "تعذرت بعض اختبارات التنزيل الآلي لدى الناشرين. أدرجت روابط القراءة حيث أمكن فتح المتن في قارئ الويب الرسمي، وسُجلت حدود الفحص على كل مادة متأثرة."
   ],
   "candidates": [
     {
@@ -679,7 +724,8 @@
         "ok": false,
         "error": "HTTP Error 503: Service Unavailable",
         "url": "https://moh.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D8%A7%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B6.pdf"
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "uvic-bushe-emergency-nurse-orientation-curriculum-2013",
@@ -720,7 +766,8 @@
       "design": "",
       "next": "أعد فحص الرابط ومراجعة دورية عند ظهور تحديث.",
       "substantial_reference": false,
-      "track": "a"
+      "track": "a",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "ye-21umas-nursing-clinical-training-medical-surgical-lvl2",
@@ -774,7 +821,8 @@
         "kind": "PDF",
         "url": "https://21umas.edu.ye/wp-content/uploads/2026/09/clinical-training-level-2-medical-surgical-nursing-21umas.pdf",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "ye-21umas-nursing-clinical-training-obstetrics-and-gynecology-lvl3",
@@ -827,7 +875,8 @@
         "kind": "PDF",
         "url": "https://21umas.edu.ye/wp-content/uploads/2026/09/clinical-training-level-3-obstetrics-and-gynecology-nursing-21umas.pdf",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "ye-21umas-nursing-clinical-training-intensive-care-lvl4",
@@ -881,7 +930,8 @@
         "kind": "PDF",
         "url": "https://21umas.edu.ye/wp-content/uploads/2026/09/clinical-training-level-4-intensive-care-nursing-21umas.pdf",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "sa-shaqra-nursing-clinical-rotation-handbook",
@@ -938,7 +988,8 @@
         "ok": false,
         "error": "HTTP Error 503: Service Unavailable",
         "url": "https://www.su.edu.sa/sites/default/files/2023-12/Clinical%20field%20hand%20book_0.pdf"
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "sa-iau-college-nursing-internship-manual",
@@ -995,7 +1046,8 @@
         "ok": false,
         "error": "HTTP Error 503: Service Unavailable",
         "url": "https://www.iau.edu.sa/sites/default/files/resources/intenship_manual_0.pdf"
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "qcg-neonatal-resuscitation-v6-2022",
@@ -1028,7 +1080,10 @@
       "full_text_opened": true,
       "status": "qualified",
       "substantial_reference": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "schn-eating-disorders-ed-v34-2026",
@@ -1061,7 +1116,10 @@
       "full_text_opened": true,
       "status": "qualified",
       "download_web_verified": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "schn-intravenous-extravasation-v3-2026",
@@ -1105,7 +1163,10 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2016-9057.pdf"
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "acsqhc-heavy-menstrual-bleeding-standard-2024",
@@ -1148,7 +1209,10 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "url": "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/heavy-menstrual-bleeding-clinical-care-standard-2024.pdf"
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "acsqhc-hip-fracture-standard-2023",
@@ -1192,7 +1256,10 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "url": "https://www.safetyandquality.gov.au/clinical-care-standards/hip-fracture"
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "insideout-nsw-nursing-eating-adults-2022",
@@ -1225,7 +1292,10 @@
       "status": "qualified",
       "download_web_verified": true,
       "substantial_reference": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "bapen-blended-diet-enteral-toolkit-2026",
@@ -1257,7 +1327,10 @@
       "full_text_opened": true,
       "status": "qualified",
       "substantial_reference": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "cancer-care-ontario-adult-febrile-neutropenia-guideline-2022",
@@ -1290,7 +1363,10 @@
       "status": "qualified",
       "download_web_verified": true,
       "substantial_reference": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "wong-mascc-delphi-lymphedema-2024",
@@ -1336,7 +1412,10 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "url": "https://www.thelancet.com/article/S2589537024000208/pdf"
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "saudi-moh-infection-control-assessment-standards-ar-2025",
@@ -1383,7 +1462,10 @@
         "kind": "PDF",
         "url": "https://www.moh.gov.sa/Ministry/Rules/Documents/ICA-2024.pdf",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "who-afro-promoting-oral-health-africa-ar-2018",
@@ -1429,7 +1511,10 @@
         "kind": "HTML",
         "url": "https://iris.who.int/bitstream/handle/10665/326160/9789290234104-ara.pdf",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "who-global-physical-activity-action-plan-ar-2019",
@@ -1465,7 +1550,10 @@
       "download_web_verified": true,
       "isbn": "978-92-9274-472-4",
       "substantial_reference": true,
-      "track": "c"
+      "track": "c",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "unicef-mhh-disability-guidance-ar-2021",
@@ -1514,7 +1602,10 @@
       },
       "alternate_urls": [
         "https://www.unicef.org/documents/menstrual-health-hygiene-girls-and-women-disabilities"
-      ]
+      ],
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "unicef-vaccine-misinformation-field-guide-ar-2020",
@@ -1559,7 +1650,10 @@
         "kind": "PDF",
         "url": "https://www.unicef.org/mena/ar/media/11211/file/VACCINE%2BMISINFORMATION%2BFIELD%2BGUIDE-ARABIC.pdf.pdf",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "who-cmripv-facilitators-curriculum-ar-2024",
@@ -1610,7 +1704,10 @@
       },
       "alternate_urls": [
         "https://healthcluster.who.int/publications/m/item/arabic-clinical-management-of-rape-and-intimate-partner-violence-in-emergencies"
-      ]
+      ],
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "unicef-core-commitments-children-humanitarian-ar-2020",
@@ -1645,7 +1742,10 @@
       "status": "qualified",
       "download_web_verified": true,
       "substantial_reference": true,
-      "track": "c"
+      "track": "c",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "unfpa-yemen-safe-spaces-women-girls-ar-2019",
@@ -1693,7 +1793,10 @@
       },
       "alternate_urls": [
         "https://yemen.unfpa.org/ar/publications/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D9%85%D9%86%D8%A9-%D9%84%D9%84%D9%86%D8%B3%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D9%81%D8%AA%D9%8A%D8%A7%D8%AA"
-      ]
+      ],
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "unicef-mena-sbc-best-practices-compendium-2024",
@@ -1739,7 +1842,10 @@
         "kind": "HTML",
         "url": "https://www.unicef.org/mena/reports/compendium-sbc-best-practices",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "luo-ebp-nursing-framework-review-2026",
@@ -1797,7 +1903,8 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/nop2.71019"
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "waldrop-ebp-qi-critical-appraisal-2026",
@@ -1855,7 +1962,8 @@
         "ok": false,
         "error": "HTTP Error 403: Forbidden",
         "url": "https://sigmapubs.onlinelibrary.wiley.com/doi/10.1111/jnu.70128"
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "kyriakeli-post-incident-support-systematic-review-2026",
@@ -1914,7 +2022,8 @@
         "kind": "HTML",
         "url": "https://www.mdpi.com/2227-9032/14/18/3002",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "smit-acute-care-nurses-incident-reporting-review-2025",
@@ -1973,7 +2082,8 @@
         "kind": "HTML",
         "url": "https://www.mdpi.com/2227-9032/13/11/1250",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "iwuchukwu-collaborative-electronic-documentation-review-2025",
@@ -2034,7 +2144,8 @@
         "kind": "PDF",
         "url": "https://helda.helsinki.fi/server/api/core/bitstreams/9b030a16-8f50-4a84-b5b6-b17a5dcb2aee/content",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "xu-missed-perioperative-nursing-care-scoping-2026",
@@ -2082,7 +2193,8 @@
       "substantial_reference": false,
       "pmcid": "PMC13839630",
       "pmid": "43111220",
-      "track": "d"
+      "track": "d",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "chiappinotto-missed-nursing-management-qualitative-2026",
@@ -2129,7 +2241,8 @@
       "substantial_reference": false,
       "pmcid": "PMC13311724",
       "pmid": "42366887",
-      "track": "d"
+      "track": "d",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "parr-nursing-end-shift-survey-validation-2024",
@@ -2190,7 +2303,8 @@
         "kind": "PDF",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12125536.1/PMC12125536.1.pdf",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "doleman-nursing-supportive-practice-environment-review-2025",
@@ -2237,7 +2351,8 @@
       "substantial_reference": false,
       "pmcid": "PMC11968167",
       "pmid": "40223894",
-      "track": "d"
+      "track": "d",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "magid-clinical-champions-advance-care-planning-2026",
@@ -2286,7 +2401,8 @@
       "substantial_reference": false,
       "pmcid": "PMC12964825",
       "pmid": "41639842",
-      "track": "d"
+      "track": "d",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "buijlayyil-derna-occupational-safety-nurses-2026",
@@ -2340,7 +2456,8 @@
         "kind": "HTML",
         "url": "https://dp.lad.edu.ly/journals/index.php/dajas/article/view/315",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "shabash-alsharif-misurata-nurses-workplace-bullying-ar-2025",
@@ -2394,7 +2511,8 @@
         "kind": "HTML",
         "url": "https://journals.misuratau.edu.ly/eps/ojs/index.php/eps/article/view/302",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "iusm-human-structure-virtual-histology-2016",
@@ -2435,7 +2553,10 @@
         "kind": "HTML",
         "url": "https://vmicro.iusm.iu.edu/hs_vm/toc.htm",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "anoka-aandp-ii-open-virtual-laboratory",
@@ -2476,7 +2597,10 @@
         "kind": "HTML",
         "url": "https://webs.anokaramsey.edu/AandP2/index.htm",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "mssm-shaw-virtual-histology",
@@ -2511,7 +2635,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "e"
+      "track": "e",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "uab-peir-interactive-pathology-laboratory",
@@ -2546,7 +2673,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "e"
+      "track": "e",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "openlearn-tour-of-the-cell-2017",
@@ -2581,7 +2711,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "e"
+      "track": "e",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "openlearn-everyday-english-1-2020",
@@ -2617,7 +2750,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "e"
+      "track": "e",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "uzhnu-nad-english-medical-purposes-interactive-2022",
@@ -2668,7 +2804,10 @@
         "kind": "HTML",
         "url": "https://dspace.uzhnu.edu.ua/",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "glasgow-mbchb-clinical-history-examination-manual",
@@ -2716,7 +2855,10 @@
         "kind": "PDF",
         "url": "https://www.gla.ac.uk/media/Media_363722_smxx.pdf",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "stanford-medicine-25-bedside-examination",
@@ -2758,7 +2900,10 @@
         "kind": "HTML",
         "url": "https://stanfordmedicine25.stanford.edu/the25.html",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "nmc-nursing-associates-mock-osce-2025",
@@ -2805,7 +2950,10 @@
         "kind": "PDF",
         "url": "https://www.nmc.org.uk/globalassets/sitedocuments/registration/toc-materials-2024/marking/nursing-associates/updated-nar-mock-osce.pdf",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "bergen-constantino-nur181-physical-assessment",
@@ -2853,7 +3001,10 @@
         "kind": "PDF",
         "url": "https://bergen.edu/wp-content/uploads/Unit-1-Module-Physical-Assessment.pdf",
         "ok": true
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "lehman-nursing-physical-assessment-skills-checklist",
@@ -2890,7 +3041,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "f"
+      "track": "f",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "ahrq-teamstepps-improving-diagnosis-facilitator-guide-2022",
@@ -2939,7 +3093,10 @@
       },
       "alternate_urls": [
         "https://www.ahrq.gov/sites/default/files/wysiwyg/teamstepps-program/dx-improvement/dxsafety-facilitators-guide.pdf"
-      ]
+      ],
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "ou-stieger-patient-handover-curriculum-2014",
@@ -2976,7 +3133,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "f"
+      "track": "f",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "umary-nursing-division-simulation-manual-2024",
@@ -3011,7 +3171,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "f"
+      "track": "f",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "bristol-hughes-mental-state-examination-resource-pack",
@@ -3047,7 +3210,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "f"
+      "track": "f",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "vtc-jo-coordinating-patient-visits-cma1-2019",
@@ -3093,7 +3259,10 @@
         "ok": false,
         "error": "HTTP Error 503: Service Unavailable",
         "url": "https://vtc.gov.jo/ebv4.0/root_storage/ar/eb_list_page/%D8%AA%D9%86%D8%B3%D9%8A%D9%82_%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA_%D8%B2%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D9%8A%D9%86.pdf"
-      }
+      },
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "published",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "malaysia-moh-icu-nursing-credentialing-logbook",
@@ -3140,7 +3309,8 @@
         "url": "https://www.moh.gov.my/images/awam/borang/bahagian-pengamal-perubatan/3_Buku_Log_Clinical_Practice_Record_ICN.pdf"
       },
       "web_ref": "turn522887827view0",
-      "download_web_verified": true
+      "download_web_verified": true,
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "phac-family-centred-postpartum-care-ch5-2024",
@@ -3194,7 +3364,8 @@
         "kind": "HTML",
         "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/maternity-newborn-care-guidelines-chapter-5.html",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "nz-moh-framework-dementia-care-2013",
@@ -3242,7 +3413,8 @@
         "url": "https://www.health.govt.nz/system/files/2013-11/new-zealand-framework-for-dementia-care-nov13.pdf",
         "status": 200,
         "chars": 133339
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "oral-health-victoria-baby-teeth-gums-ar-2022",
@@ -3290,7 +3462,8 @@
         "url": "https://www.dhsv.org.au/__data/assets/pdf_file/0017/183230/DHSV-Caring-for-your-gums-flyer_Arabic.pdf"
       },
       "web_ref": "turn522887827view2",
-      "download_web_verified": true
+      "download_web_verified": true,
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "syria-moh-diabetes-primary-care-education-manual-ar",
@@ -3338,7 +3511,8 @@
         "url": "https://extranet.who.int/ncdccs/Data/SYR_D1_10%20Pages.pdf",
         "status": 200,
         "chars": 157332
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "meng-song-smart-classroom-nursing-fundamentals-2023",
@@ -3386,7 +3560,8 @@
         "url": "https://link.springer.com/article/10.1186/s12909-023-04721-3?error=cookies_not_supported&code=2efc3fd5-f06f-4611-b67f-e9d984cb9968",
         "status": 200,
         "chars": 46847
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "fahajan-emad-palestine-nurses-bls-2023",
@@ -3439,7 +3614,8 @@
         "kind": "HTML",
         "url": "https://link.springer.com/article/10.1186/s12912-023-01552-x?error=cookies_not_supported&code=e77224ac-c426-48e8-a3c8-d183e6dfebe4",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "uw-introduction-cell-tissue-ultrastructure",
@@ -3497,7 +3673,8 @@
         "kind": "PDF",
         "url": "https://uw.pressbooks.pub/app/uploads/sites/331/2024/06/HIST_introduction-to-cell.pdf",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "alsafwa-kamil-nursing-digestive-system-lecture",
@@ -3556,7 +3733,8 @@
         "kind": "PDF",
         "url": "https://nursing.alsafwa.edu.iq/wp-content/uploads/2023/01/Digestive-system-2.pdf",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "nln-ohara-care-transitions-older-adults-2018",
@@ -3603,7 +3781,8 @@
         "url": "https://www.nln.org/docs/default-source/uploadedfiles/professional-development-programs/ace-series/transitions.pdf",
         "status": 200,
         "chars": 5762
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "osu-smart-speaking-up-interprofessionally",
@@ -3651,7 +3830,8 @@
         "url": "https://smart.osu.edu/the-toolkit/speaking-up/",
         "status": 200,
         "chars": 23695
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "garratt-medication-administration-aged-care-systematic-2025",
@@ -3698,7 +3878,8 @@
         "error": "HTTP Error 403: Forbidden",
         "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jan.16318"
       },
-      "web_ref": "turn522887827view7"
+      "web_ref": "turn522887827view7",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "nsw-cec-accelerated-palliative-discharge-home-2017",
@@ -3746,7 +3927,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "lebanon-moph-primary-care-standards-ar-2015",
@@ -3794,7 +3976,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "qni-care-home-nursing-ch4-resident-focus",
@@ -3834,7 +4017,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "worcestershire-quality-improvement-tools-booklet-v1",
@@ -3883,7 +4067,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "uk-ohid-clinical-audit-descriptive-2020",
@@ -3933,7 +4118,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "ukhsa-quasi-experimental-digital-health-comparative-studies-2021",
@@ -3980,7 +4166,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "wsu-prelicensure-bsn-clinical-skills-list-2023",
@@ -4028,7 +4215,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "nhs-england-burns-clinical-network-specification-2023",
@@ -4073,7 +4261,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "ukhsa-indoor-airborne-allergens-2025",
@@ -4118,7 +4307,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "health-canada-indoor-air-quality-office-buildings-2025",
@@ -4162,7 +4352,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "stu-amara-nursing-surgical-nursing",
@@ -4203,7 +4394,8 @@
       "next": "متابعة المراجعة الدورية للمصدر عند ظهور طبعة جديدة.",
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "stu-amara-nursing-therapeutic-nutrition",
@@ -4257,7 +4449,8 @@
         "kind": "PDF",
         "url": "https://uti.stu.edu.iq/wp-content/uploads/2025/07/%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%AA%D8%BA%D8%B0%D9%8A%D8%A9-%D8%B9%D9%84%D8%A7%D8%AC%D9%8A%D8%A9-.pdf",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "stu-amara-nursing-nursing-ethics",
@@ -4298,7 +4491,8 @@
       "next": "متابعة المراجعة الدورية للمصدر عند ظهور طبعة جديدة.",
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "xiang-case-based-nursing-critical-thinking-meta-2025",
@@ -4346,7 +4540,8 @@
         "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1452051/full",
         "status": 200,
         "chars": 48044
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "yano-short-microbiology-practical-nursing-2019",
@@ -4393,7 +4588,8 @@
         "url": "https://link.springer.com/content/pdf/10.1186/s12909-019-1483-4.pdf?error=cookies_not_supported&code=85226681-6325-4b15-8efe-0daebcfecfdb",
         "status": 200,
         "chars": 27066
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "qld-care-plan-dying-child-professional-guidelines-2021",
@@ -4443,7 +4639,8 @@
         "kind": "PDF",
         "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0022/1429330/care-plan-for-dying-child-hp-guidelines.pdf",
         "ok": true
-      }
+      },
+      "inclusion_status": "published"
     },
     {
       "id": "nh-nigeria-sickle-cell-guidelines-2e-2025",
@@ -4481,7 +4678,8 @@
       "full_text_opened": true,
       "next": "إعادة المراجعة لدى الجهة الناشرة عند صدور طبعة بديلة.",
       "reason": "تأكد استقلال المورد وملاءمة ربطه الجزئي من المتن الرسمي.",
-      "track": "g"
+      "track": "g",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "jnc-diabetic-health-nursing-scope-2017",
@@ -4520,7 +4718,8 @@
       "full_text_opened": true,
       "next": "إعادة المراجعة لدى الجهة الناشرة عند صدور طبعة بديلة.",
       "reason": "تأكد استقلال المورد وملاءمة ربطه الجزئي من المتن الرسمي.",
-      "track": "g"
+      "track": "g",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "kerbala-athbi-documentation-reporting-nursing-2018",
@@ -4558,7 +4757,8 @@
       "full_text_opened": true,
       "next": "إعادة المراجعة لدى الجهة الناشرة عند صدور طبعة بديلة.",
       "reason": "تأكد استقلال المورد وملاءمة ربطه الجزئي من المتن الرسمي.",
-      "track": "g"
+      "track": "g",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "aiims-nci-nursing-procedures",
@@ -4570,7 +4770,8 @@
       "full_text_opened": true,
       "match_id": "aiims-nursing-procedures-manual-2022",
       "track": "a",
-      "matched_id": "aiims-nursing-procedures-manual-2022"
+      "matched_id": "aiims-nursing-procedures-manual-2022",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "nsw-transition-emergency-manual",
@@ -4582,7 +4783,8 @@
       "full_text_opened": true,
       "match_id": "nsw-transition-emergency-nursing-resource-manual-2011",
       "track": "a",
-      "matched_id": "nsw-transition-emergency-nursing-resource-manual-2011"
+      "matched_id": "nsw-transition-emergency-nursing-resource-manual-2011",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "mercy-skills-lab-manual",
@@ -4594,7 +4796,8 @@
       "full_text_opened": true,
       "match_id": "mercy-ohio-nursing-skills-simulation-manual-2024",
       "track": "a",
-      "matched_id": "mercy-ohio-nursing-skills-simulation-manual-2024"
+      "matched_id": "mercy-ohio-nursing-skills-simulation-manual-2024",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "ccso-nursing-practice-standards-ontario",
@@ -4606,7 +4809,8 @@
       "full_text_opened": true,
       "match_id": "ccso-critical-care-nursing-ontario-practice-standards-2018",
       "track": "a",
-      "matched_id": "ccso-critical-care-nursing-ontario-practice-standards-2018"
+      "matched_id": "ccso-critical-care-nursing-ontario-practice-standards-2018",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "bccampus-clinical-procedures-clone",
@@ -4618,7 +4822,8 @@
       "full_text_opened": false,
       "match_id": "bccampus-clinical-procedures-2015",
       "track": "a",
-      "matched_id": "bccampus-clinical-procedures-2015"
+      "matched_id": "bccampus-clinical-procedures-2015",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "nmbi-medication-administration-2020-mirror",
@@ -4630,7 +4835,8 @@
       "full_text_opened": true,
       "match_id": "nmbi-medication-administration-nurses-midwives-2020",
       "track": "a",
-      "matched_id": "nmbi-medication-administration-nurses-midwives-2020"
+      "matched_id": "nmbi-medication-administration-nurses-midwives-2020",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "safdarjung-vmmc-nursing-procedures-check",
@@ -4642,7 +4848,8 @@
       "full_text_opened": false,
       "match_id": "safdarjung-vmmc-nursing-procedure-manual-2021",
       "track": "a",
-      "matched_id": "safdarjung-vmmc-nursing-procedure-manual-2021"
+      "matched_id": "safdarjung-vmmc-nursing-procedure-manual-2021",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "eteksuperseded-workbook",
@@ -4653,7 +4860,8 @@
       "reason": "يطابق النسخة أو العمل المدرج بالمعرّف acsqhc-emergency-triage-education-kit-2024؛ مطابقة العنوان والجهة والطبعة أو تصريح إصدار بديل.",
       "full_text_opened": false,
       "match_id": "acsqhc-emergency-triage-education-kit-2024",
-      "track": "a"
+      "track": "a",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "uri-nursing-skills-simulation-lab-policy-2025",
@@ -4666,7 +4874,8 @@
       "match_id": "uri-nursing-skills-simulation-lab-policy-2026",
       "type": "guide",
       "language": "en",
-      "track": "a"
+      "track": "a",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "sa-dammam-internship-manual-2014-2015",
@@ -4679,7 +4888,8 @@
       "match_id": "sa-iau-college-nursing-internship-manual",
       "type": "guide",
       "language": "en",
-      "track": "a"
+      "track": "a",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "Integrated care for older people: guidance for person-centred assessment and pathways in primary care, second edition",
@@ -4692,7 +4902,8 @@
       "language": "en",
       "track": "b",
       "id": "candidate-31653a4b9b1ff791",
-      "matched_id": "review-icope2-ar"
+      "matched_id": "review-icope2-ar",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage",
@@ -4705,7 +4916,8 @@
       "language": "en",
       "track": "b",
       "id": "candidate-b11c63baba6b0f4f",
-      "matched_id": "who-pph-consolidated-2025"
+      "matched_id": "who-pph-consolidated-2025",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "Kangaroo mother care: a clinical practice guide",
@@ -4718,7 +4930,8 @@
       "language": "en",
       "track": "b",
       "id": "candidate-090b210461587005",
-      "matched_id": "who-kangaroo-mother-care-clinical-2025"
+      "matched_id": "who-kangaroo-mother-care-clinical-2025",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "Neonatal jaundice",
@@ -4731,7 +4944,8 @@
       "language": "en",
       "track": "b",
       "id": "candidate-86a493575369d467",
-      "matched_id": "qcg-neonatal-jaundice-v11-2025"
+      "matched_id": "qcg-neonatal-jaundice-v11-2025",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "Palliative and end-of-life care for babies",
@@ -4744,7 +4958,8 @@
       "language": "en",
       "track": "b",
       "id": "candidate-7f6dfe8e84fc3734",
-      "matched_id": "qcg-palliative-end-of-life-babies-mn2682-2026"
+      "matched_id": "qcg-palliative-end-of-life-babies-mn2682-2026",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "Hypoglycaemia–newborn",
@@ -4757,7 +4972,8 @@
       "language": "en",
       "track": "b",
       "id": "candidate-68ebe26041544e75",
-      "matched_id": "qcg-newborn-hypoglycaemia-mn238-2023"
+      "matched_id": "qcg-newborn-hypoglycaemia-mn238-2023",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "Hypertension and Pregnancy",
@@ -4770,7 +4986,8 @@
       "language": "en",
       "track": "b",
       "id": "candidate-9773cd00d5658be1",
-      "matched_id": "qcg-hypertension-pregnancy-v10-2026"
+      "matched_id": "qcg-hypertension-pregnancy-v10-2026",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "A Proactive Approach to Bladder and Bowel Management in Adults",
@@ -4783,7 +5000,8 @@
       "language": "en",
       "track": "b",
       "id": "candidate-d3687d434706d061",
-      "matched_id": "rnao-bladder-bowel-management-4e-2020"
+      "matched_id": "rnao-bladder-bowel-management-4e-2020",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "الدليل التشغيلي للرائدات الريفيات",
@@ -4796,7 +5014,8 @@
       "reason": "مطابق لسجل الفهرس الكامل egypt-mohp-rural-health-workers-operational-guide (url).",
       "track": "c",
       "id": "candidate-dd8e50bd36bd4a5a",
-      "matched_id": "egypt-mohp-rural-health-workers-operational-guide"
+      "matched_id": "egypt-mohp-rural-health-workers-operational-guide",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "تعزيز الصحة: الدليل الإرشادي",
@@ -4809,7 +5028,8 @@
       "reason": "مطابق لسجل الفهرس الكامل oman-moh-health-promotion-guidance-ar-2024 (url).",
       "track": "c",
       "id": "candidate-f7c124f5357ecd1f",
-      "matched_id": "oman-moh-health-promotion-guidance-ar-2024"
+      "matched_id": "oman-moh-health-promotion-guidance-ar-2024",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "الإطار التشغيلي للرعاية الصحية الأولية: تحويل الرؤية إلى عمل",
@@ -4822,7 +5042,8 @@
       "reason": "مطابق لسجل الفهرس الكامل who-unicef-phc-operational-framework-ar-2021 (url).",
       "track": "c",
       "id": "candidate-2c8ae56791c67e05",
-      "matched_id": "who-unicef-phc-operational-framework-ar-2021"
+      "matched_id": "who-unicef-phc-operational-framework-ar-2021",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "الرعاية الصحية الأولية للمسنين: دليل إقليمي للعاملين في الرعاية الصحية الأولية",
@@ -4835,7 +5056,8 @@
       "reason": "مطابق لسجل الفهرس الكامل who-emro-older-primary-care-ar-2019 (url).",
       "track": "c",
       "id": "candidate-77748856aa1942e3",
-      "matched_id": "who-emro-older-primary-care-ar-2019"
+      "matched_id": "who-emro-older-primary-care-ar-2019",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "الرعاية الصحية المجتمعية في سياق جائحة كوفيد-19",
@@ -4847,7 +5069,8 @@
       "status": "duplicate",
       "reason": "وجد سجل قائم للعمل نفسه بعد مطابقة العنوان والمعرّف والرابط أو صيغة PDF.",
       "track": "c",
-      "id": "candidate-a7aa45da05c5e559"
+      "id": "candidate-a7aa45da05c5e559",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "كتيب تدريبي للمبادرات المجتمعية: أدوات عملية للمدربين والمتدربين",
@@ -4860,7 +5083,8 @@
       "reason": "مطابق لسجل الفهرس الكامل who-emro-community-based-initiatives-training-manual-ar-2012 (url).",
       "track": "c",
       "id": "candidate-8840a04c8c48fc92",
-      "matched_id": "who-emro-community-based-initiatives-training-manual-ar-2012"
+      "matched_id": "who-emro-community-based-initiatives-training-manual-ar-2012",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "الدليل الفني لتدريب مفتشي السلامة والصحة المهنية: دليل المتدرب، المستوى الأساسي",
@@ -4873,7 +5097,8 @@
       "reason": "مطابق لسجل الفهرس الكامل ilo-occupational-safety-inspector-trainee-basic-ar-2017 (url).",
       "track": "c",
       "id": "candidate-4312d5e8eb5c41a3",
-      "matched_id": "ilo-occupational-safety-inspector-trainee-basic-ar-2017"
+      "matched_id": "ilo-occupational-safety-inspector-trainee-basic-ar-2017",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "القدرات الصحية في المناطق الحضرية: دليل إجراءات التقييم والاستجابة",
@@ -4886,7 +5111,8 @@
       "reason": "مطابق لسجل الفهرس الكامل who-urban-health-capacities-action-guide-ar-2026 (url).",
       "track": "c",
       "id": "candidate-edfbc38d6b7d677d",
-      "matched_id": "who-urban-health-capacities-action-guide-ar-2026"
+      "matched_id": "who-urban-health-capacities-action-guide-ar-2026",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "الحرارة في العمل: الآثار المترتبة على السلامة والصحة",
@@ -4899,7 +5125,8 @@
       "reason": "مطابق لسجل الفهرس الكامل ilo-heat-at-work-ar-2024 (url).",
       "track": "c",
       "id": "candidate-08e1dd5fb3778ea7",
-      "matched_id": "ilo-heat-at-work-ar-2024"
+      "matched_id": "ilo-heat-at-work-ar-2024",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "المراقبة المجتمعية: نموذج البروتوكول",
@@ -4912,7 +5139,8 @@
       "reason": "مطابق لسجل الفهرس الكامل ifrc-community-based-surveillance-protocol-template-ar-2020 (url).",
       "track": "c",
       "id": "candidate-4daf86a98d8a9cf3",
-      "matched_id": "ifrc-community-based-surveillance-protocol-template-ar-2020"
+      "matched_id": "ifrc-community-based-surveillance-protocol-template-ar-2020",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "ممارسات المياه والإصحاح والنظافة الصحية الشاملة للإعاقة: مذكرة توجيهية لليونيسف",
@@ -4925,7 +5153,8 @@
       "reason": "مطابق لسجل الفهرس الكامل unicef-disability-inclusive-wash-programming-guidance-ar-2018 (url).",
       "track": "c",
       "id": "candidate-c5a96d6424bf5417",
-      "matched_id": "unicef-disability-inclusive-wash-programming-guidance-ar-2018"
+      "matched_id": "unicef-disability-inclusive-wash-programming-guidance-ar-2018",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "الاستراتيجية الوطنية متعددة القطاعات لمكافحة الأمراض غير السارية 2026–2030",
@@ -4938,7 +5167,8 @@
       "reason": "مطابق لسجل الفهرس الكامل libya-ncdc-ncd-strategy-2026-2030 (url).",
       "track": "c",
       "id": "candidate-95329d8758b5718b",
-      "matched_id": "libya-ncdc-ncd-strategy-2026-2030"
+      "matched_id": "libya-ncdc-ncd-strategy-2026-2030",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "نظام إدارة الحدث الصحي والطوارئ الوبائية",
@@ -4951,7 +5181,8 @@
       "reason": "مطابق لسجل الفهرس الكامل libya-ncdc-incident-management-2026 (url).",
       "track": "c",
       "id": "candidate-51eda45a38dc9d1b",
-      "matched_id": "libya-ncdc-incident-management-2026"
+      "matched_id": "libya-ncdc-incident-management-2026",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "دليل كادر التمريض لمكافحة الربو",
@@ -4964,7 +5195,8 @@
       "reason": "مطابق لسجل الفهرس الكامل saudi-moh-nursing-asthma-control-ar-2016 (title).",
       "track": "c",
       "id": "candidate-153eb09111b345a1",
-      "matched_id": "saudi-moh-nursing-asthma-control-ar-2016"
+      "matched_id": "saudi-moh-nursing-asthma-control-ar-2016",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "title": "دليل التثقيف الصحي المدرسي",
@@ -4977,7 +5209,8 @@
       "reason": "مطابق لسجل الفهرس الكامل jordan-moh-school-health-promotion-2019 (url).",
       "track": "c",
       "id": "candidate-0fedf77880f63e84",
-      "matched_id": "jordan-moh-school-health-promotion-2019"
+      "matched_id": "jordan-moh-school-health-promotion-2019",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد."
     },
     {
       "id": "d-pmc11221094",
@@ -5102,7 +5335,7 @@
       "reason": "مطابق لسجل الفهرس الكامل nvcc-backus-anatomy-physiology-i-oer-lab-2025 (url).",
       "web_ref": "turn623209850view0",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "e",
       "id": "candidate-3b5cd278b3c1a1c2",
       "matched_id": "nvcc-backus-anatomy-physiology-i-oer-lab-2025"
@@ -5114,7 +5347,7 @@
       "reason": "مطابق لسجل الفهرس الكامل usf-bach-human-physiology-2026 (url).",
       "web_ref": "turn167349300view1",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "e",
       "id": "candidate-dcf2778e82089879",
       "matched_id": "usf-bach-human-physiology-2026"
@@ -5126,7 +5359,7 @@
       "reason": "مطابق لسجل الفهرس الكامل vcu-digital-histology-2021 (url).",
       "web_ref": "turn623209850view9",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "e",
       "id": "candidate-f007657ef4e6e368",
       "matched_id": "vcu-digital-histology-2021"
@@ -5138,7 +5371,7 @@
       "reason": "يصرح المستودع بأنه اشتقاق من كتاب OpenStax للتشريح المدرج؛ لا يحسب عملًا مستقلاً.",
       "web_ref": "turn894486011view4",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "e",
       "id": "candidate-ab641aa373fd67db"
     },
@@ -5149,7 +5382,7 @@
       "reason": "مطابق لسجل الفهرس الكامل hee-oet-living-the-language (url).",
       "web_ref": "turn916528394view0",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "e",
       "id": "candidate-36b197bf5d63c026",
       "matched_id": "hee-oet-living-the-language"
@@ -5161,7 +5394,7 @@
       "reason": "مطابق لسجل الفهرس الكامل bccampus-nursing-virtual-cases-2023 (url).",
       "web_ref": "turn112869887view7",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "f",
       "id": "candidate-d5d092351b7648a0",
       "matched_id": "bccampus-nursing-virtual-cases-2023"
@@ -5173,7 +5406,7 @@
       "reason": "مطابق لسجل الفهرس الكامل tmu-clinical-practice-simulation-2023 (url).",
       "web_ref": "turn112869887view6",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "f",
       "id": "candidate-a8ebde49c3461ddc",
       "matched_id": "tmu-clinical-practice-simulation-2023"
@@ -5185,7 +5418,7 @@
       "reason": "مطابق لسجل الفهرس الكامل tmu-professional-practice-nursing-acute-2025 (url).",
       "web_ref": "turn112869887view10",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "f",
       "id": "candidate-f50dc60ebe223d31",
       "matched_id": "tmu-professional-practice-nursing-acute-2025"
@@ -5197,7 +5430,7 @@
       "reason": "مطابق لسجل الفهرس الكامل helwan-nursing-skills-laboratories-guide-ar-2020 (url).",
       "web_ref": "turn855452112view1",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "f",
       "id": "candidate-34db80f775c30d51",
       "matched_id": "helwan-nursing-skills-laboratories-guide-ar-2020"
@@ -5209,7 +5442,7 @@
       "reason": "مطابق لسجل الفهرس الكامل qte-ward-deterioration-chest-trauma-simulation-2022 (url).",
       "web_ref": "turn107835253view0",
       "full_text_opened": false,
-      "next": "",
+      "next": "استخدام المعرّف الموجود ومراجعة الطبعة أو الرابط فقط عند ظهور تحديث مؤكد.",
       "track": "f",
       "id": "candidate-332a1b3695729346",
       "matched_id": "qte-ward-deterioration-chest-trauma-simulation-2022"
@@ -5332,7 +5565,8 @@
       "full_text_opened": true,
       "type": "guide",
       "language": "en",
-      "track": "a"
+      "track": "a",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "id": "interior-health-regional-emergency-department-education-syllabus",
@@ -5344,7 +5578,8 @@
       "full_text_opened": true,
       "type": "tool",
       "language": "en",
-      "track": "a"
+      "track": "a",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "id": "sa-jazan-respiratory-therapy-internship-manual",
@@ -5356,7 +5591,8 @@
       "full_text_opened": true,
       "type": "guide",
       "language": "en",
-      "track": "a"
+      "track": "a",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "title": "Neonatal services",
@@ -5365,7 +5601,8 @@
       "status": "excluded",
       "reason": "وحدة إطارية لتعريف مستويات الخدمة ينبغي قراءتها مع الإطار الكامل، وليست دليلاً تمريضياً مستقلاً.",
       "track": "b",
-      "id": "candidate-0f58b82bba13f84e"
+      "id": "candidate-0f58b82bba13f84e",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "title": "تعزيز الصحة والرعاية الأولية: مركز مؤسسي",
@@ -5374,7 +5611,8 @@
       "full_text_opened": false,
       "reason": "صفحة تعريف بجهة، بلا محتوى تدريبي أو سريري مستقل.",
       "track": "c",
-      "id": "candidate-3712fdfb892f9158"
+      "id": "candidate-3712fdfb892f9158",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "title": "الزامية الامتثال للاستراتيجية الوطنية للسرطان",
@@ -5383,7 +5621,8 @@
       "full_text_opened": true,
       "reason": "تعميم 2024 مرفق بوثيقة استراتيجية قطر 2011–2016؛ لا يقدم المرجع السريري الحالي للتمريض.",
       "track": "c",
-      "id": "candidate-74b9f978a3216422"
+      "id": "candidate-74b9f978a3216422",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "title": "الرعاية من أجل تطور الطفل: إطار لرصد وتقييم برنامج منظمة الصحة العالمية واليونيسف",
@@ -5392,7 +5631,8 @@
       "full_text_opened": true,
       "reason": "عنصر تابع لحزمة متعددة المواد؛ الأولوية لمراجعة الحزمة كاملة كوحدة واحدة.",
       "track": "c",
-      "id": "candidate-4420b4bae1e96a8c"
+      "id": "candidate-4420b4bae1e96a8c",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "title": "استراتيجية التعاون القطري بين منظمة الصحة العالمية وقطر 2024–2030",
@@ -5401,7 +5641,8 @@
       "full_text_opened": true,
       "reason": "وثيقة تعاون قطري عامة وفي هذا المسار تتوفر أدلة مباشرة لأنشطة تمريض صحة المجتمع.",
       "track": "c",
-      "id": "candidate-70bfb1b1bb301e75"
+      "id": "candidate-70bfb1b1bb301e75",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "id": "d-ar-sjst-hai-icu-nursing-2024",
@@ -5422,7 +5663,7 @@
       "reason": "نسخة iBooks مخصصة لأفراد Lynn University ومتن PDF يطلب من المكتبة.",
       "web_ref": "turn623209850view1",
       "full_text_opened": false,
-      "next": "",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية.",
       "track": "e",
       "id": "candidate-9e2ccdff33aa0f89"
     },
@@ -5433,7 +5674,7 @@
       "reason": "صفحة سجل بلا ملف منشور في حقول الجهة المضيفة.",
       "web_ref": "turn584212836view3",
       "full_text_opened": false,
-      "next": "",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية.",
       "track": "e",
       "id": "candidate-39c1028f5d3a9536"
     },
@@ -5444,7 +5685,7 @@
       "reason": "نسخة محاضرة منفردة في فهم الإشارات العامة، دون إثبات استقلال المادة وحقوقها.",
       "web_ref": "turn584212836view4",
       "full_text_opened": true,
-      "next": "",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية.",
       "track": "e",
       "id": "candidate-45cc05cf9e2678c1"
     },
@@ -5455,7 +5696,7 @@
       "reason": "صفحة وصف المقرر، بلا مواد جوهرية لفحص المهارة.",
       "web_ref": "turn112869887view0",
       "full_text_opened": false,
-      "next": "",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية.",
       "track": "f",
       "id": "candidate-4932747b6b774eed"
     },
@@ -5466,7 +5707,7 @@
       "reason": "تعريف بالمختبر وقائمة مهارات دون شرح أو أدوات تدريب.",
       "web_ref": "turn874785339view7",
       "full_text_opened": false,
-      "next": "",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية.",
       "track": "f",
       "id": "candidate-5ba89730ef46443e"
     },
@@ -5477,7 +5718,7 @@
       "reason": "يتطلب تنزيل ملفات الحالة تسجيلًا.",
       "web_ref": "turn107835253view5",
       "full_text_opened": false,
-      "next": "",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية.",
       "track": "f",
       "id": "candidate-aecd838c3e507cbe"
     },
@@ -5488,7 +5729,7 @@
       "reason": "متوقف، وصف MedEdPORTAL يحيل إلى رابط قديم غير مستجيب.",
       "web_ref": "turn874785339view5",
       "full_text_opened": false,
-      "next": "",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية.",
       "track": "f",
       "id": "candidate-27ca5e02a69eb69f"
     },
@@ -5500,7 +5741,8 @@
       "web_ref": "turn322229975view1",
       "full_text_opened": true,
       "track": "f",
-      "id": "candidate-372cc9e1f265b0cb"
+      "id": "candidate-372cc9e1f265b0cb",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "title": "كتب دراسية مجانية: الصحة والتمريض، عبر الإنترنت — UOTI",
@@ -5510,7 +5752,8 @@
       "web_ref": "turn250729366view2",
       "full_text_opened": true,
       "track": "f",
-      "id": "candidate-dd8707488eeafa6b"
+      "id": "candidate-dd8707488eeafa6b",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "title": "مختبر التقييم الصحي — جامعة النجاح",
@@ -5520,7 +5763,8 @@
       "web_ref": "turn125718752search7",
       "full_text_opened": false,
       "track": "f",
-      "id": "candidate-612561a58bfeccaf"
+      "id": "candidate-612561a58bfeccaf",
+      "next": "إعادة النظر إذا ظهر إصدار أحدث أو تغيرت الحاجة التعليمية."
     },
     {
       "id": "atu-nursing-teaching-pack-vitals-2021",
@@ -5652,7 +5896,8 @@
       "full_text_opened": true,
       "type": "guide",
       "language": "en",
-      "track": "a"
+      "track": "a",
+      "next": "استكمال موضع التحقق وسبب التأجيل قبل اتخاذ قرار الإدراج."
     },
     {
       "id": "lk-tvec-caregiver-elder-competency-2019",
@@ -5664,7 +5909,8 @@
       "full_text_opened": true,
       "type": "guide",
       "language": "en",
-      "track": "a"
+      "track": "a",
+      "next": "استكمال موضع التحقق وسبب التأجيل قبل اتخاذ قرار الإدراج."
     },
     {
       "id": "ehc-obstetrics-gynecology-nursing-procedures-2025",
@@ -7442,7 +7688,8 @@
       "design": "",
       "next": "أعد فحص الرابط ومراجعة دورية عند ظهور تحديث.",
       "substantial_reference": false,
-      "track": "a"
+      "track": "a",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "qcg-neonatal-resuscitation-v6-2022",
@@ -7475,7 +7722,10 @@
       "full_text_opened": true,
       "status": "qualified",
       "substantial_reference": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "schn-eating-disorders-ed-v34-2026",
@@ -7508,7 +7758,10 @@
       "full_text_opened": true,
       "status": "qualified",
       "download_web_verified": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "insideout-nsw-nursing-eating-adults-2022",
@@ -7541,7 +7794,10 @@
       "status": "qualified",
       "download_web_verified": true,
       "substantial_reference": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "bapen-blended-diet-enteral-toolkit-2026",
@@ -7573,7 +7829,10 @@
       "full_text_opened": true,
       "status": "qualified",
       "substantial_reference": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "cancer-care-ontario-adult-febrile-neutropenia-guideline-2022",
@@ -7606,7 +7865,10 @@
       "status": "qualified",
       "download_web_verified": true,
       "substantial_reference": true,
-      "track": "b"
+      "track": "b",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "who-global-physical-activity-action-plan-ar-2019",
@@ -7642,7 +7904,10 @@
       "download_web_verified": true,
       "isbn": "978-92-9274-472-4",
       "substantial_reference": true,
-      "track": "c"
+      "track": "c",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "unicef-core-commitments-children-humanitarian-ar-2020",
@@ -7677,7 +7942,10 @@
       "status": "qualified",
       "download_web_verified": true,
       "substantial_reference": true,
-      "track": "c"
+      "track": "c",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "xu-missed-perioperative-nursing-care-scoping-2026",
@@ -7725,7 +7993,8 @@
       "substantial_reference": false,
       "pmcid": "PMC13839630",
       "pmid": "43111220",
-      "track": "d"
+      "track": "d",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "chiappinotto-missed-nursing-management-qualitative-2026",
@@ -7772,7 +8041,8 @@
       "substantial_reference": false,
       "pmcid": "PMC13311724",
       "pmid": "42366887",
-      "track": "d"
+      "track": "d",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "doleman-nursing-supportive-practice-environment-review-2025",
@@ -7819,7 +8089,8 @@
       "substantial_reference": false,
       "pmcid": "PMC11968167",
       "pmid": "40223894",
-      "track": "d"
+      "track": "d",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "magid-clinical-champions-advance-care-planning-2026",
@@ -7868,7 +8139,8 @@
       "substantial_reference": false,
       "pmcid": "PMC12964825",
       "pmid": "41639842",
-      "track": "d"
+      "track": "d",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "mssm-shaw-virtual-histology",
@@ -7903,7 +8175,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "e"
+      "track": "e",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "uab-peir-interactive-pathology-laboratory",
@@ -7938,7 +8213,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "e"
+      "track": "e",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "openlearn-tour-of-the-cell-2017",
@@ -7973,7 +8251,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "e"
+      "track": "e",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "openlearn-everyday-english-1-2020",
@@ -8009,7 +8290,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "e"
+      "track": "e",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "lehman-nursing-physical-assessment-skills-checklist",
@@ -8046,7 +8330,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "f"
+      "track": "f",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "ou-stieger-patient-handover-curriculum-2014",
@@ -8083,7 +8370,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "f"
+      "track": "f",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "umary-nursing-division-simulation-manual-2024",
@@ -8118,7 +8408,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "f"
+      "track": "f",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "bristol-hughes-mental-state-examination-resource-pack",
@@ -8154,7 +8447,10 @@
       "language": "en",
       "status": "qualified",
       "full_text_opened": true,
-      "track": "f"
+      "track": "f",
+      "next": "إعادة فحص المصدر لدى الناشر عند تحديث الطبعة أو رابط الإتاحة.",
+      "inclusion_status": "qualified_deferred",
+      "reason": "تأكد النص الأصلي وملاءمة موضوع محدد بحسب دليل الربط المسجل."
     },
     {
       "id": "malaysia-moh-icu-nursing-credentialing-logbook",
@@ -8201,7 +8497,8 @@
         "url": "https://www.moh.gov.my/images/awam/borang/bahagian-pengamal-perubatan/3_Buku_Log_Clinical_Practice_Record_ICN.pdf"
       },
       "web_ref": "turn522887827view0",
-      "download_web_verified": true
+      "download_web_verified": true,
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "nz-moh-framework-dementia-care-2013",
@@ -8249,7 +8546,8 @@
         "url": "https://www.health.govt.nz/system/files/2013-11/new-zealand-framework-for-dementia-care-nov13.pdf",
         "status": 200,
         "chars": 133339
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "oral-health-victoria-baby-teeth-gums-ar-2022",
@@ -8297,7 +8595,8 @@
         "url": "https://www.dhsv.org.au/__data/assets/pdf_file/0017/183230/DHSV-Caring-for-your-gums-flyer_Arabic.pdf"
       },
       "web_ref": "turn522887827view2",
-      "download_web_verified": true
+      "download_web_verified": true,
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "syria-moh-diabetes-primary-care-education-manual-ar",
@@ -8345,7 +8644,8 @@
         "url": "https://extranet.who.int/ncdccs/Data/SYR_D1_10%20Pages.pdf",
         "status": 200,
         "chars": 157332
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "meng-song-smart-classroom-nursing-fundamentals-2023",
@@ -8393,7 +8693,8 @@
         "url": "https://link.springer.com/article/10.1186/s12909-023-04721-3?error=cookies_not_supported&code=2efc3fd5-f06f-4611-b67f-e9d984cb9968",
         "status": 200,
         "chars": 46847
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "nln-ohara-care-transitions-older-adults-2018",
@@ -8440,7 +8741,8 @@
         "url": "https://www.nln.org/docs/default-source/uploadedfiles/professional-development-programs/ace-series/transitions.pdf",
         "status": 200,
         "chars": 5762
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "osu-smart-speaking-up-interprofessionally",
@@ -8488,7 +8790,8 @@
         "url": "https://smart.osu.edu/the-toolkit/speaking-up/",
         "status": 200,
         "chars": 23695
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "garratt-medication-administration-aged-care-systematic-2025",
@@ -8535,7 +8838,8 @@
         "error": "HTTP Error 403: Forbidden",
         "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jan.16318"
       },
-      "web_ref": "turn522887827view7"
+      "web_ref": "turn522887827view7",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "nsw-cec-accelerated-palliative-discharge-home-2017",
@@ -8583,7 +8887,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "lebanon-moph-primary-care-standards-ar-2015",
@@ -8631,7 +8936,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "qni-care-home-nursing-ch4-resident-focus",
@@ -8671,7 +8977,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "worcestershire-quality-improvement-tools-booklet-v1",
@@ -8720,7 +9027,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "uk-ohid-clinical-audit-descriptive-2020",
@@ -8770,7 +9078,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "ukhsa-quasi-experimental-digital-health-comparative-studies-2021",
@@ -8817,7 +9126,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "wsu-prelicensure-bsn-clinical-skills-list-2023",
@@ -8865,7 +9175,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "nhs-england-burns-clinical-network-specification-2023",
@@ -8910,7 +9221,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "ukhsa-indoor-airborne-allergens-2025",
@@ -8955,7 +9267,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "health-canada-indoor-air-quality-office-buildings-2025",
@@ -8999,7 +9312,8 @@
       },
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "stu-amara-nursing-surgical-nursing",
@@ -9040,7 +9354,8 @@
       "next": "متابعة المراجعة الدورية للمصدر عند ظهور طبعة جديدة.",
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "stu-amara-nursing-nursing-ethics",
@@ -9081,7 +9396,8 @@
       "next": "متابعة المراجعة الدورية للمصدر عند ظهور طبعة جديدة.",
       "track": "g",
       "previous_status": "qualified",
-      "reviewed_in_current_run": "2027-01-01"
+      "reviewed_in_current_run": "2027-01-01",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "xiang-case-based-nursing-critical-thinking-meta-2025",
@@ -9129,7 +9445,8 @@
         "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1452051/full",
         "status": 200,
         "chars": 48044
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "yano-short-microbiology-practical-nursing-2019",
@@ -9176,7 +9493,8 @@
         "url": "https://link.springer.com/content/pdf/10.1186/s12909-019-1483-4.pdf?error=cookies_not_supported&code=85226681-6325-4b15-8efe-0daebcfecfdb",
         "status": 200,
         "chars": 27066
-      }
+      },
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "nh-nigeria-sickle-cell-guidelines-2e-2025",
@@ -9214,7 +9532,8 @@
       "full_text_opened": true,
       "next": "إعادة المراجعة لدى الجهة الناشرة عند صدور طبعة بديلة.",
       "reason": "تأكد استقلال المورد وملاءمة ربطه الجزئي من المتن الرسمي.",
-      "track": "g"
+      "track": "g",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "jnc-diabetic-health-nursing-scope-2017",
@@ -9253,7 +9572,8 @@
       "full_text_opened": true,
       "next": "إعادة المراجعة لدى الجهة الناشرة عند صدور طبعة بديلة.",
       "reason": "تأكد استقلال المورد وملاءمة ربطه الجزئي من المتن الرسمي.",
-      "track": "g"
+      "track": "g",
+      "inclusion_status": "qualified_deferred"
     },
     {
       "id": "kerbala-athbi-documentation-reporting-nursing-2018",
@@ -9291,7 +9611,8 @@
       "full_text_opened": true,
       "next": "إعادة المراجعة لدى الجهة الناشرة عند صدور طبعة بديلة.",
       "reason": "تأكد استقلال المورد وملاءمة ربطه الجزئي من المتن الرسمي.",
-      "track": "g"
+      "track": "g",
+      "inclusion_status": "qualified_deferred"
     }
   ],
   "selected_resources": [
@@ -11692,7 +12013,7 @@
     }
   ],
   "validation": {
-    "publication_status": "pending_public_verification",
+    "publication_status": "published",
     "baseline_mapping_rows": 90,
     "course_mapping": {
       "CRS-003": 3,
@@ -11730,6 +12051,654 @@
       "CRS-048": 3,
       "CRS-049": 6
     },
-    "public_verification": null
+    "public_verification": {
+      "commit": "2151a4dd8874580863ba199d590db6fab141240c",
+      "workflow_run": 53148116441,
+      "workflow_url": "https://github.com/nourabobaker-create/tobruk-nursing-simulation/actions/runs/53148116441",
+      "pages_url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+      "checked_at": "2027-01-01T15:57:20+02:00",
+      "exact_http_200_files": 82,
+      "files": [
+        {
+          "file": "README.md",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/README.md",
+          "status": 200,
+          "sha256": "d5d366a1050d2a2b45e4d6ad2b553b9860edb9f3277c79dd898195f97e6c3953",
+          "exact": true
+        },
+        {
+          "file": "data/catalog.csv",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.csv",
+          "status": 200,
+          "sha256": "8b8983620bc359950b03a84c2972de11f184472bdbe271c28d97c9ef63f91c07",
+          "exact": true
+        },
+        {
+          "file": "data/catalog.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/catalog.js",
+          "status": 200,
+          "sha256": "eec6c25aae4594664c4da6feb144559b4e1843ff607a67289edcd33d4ad38b6e",
+          "exact": true
+        },
+        {
+          "file": "data/course-references.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/course-references.js",
+          "status": 200,
+          "sha256": "63e4beda24f02547bafc7883415ae3bdf039b1b70082339b99b5e2e29663124e",
+          "exact": true
+        },
+        {
+          "file": "data/daily-resources-20261101.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/daily-resources-20261101.js",
+          "status": 200,
+          "sha256": "7a2bd4b10e68c56b83522e424df5e2ca7106457957878b5598ba9605cd8e67f3",
+          "exact": true
+        },
+        {
+          "file": "data/nursing-atlas.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/nursing-atlas.js",
+          "status": 200,
+          "sha256": "3c3edd07703bfe3bb70126828089380b0ed47a8ffec2963582bc86e6ff6a5781",
+          "exact": true
+        },
+        {
+          "file": "data/original-pharmacology-lessons.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/original-pharmacology-lessons.js",
+          "status": 200,
+          "sha256": "9ec9e648fddb9790cbeffe0b4c8040210ae136ee501313b361e70ab3c1c1c57d",
+          "exact": true
+        },
+        {
+          "file": "data/pharmacology-resources.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/pharmacology-resources.js",
+          "status": 200,
+          "sha256": "2f327899e2fb71bd72a0ba1ff3ddd99ea4897f18c8e5c57000d0a2a292779ad7",
+          "exact": true
+        },
+        {
+          "file": "data/research-log-20270101.json",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-log-20270101.json",
+          "status": 200,
+          "sha256": "86442d4c75ad83a429fcc015ea6d2405a7908928b9d38a3c61d444d823606bb2",
+          "exact": true
+        },
+        {
+          "file": "data/research-papers.csv",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/research-papers.csv",
+          "status": 200,
+          "sha256": "fba47b4f33715528d434abc43c7f9094d1b589034322c817f28636c2c0dafd77",
+          "exact": true
+        },
+        {
+          "file": "data/resources-1.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-1.js",
+          "status": 200,
+          "sha256": "55afeb537205bf968b21c5bdcb246459d48f303b77849c2e0d1790c6ae193cf2",
+          "exact": true
+        },
+        {
+          "file": "data/resources-10.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-10.js",
+          "status": 200,
+          "sha256": "0063391835db00bd1e4726e7a39740e72ef4cca4719a6e1e065170db8ad7de21",
+          "exact": true
+        },
+        {
+          "file": "data/resources-11.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-11.js",
+          "status": 200,
+          "sha256": "e811dcd6be30b58431282a2ecc39ba3a55bf481f578efc4cd69ff03b96dd66b0",
+          "exact": true
+        },
+        {
+          "file": "data/resources-12.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-12.js",
+          "status": 200,
+          "sha256": "df4e3184ab749a0e9f40dd383218a457662c0c9e4f1d97bcbbbbadaec3aacdad",
+          "exact": true
+        },
+        {
+          "file": "data/resources-13.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-13.js",
+          "status": 200,
+          "sha256": "62e7abf1bcb296418fd9cbf422ce3d7f613d5691e6967134f339002d68861468",
+          "exact": true
+        },
+        {
+          "file": "data/resources-14.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-14.js",
+          "status": 200,
+          "sha256": "7ea97d67cab4a284941af180b13dd4cb963892af874dc2943762c3cff3d10ffd",
+          "exact": true
+        },
+        {
+          "file": "data/resources-15.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-15.js",
+          "status": 200,
+          "sha256": "4c61e29fc26472b13c49d3dbf0b2ff9394bfc0733f150731aa9a9bcdb483e021",
+          "exact": true
+        },
+        {
+          "file": "data/resources-16.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-16.js",
+          "status": 200,
+          "sha256": "5863f3787683ad659f5d88fa40028a8f5c4caa1d867fe7106d20778a8de0503a",
+          "exact": true
+        },
+        {
+          "file": "data/resources-17.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-17.js",
+          "status": 200,
+          "sha256": "fad00f9715fcdfa8717e6f9ec3e6c575b1298ea6c772f44efeff9d19e888868b",
+          "exact": true
+        },
+        {
+          "file": "data/resources-18.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-18.js",
+          "status": 200,
+          "sha256": "bba8dace0c72e0ba73ca9e9c494afd04f8c29c0bd1bb4412687d605997661763",
+          "exact": true
+        },
+        {
+          "file": "data/resources-19.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-19.js",
+          "status": 200,
+          "sha256": "1e935dd5e9b166eed28b669b7d9398a85fd3a8551a74a24c3c391b39bb6d70da",
+          "exact": true
+        },
+        {
+          "file": "data/resources-2.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-2.js",
+          "status": 200,
+          "sha256": "ea84815e335d71a07471678db335360f1e40d640806e9e6a2bc5458b7c26738e",
+          "exact": true
+        },
+        {
+          "file": "data/resources-20.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-20.js",
+          "status": 200,
+          "sha256": "19ec91797f3c4e66b87e9ea829bcf16763ac80046829774c1e48e3866e609062",
+          "exact": true
+        },
+        {
+          "file": "data/resources-21.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-21.js",
+          "status": 200,
+          "sha256": "9d95862b6b00a1a6930ecd52bf70555b46ebac26d9daa1762bd739507e8e765c",
+          "exact": true
+        },
+        {
+          "file": "data/resources-22.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-22.js",
+          "status": 200,
+          "sha256": "80449c320ddbcc9b170a966fa2b2335f26c4d23aa70fefa944484a0b35e27007",
+          "exact": true
+        },
+        {
+          "file": "data/resources-23.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-23.js",
+          "status": 200,
+          "sha256": "f05e38f3e7d353a6b244f0b759e7be231defc629df077266a18a895960320d40",
+          "exact": true
+        },
+        {
+          "file": "data/resources-24.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-24.js",
+          "status": 200,
+          "sha256": "c6a6caff0999fe962102722233504f6d0f8937093e74aa964e55c65f74008b63",
+          "exact": true
+        },
+        {
+          "file": "data/resources-25.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-25.js",
+          "status": 200,
+          "sha256": "266af308a993ce40605cd27e45c5ad695cd000923763c9b949a3af786a67038c",
+          "exact": true
+        },
+        {
+          "file": "data/resources-26.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-26.js",
+          "status": 200,
+          "sha256": "0b035d54610d021d96f5a86eee19041213177698f036b5c86e7cb105d24b0c42",
+          "exact": true
+        },
+        {
+          "file": "data/resources-27.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-27.js",
+          "status": 200,
+          "sha256": "471ddb5e7bae022d9eb649e5cb71196c9992420dcdf1cb06dac8a93921be29ba",
+          "exact": true
+        },
+        {
+          "file": "data/resources-28.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-28.js",
+          "status": 200,
+          "sha256": "89e51d65b9a587e3e7b4782ce81d15e8f5ccc7f6133bf89b26aa24559e702644",
+          "exact": true
+        },
+        {
+          "file": "data/resources-29.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-29.js",
+          "status": 200,
+          "sha256": "49798f664600307843a9e6ea2e1cf93483c9ee10927d2d71706ee91b66839188",
+          "exact": true
+        },
+        {
+          "file": "data/resources-3.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-3.js",
+          "status": 200,
+          "sha256": "3501804e6ff424b9e8a4d6d883afed6681e03e6262bd68bb23c02897e8f866f5",
+          "exact": true
+        },
+        {
+          "file": "data/resources-30.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-30.js",
+          "status": 200,
+          "sha256": "eda7c72a03f9dbace18f6ba045320d2b13c2ff309ec087acc6ee67d81284f3d4",
+          "exact": true
+        },
+        {
+          "file": "data/resources-31.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-31.js",
+          "status": 200,
+          "sha256": "f90d96f5038d6eab1d7337b8cbcb45d0fab60f03935663239b4d5c9ab0a4490a",
+          "exact": true
+        },
+        {
+          "file": "data/resources-32.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-32.js",
+          "status": 200,
+          "sha256": "0bcc9b83b2f7722c040cf4c490208b5980fc4e08d89c592c771d4a240afe05e7",
+          "exact": true
+        },
+        {
+          "file": "data/resources-33.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-33.js",
+          "status": 200,
+          "sha256": "d9eb8f64637092be0c4eb16df5ab5cdc50dccfdb39e1f11aa9883973dc563cb0",
+          "exact": true
+        },
+        {
+          "file": "data/resources-34.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-34.js",
+          "status": 200,
+          "sha256": "cf3bf7dfb615806c7489c6684e304ce4b82d97fc62dd51c8b1a037c8db845d3b",
+          "exact": true
+        },
+        {
+          "file": "data/resources-35.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-35.js",
+          "status": 200,
+          "sha256": "c5cdfd9d4173ee989d7b543756fea7e221f62d78a2404b5867df0cb42f871168",
+          "exact": true
+        },
+        {
+          "file": "data/resources-36.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-36.js",
+          "status": 200,
+          "sha256": "dc75175473d79d71b0e901d572c410af7dfc5c34ccc1b1c0f88a3889cc961008",
+          "exact": true
+        },
+        {
+          "file": "data/resources-37.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-37.js",
+          "status": 200,
+          "sha256": "e7d510682e22d5ce576a161027f6c7bb62470e1bd20e3bf51d0daaaddc0b64a7",
+          "exact": true
+        },
+        {
+          "file": "data/resources-38.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-38.js",
+          "status": 200,
+          "sha256": "8206d0220306ccf1f6cee481a326ec5bfeac5d30be88977465aa7fc2090351ee",
+          "exact": true
+        },
+        {
+          "file": "data/resources-39.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-39.js",
+          "status": 200,
+          "sha256": "c9b9bb045fa177dd19a41a7a9f4fa5dcf0199f3bc852535150a30074f8fdb3e8",
+          "exact": true
+        },
+        {
+          "file": "data/resources-4.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-4.js",
+          "status": 200,
+          "sha256": "417b00348ee64d5b3ea5700e3b7dd4362bee5929c5ffa14fa5dc89b0608960bf",
+          "exact": true
+        },
+        {
+          "file": "data/resources-40.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-40.js",
+          "status": 200,
+          "sha256": "c54e1b415b721fe8520ad39593721dcdd33491be68d552c3911ba34546806de4",
+          "exact": true
+        },
+        {
+          "file": "data/resources-41.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-41.js",
+          "status": 200,
+          "sha256": "a2cc30441b2ecd17a4a0b54d41c77d03008e5832bf1b571036b0f8766cbadc51",
+          "exact": true
+        },
+        {
+          "file": "data/resources-42.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-42.js",
+          "status": 200,
+          "sha256": "16568f378ca86a52b60ba72136ed25d6018a8f753c955b6d822891701904b672",
+          "exact": true
+        },
+        {
+          "file": "data/resources-43.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-43.js",
+          "status": 200,
+          "sha256": "cde1b078aac8b38ed6c1081c1844a020b9befab908d213f00861aed26d109781",
+          "exact": true
+        },
+        {
+          "file": "data/resources-44.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-44.js",
+          "status": 200,
+          "sha256": "e98a975c6699157ff867f9cc750ad7558caba3df80d4f9c80b4a50119a2e13f2",
+          "exact": true
+        },
+        {
+          "file": "data/resources-45.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-45.js",
+          "status": 200,
+          "sha256": "eb4bc4eb495da9aee88ce9df2c385b237ef0cb21b42957d9e57ed64d35b179ed",
+          "exact": true
+        },
+        {
+          "file": "data/resources-46.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-46.js",
+          "status": 200,
+          "sha256": "2e222b7c2e9c7e8ecdf426c9e920591ae83ab4eabf0fa61377e1bf8c5c71ff18",
+          "exact": true
+        },
+        {
+          "file": "data/resources-47.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-47.js",
+          "status": 200,
+          "sha256": "4f6afff11782f039978d49a67479428ae60676da1db216a17d1c1bfa997d53d5",
+          "exact": true
+        },
+        {
+          "file": "data/resources-48.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-48.js",
+          "status": 200,
+          "sha256": "77b473b009796d52bf4095c3fcfefd4713691051ab6d867479c781485334f454",
+          "exact": true
+        },
+        {
+          "file": "data/resources-49.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-49.js",
+          "status": 200,
+          "sha256": "e3b31e3695855ad279d7113063a6a403f836b01d7277be214aa1d28b81afe76c",
+          "exact": true
+        },
+        {
+          "file": "data/resources-5.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-5.js",
+          "status": 200,
+          "sha256": "481246447fd6e47180a4f76ef49d8c1ce1afba23d697f80f5bf562eecc15007c",
+          "exact": true
+        },
+        {
+          "file": "data/resources-50.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-50.js",
+          "status": 200,
+          "sha256": "cc1c55633d7b219903dfd5da14e02335941553fb960644a7b22d9f1593d7ff6f",
+          "exact": true
+        },
+        {
+          "file": "data/resources-51.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-51.js",
+          "status": 200,
+          "sha256": "c6d4af8a2121abc916e13eaacc1900788fcc010d809cf370d373ebb6e3f4c8c1",
+          "exact": true
+        },
+        {
+          "file": "data/resources-52.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-52.js",
+          "status": 200,
+          "sha256": "c4a12082a809003aaf0ea8df21485706428d68efc7bbbd7f4cd768e6ef3e33e5",
+          "exact": true
+        },
+        {
+          "file": "data/resources-53.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-53.js",
+          "status": 200,
+          "sha256": "2e49e8b78d5b642568dcd5ec2cab5b018b4ff79ed6163ec0ed7f6d18ec662e8b",
+          "exact": true
+        },
+        {
+          "file": "data/resources-54.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-54.js",
+          "status": 200,
+          "sha256": "982e585a7c21ad11bc715219b39474c2ebe7bf498563807846d5aef73a834faf",
+          "exact": true
+        },
+        {
+          "file": "data/resources-55.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-55.js",
+          "status": 200,
+          "sha256": "02483b01efb02d33fe45042371aad5289400636d6e921f05b14dc89a6376f55b",
+          "exact": true
+        },
+        {
+          "file": "data/resources-56.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-56.js",
+          "status": 200,
+          "sha256": "42ed6b724500470923cbc686820e779f40546d35bfc89efa313a78dbe221755e",
+          "exact": true
+        },
+        {
+          "file": "data/resources-57.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-57.js",
+          "status": 200,
+          "sha256": "5db0f686b1352bbdfba96a47c63d10d5625b45bfde9cabae3845236f529457dc",
+          "exact": true
+        },
+        {
+          "file": "data/resources-58.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-58.js",
+          "status": 200,
+          "sha256": "864b06c5767a3572a0bea113c0dc7203c15bd57262c210263c38ccba9d4ba4b5",
+          "exact": true
+        },
+        {
+          "file": "data/resources-59.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-59.js",
+          "status": 200,
+          "sha256": "04785ddd068b4941e1297535b619d5339651e24f556cd29b3251b979392a3657",
+          "exact": true
+        },
+        {
+          "file": "data/resources-6.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-6.js",
+          "status": 200,
+          "sha256": "c03cd1b0a29e5875b2a119b2ace7a260ae070e0e1ae63fda829757d52a159f8a",
+          "exact": true
+        },
+        {
+          "file": "data/resources-60.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-60.js",
+          "status": 200,
+          "sha256": "6b0a638e1c36e2d5c71f6cd0ef05c9270939f38208047539c4f094e4d4af0635",
+          "exact": true
+        },
+        {
+          "file": "data/resources-61.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-61.js",
+          "status": 200,
+          "sha256": "25478582ed1003e2acca6425d79a729dff7cb7510bbcab3aa0ea0e3dcc990846",
+          "exact": true
+        },
+        {
+          "file": "data/resources-62.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-62.js",
+          "status": 200,
+          "sha256": "b26c36846db5e48a2f3a61f3c46d86f0e70ea78f5f95762305f883b66641a7ae",
+          "exact": true
+        },
+        {
+          "file": "data/resources-63.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-63.js",
+          "status": 200,
+          "sha256": "a06f92d5ed3f6c13e3576bc84d3afb841f8996fa9e6e31401a71e0021d9d3524",
+          "exact": true
+        },
+        {
+          "file": "data/resources-64.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-64.js",
+          "status": 200,
+          "sha256": "40fdff1c6c794a0ecc0d1ef343f568d40b60410e07d2545a4abedadf1c1590e3",
+          "exact": true
+        },
+        {
+          "file": "data/resources-65.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-65.js",
+          "status": 200,
+          "sha256": "3dce3c379170ada55e1401ee259b01a633940372ec084b6376ecd54e53f66629",
+          "exact": true
+        },
+        {
+          "file": "data/resources-66.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-66.js",
+          "status": 200,
+          "sha256": "5d4177cdf949a7af0a69e267c07edea4727de9f2a1de433886df8a0e2f087240",
+          "exact": true
+        },
+        {
+          "file": "data/resources-67.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-67.js",
+          "status": 200,
+          "sha256": "401565663e94d84d091acdfd815128b8c8f63887413a32f6415804892cf80218",
+          "exact": true
+        },
+        {
+          "file": "data/resources-68.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-68.js",
+          "status": 200,
+          "sha256": "4ca264df6edc1a93d6a44ec32deaba0379dbd94dc3c1363c8ec0474baa6a6dad",
+          "exact": true
+        },
+        {
+          "file": "data/resources-7.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-7.js",
+          "status": 200,
+          "sha256": "c3c003fff1da4ca67f8b1f1278e41d6ff4b4884a9fc7feb2f174eef7a42c6fb9",
+          "exact": true
+        },
+        {
+          "file": "data/resources-8.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-8.js",
+          "status": 200,
+          "sha256": "c7826fddfd69ad8e1f03ba53e892a89b38c911ae9abe3d5c97c641826d66233a",
+          "exact": true
+        },
+        {
+          "file": "data/resources-9.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/resources-9.js",
+          "status": 200,
+          "sha256": "0d7b29696ff195a003fecba50f09e0d9fa0dd3452c8ccd00d921c33476841a52",
+          "exact": true
+        },
+        {
+          "file": "data/source-report.html",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/data/source-report.html",
+          "status": 200,
+          "sha256": "36fdfd9349e75719d7df465a11b9bce3b69beec420bb4238bb4fbc7b8898afc3",
+          "exact": true
+        },
+        {
+          "file": "index.html",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/",
+          "status": 200,
+          "sha256": "cc6ac8b945b5880716e0c0e6be5a66daadcf3e38affd012c3a3886ae33893237",
+          "exact": true
+        },
+        {
+          "file": "library.css",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/library.css",
+          "status": 200,
+          "sha256": "04b586ada5a140d8b1a6a191843fab050232eb9a235061e62b465991403fe036",
+          "exact": true
+        },
+        {
+          "file": "library.js",
+          "url": "https://nourabobaker-create.github.io/tobruk-nursing-simulation/e-library-v3/library.js",
+          "status": 200,
+          "sha256": "d0cbbad70ff350736723cd09a4e48fee5ee3662db429414eacff4f9fb1aa5aa5",
+          "exact": true
+        }
+      ],
+      "validated_new_source_ids": [
+        "jordan-moh-nursing-job-descriptions-ar",
+        "ye-21umas-nursing-clinical-training-medical-surgical-lvl2",
+        "ye-21umas-nursing-clinical-training-obstetrics-and-gynecology-lvl3",
+        "ye-21umas-nursing-clinical-training-intensive-care-lvl4",
+        "schn-intravenous-extravasation-v3-2026",
+        "acsqhc-heavy-menstrual-bleeding-standard-2024",
+        "acsqhc-hip-fracture-standard-2023",
+        "sa-shaqra-nursing-clinical-rotation-handbook",
+        "sa-iau-college-nursing-internship-manual",
+        "wong-mascc-delphi-lymphedema-2024",
+        "saudi-moh-infection-control-assessment-standards-ar-2025",
+        "unicef-mhh-disability-guidance-ar-2021",
+        "unicef-vaccine-misinformation-field-guide-ar-2020",
+        "who-cmripv-facilitators-curriculum-ar-2024",
+        "unfpa-yemen-safe-spaces-women-girls-ar-2019",
+        "unicef-mena-sbc-best-practices-compendium-2024",
+        "who-afro-promoting-oral-health-africa-ar-2018",
+        "luo-ebp-nursing-framework-review-2026",
+        "waldrop-ebp-qi-critical-appraisal-2026",
+        "kyriakeli-post-incident-support-systematic-review-2026",
+        "smit-acute-care-nurses-incident-reporting-review-2025",
+        "iwuchukwu-collaborative-electronic-documentation-review-2025",
+        "parr-nursing-end-shift-survey-validation-2024",
+        "buijlayyil-derna-occupational-safety-nurses-2026",
+        "shabash-alsharif-misurata-nurses-workplace-bullying-ar-2025",
+        "uw-introduction-cell-tissue-ultrastructure",
+        "uzhnu-nad-english-medical-purposes-interactive-2022",
+        "iusm-human-structure-virtual-histology-2016",
+        "anoka-aandp-ii-open-virtual-laboratory",
+        "glasgow-mbchb-clinical-history-examination-manual",
+        "stanford-medicine-25-bedside-examination",
+        "nmc-nursing-associates-mock-osce-2025",
+        "ahrq-teamstepps-improving-diagnosis-facilitator-guide-2022",
+        "bergen-constantino-nur181-physical-assessment",
+        "vtc-jo-coordinating-patient-visits-cma1-2019",
+        "phac-family-centred-postpartum-care-ch5-2024",
+        "qld-care-plan-dying-child-professional-guidelines-2021",
+        "alsafwa-kamil-nursing-digestive-system-lecture",
+        "fahajan-emad-palestine-nurses-bls-2023",
+        "stu-amara-nursing-therapeutic-nutrition"
+      ],
+      "local_catalog_test": {
+        "resources": 4799,
+        "new": 40,
+        "research_papers": 596,
+        "courses": 50,
+        "modules": 600,
+        "previous_rows": 4759,
+        "direct_downloads": 28,
+        "local_loaded_assets": 76
+      },
+      "interface_render_test": {
+        "cards": 40,
+        "catalog": 4799,
+        "openResearch": 545,
+        "verified": [
+          "search",
+          "read links",
+          "download links",
+          "metrics identifiers",
+          "save and restore",
+          "CSV export"
+        ]
+      }
+    }
   }
 }
