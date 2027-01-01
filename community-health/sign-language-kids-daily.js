@@ -91,6 +91,15 @@ const SignKidsDailyArt = (() => {
   }
 
   const drawings = {
+    tall: () => `${person(165)}
+      ${arms('119 145', '73 182', '103 122')}${hand('flat', 103, 122, -90)}
+      ${arrow('M77 124V72', [[77,72,-90]])}`,
+    short: () => `${person(165)}
+      ${arms('119 145', '69 191', '83 150')}
+      <path d="M74 152Q72 145 68 139Q64 134 66 126Q64 122 67 119Q71 115 75 117Q80 111 86 115Q91 111 97 116Q104 115 105 121Q104 132 98 140Q94 145 92 153Z"
+        fill="${palette.skin}" stroke="${palette.outline}" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M68 124q3-2 5 1m4-6q2 1 2 5m7-6q2 1 2 5m8-4q2 2 2 4m-22 13q6 3 11 0"
+        fill="none" stroke="${palette.crease}" stroke-width="1.5" stroke-linecap="round"/>`,
     headache,
     happy: () => `${person(150, 'front', 'happy')}
       ${arms('106 144', '78 193', '98 166')}${arms('194 144', '223 193', '202 166')}
@@ -300,6 +309,12 @@ const SignKidsDailyArt = (() => {
     ['board-eraser', 'school', 'ممحاة سبّورة', 'Board eraser', 78,
       'ارفع يدك اليمنى بجانب وجهك واثنِ أصابعها في قبضة خفيفة. حرّك اليد يمينًا ويسارًا عدّة مرّات، كما يوضّح السهم المتقطّع ذو الرأسين.',
       'Raise your right hand beside your face and curl the fingers into a loose fist. Move it side to side repeatedly, following the dashed double-headed arrow.'],
+    ['tall', 'descriptions', 'طويل', 'Tall', 93,
+      'اجمع أصابع يدك اليمنى ووجّهها إلى أعلى بجانب وجهك. ارفع اليد على امتداد السهم المستقيم.',
+      'Hold the fingers of your right hand together and point them up beside your face. Raise the hand along the straight arrow.'],
+    ['short', 'descriptions', 'قصير', 'Short', 93,
+      'ارفع يدك اليمنى أمام الجهة اليمنى من صدرك. اجمع أصابعك واثنِها قليلًا إلى الأمام كما في الرسم.',
+      'Hold your right hand in front of the right side of your chest. Keep your fingers together and bend them slightly forwards as shown.'],
   ];
 
   const items = entries.map(([id, topic, ar, en, page, descriptionAr, descriptionEn]) => ({

@@ -90,6 +90,7 @@ const SignLanguageLessons = (() => {
     { id: 'signKidsSpoonJug', textKey: 'spoonJug', choices: ['spoon', 'pitcher'], answer: 'pitcher' },
     { id: 'signKidsCauliflowerBanana', textKey: 'cauliflowerBanana', choices: ['banana', 'cauliflower'], answer: 'cauliflower' },
   ];
+  const tallShortComparison = { id: 'signKidsTallShort', choices: ['short', 'tall'], answer: 'tall' };
   const greetingsComparisons = [
     { id: 'signKidsWhatHowMany', textKey: 'whatHowMany', choices: ['what', 'how-many'], answer: 'how-many' },
     { id: 'signKidsMeYou', textKey: 'meYou', choices: ['you', 'me'], answer: 'me' },
@@ -245,6 +246,12 @@ const SignLanguageLessons = (() => {
           prompt: 'أيّ رسم يُظهر إشارة «قرنبيط»؟ انظر إلى اليدين والأسهم.',
           retry: 'ابحث عن رسم فيه سهمان مقوّسان إلى أسفل، سهم لكلّ يد.',
           correct: 'أحسنت! في «قرنبيط» تتحرّك اليدان إلى أسفل. في «موز» تتحرّك اليمنى إلى أسفل وتبقى اليسرى ثابتة عند علامة ⊗.',
+        },
+        tallShort: {
+          title: 'نبات طويل أم قصير؟',
+          prompt: 'تريد أن تصف نباتًا طويلًا. أيّ رسم يُظهر إشارة «طويل»؟',
+          retry: 'ابحث عن اليد بجانب الوجه والسهم المتّجه إلى أعلى.',
+          correct: 'أحسنت! في «طويل» ترتفع اليد بجانب الوجه مع السهم. في «قصير» تكون اليد عند مستوى الصدر والأصابع مثنيّة قليلًا إلى الأمام.',
         },
         daily: {
           title: 'كرة التنس أم تنس الطاولة؟',
@@ -440,6 +447,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Which drawing shows the sign for “Cauliflower”? Look at both hands and the arrows.',
           retry: 'Look for two arrows curving down, one for each hand.',
           correct: 'Well done! In “Cauliflower”, both hands move down. In “Banana”, the right hand moves down and the left hand stays still at the ⊗ mark.',
+        },
+        tallShort: {
+          title: 'A tall or a short plant?',
+          prompt: 'You want to describe a tall plant. Which drawing shows the sign for “Tall”?',
+          retry: 'Look for the hand beside the face and the arrow pointing up.',
+          correct: 'Well done! For “Tall”, the hand moves up beside the face along the arrow. For “Short”, the hand is at chest level with the fingers bent slightly forwards.',
         },
         daily: {
           title: 'Tennis or table tennis?',
@@ -866,6 +879,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'family' ? familyComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'greetings' ? greetingsComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
+      ${unit.id === 'daily' ? contrast(tallShortComparison.choices, english, text.compare.tallShort, tallShortComparison.id) : ''}
       ${unit.id === 'daily' ? `<details class="sign-kids-note"><summary>${text.feelingsPracticeTitle}</summary><p>${text.feelingsPractice}</p></details>` : ''}
       ${unit.id === 'numbers' ? numberComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'numbers' ? `<details class="sign-kids-note"><summary>${text.tensPracticeTitle}</summary><p>${text.tensPractice}</p></details>
@@ -956,6 +970,7 @@ const SignLanguageLessons = (() => {
     if (unit.id === 'places') placeComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'colors') colourComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'time') bindContrast(main, sunsetIshaComparison.answer, text.compare.sunsetIsha, sunsetIshaComparison.id);
+    if (unit.id === 'daily') bindContrast(main, tallShortComparison.answer, text.compare.tallShort, tallShortComparison.id);
     if (unit.id === 'family') familyComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'greetings') greetingsComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (comparisons[unit.id]) bindContrast(main, comparisons[unit.id].answer, text.compare[unit.id]);
