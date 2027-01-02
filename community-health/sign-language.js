@@ -55,7 +55,7 @@ const SignLanguageLessons = (() => {
     makeWords('daily', ['يومي ومشاعري', 'My day and feelings'], ['جرّب إشارة تصف شعورك أو شيئًا تفعله في يومك. ابحث عن بطاقات الحيوانات في المجموعات من 6 إلى 8.', 'Try a sign for how you feel or something you do during the day. Look for the animal cards in Sets 6 to 8.'], daily),
     makeWords('places', ['الأماكن والاتجاهات', 'Places and directions'], ['دلّ صديقك على شيء قريب أو بعيد. جرّبا «يمين» و«يسار» في المجموعة الثالثة، ثم ابحثا عن أشياء في البيت في المجموعة الرابعة.', 'Show a friend something near or far. Try “Right” and “Left” in Set 3, then look for things around the house in Set 4.'],
       [wordById.get('here'), wordById.get('there'), ...community.filter(item => item.topic === 'place')]),
-    makeWords('time', ['الوقت', 'Time'], ['اختر يومًا من التقويم وابحث عن بطاقته. ثم قارن «الوقت» في المجموعة الثانية بـ«دقيقة» و«سنة» في الثالثة.', 'Choose a day on the calendar and find its card. Then compare “Time” in Set 2 with “Minute” and “Year” in Set 3.'], community.filter(item => item.topic === 'time')),
+    makeWords('time', ['الوقت', 'Time'], ['اختر يومًا من التقويم وابحث عن بطاقته. ثم قارن «الوقت» في المجموعة الثانية بـ«ثانية» و«دقيقة» في الثالثة.', 'Choose a day on the calendar and find its card. Then compare “Time” in Set 2 with “Second” and “Minute” in Set 3.'], community.filter(item => item.topic === 'time')),
     makeWords('colors', ['الألوان', 'Colours'], ['ابحث عن لون في الغرفة وجرّب إشارته.', 'Find a colour in the room and try its sign.'], community.filter(item => item.topic === 'colors')),
   ];
   const units = [
@@ -85,7 +85,10 @@ const SignLanguageLessons = (() => {
     { id: 'signKidsRedWhiteGreen', textKey: 'redWhiteGreen', choices: ['red', 'white', 'green'], answer: 'white' },
     { id: 'signKidsBlueRed', textKey: 'blueRed', choices: ['red', 'blue'], answer: 'blue' },
   ];
-  const sunsetIshaComparison = { id: 'signKidsSunsetIsha', choices: ['sunset', 'isha'], answer: 'isha' };
+  const timeComparisons = [
+    { id: 'signKidsSunsetIsha', textKey: 'sunsetIsha', choices: ['sunset', 'isha'], answer: 'isha' },
+    { id: 'signKidsSecondMinute', textKey: 'secondMinute', choices: ['minute', 'time-second'], answer: 'time-second' },
+  ];
   const familyComparisons = [
     { id: 'signKidsSpoonJug', textKey: 'spoonJug', choices: ['spoon', 'pitcher'], answer: 'pitcher' },
     { id: 'signKidsCauliflowerBanana', textKey: 'cauliflowerBanana', choices: ['banana', 'cauliflower'], answer: 'cauliflower' },
@@ -265,6 +268,12 @@ const SignLanguageLessons = (() => {
           prompt: 'يلعب صديقك تنس الطاولة. أيّ رسم يمثّل «تنس الطاولة»؟ ابحث عن علامة اليد الثابتة ⊗.',
           retry: 'ابحث عن اليد اليسرى الممدودة والثابتة عند علامة ⊗. جرّب الرسم الآخر.',
           correct: 'أحسنت! في «تنس الطاولة» تبقى اليسرى ثابتة وتتحرّك اليمنى إلى الأمام. في «كرة التنس» تتبع اليمنى سهمًا مقوّسًا إلى أسفل.',
+        },
+        secondMinute: {
+          title: 'ثانية أم دقيقة؟',
+          prompt: 'أيّ رسم يُظهر إشارة «ثانية»؟ لاحظ أين تكون اليد اليمنى في الرسمين.',
+          retry: 'ابحث عن اليمنى فوق معصم اليد اليسرى.',
+          correct: 'أحسنت! في «ثانية» تكون اليمنى فوق معصم اليسرى. في «دقيقة» تكون سبّابة اليمنى مثنيّة قرب الفم.',
         },
         sunsetIsha: {
           title: 'المغرب أم العشاء؟',
@@ -472,6 +481,12 @@ const SignLanguageLessons = (() => {
           prompt: 'Your friend is playing table tennis. Which drawing shows “Table tennis”? Look for the still-hand mark ⊗.',
           retry: 'Look for the flat left hand with the ⊗ mark. Try the other drawing.',
           correct: 'Well done! For “Table tennis”, the left hand stays still and the right hand moves forward. For “Tennis”, the right hand follows a curved arrow downwards.',
+        },
+        secondMinute: {
+          title: 'A second or a minute?',
+          prompt: 'Which drawing shows the sign for “Second”? Look at where the right hand is in both drawings.',
+          retry: 'Look for the right hand above the left wrist.',
+          correct: 'Well done! For “Second”, the right hand is above the left wrist. For “Minute”, the right index finger curves near the mouth.',
         },
         sunsetIsha: {
           title: 'Sunset or Isha?',
@@ -888,7 +903,7 @@ const SignLanguageLessons = (() => {
       ${unit.id === 'alphabet' ? alphabetComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'places' ? placeComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'colors' ? colourComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
-      ${unit.id === 'time' ? contrast(sunsetIshaComparison.choices, english, text.compare.sunsetIsha, sunsetIshaComparison.id) : ''}
+      ${unit.id === 'time' ? timeComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'family' ? familyComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${unit.id === 'greetings' ? greetingsComparisons.map(({ id, textKey, choices }) => contrast(choices, english, text.compare[textKey], id)).join('') : ''}
       ${practice ? `<details class="sign-kids-note"><summary>${practice[0]}</summary><p>${practice[1]}</p></details>` : ''}
@@ -982,7 +997,7 @@ const SignLanguageLessons = (() => {
     if (unit.id === 'numbers') numberComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'places') placeComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'colors') colourComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
-    if (unit.id === 'time') bindContrast(main, sunsetIshaComparison.answer, text.compare.sunsetIsha, sunsetIshaComparison.id);
+    if (unit.id === 'time') timeComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'daily') bindContrast(main, tallShortComparison.answer, text.compare.tallShort, tallShortComparison.id);
     if (unit.id === 'family') familyComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));
     if (unit.id === 'greetings') greetingsComparisons.forEach(({ id, textKey, answer }) => bindContrast(main, answer, text.compare[textKey], id));

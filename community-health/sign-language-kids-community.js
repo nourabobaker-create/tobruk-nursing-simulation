@@ -115,6 +115,9 @@ const SignKidsCommunityArt = (() => {
     card('year', 'time', 178, 'سنة', 'Year',
       'ابدأ بسبّابة اليمنى مثنيّة قرب فمك عند النقطة، وبقية الأصابع مثنيّة. أبعد اليد عن وجهك باتّجاه السهم.',
       'Start with your right index finger curved near your mouth at the dot, with the other fingers curled. Move your hand away from your face along the arrow.'),
+    card('time-second', 'time', 184, 'ثانية', 'Second',
+      'اثنِ أصابع اليسرى واجعل ظهرها إلى أعلى. ضع يدك اليمنى فوق معصم اليسرى واترك فراغًا بين إبهام اليمنى وسبّابتها كما في الرسم.',
+      'Curl the fingers of your left hand with its back facing up. Hold your right hand over your left wrist, leaving a gap between the right thumb and index finger as shown.'),
     card('noon', 'time', 177, 'الظهر', 'Noon',
       'ارفع يدك اليسرى مفتوحة والأصابع إلى أعلى وراحتها نحو من أمامك. ضع أطراف أصابع اليمنى المتقاربة عند قاعدة راحة اليسرى.',
       'Hold your left hand open, fingers up and palm facing your partner. Place your right fingertips together at the base of your left palm.'),
@@ -413,6 +416,12 @@ const SignKidsCommunityArt = (() => {
       ${sleeve('114 140', '81 173', '101 150')}${hand('bentPoint', 100, 150, 111, false, .84)}`;
   }
 
+  function second() {
+    return `${body(150)}${face(150)}
+      ${sleeve('188 143', '216 172', '173 169')}${hand('fist', 173, 170, -122, true, .91)}
+      ${sleeve('111 143', '83 198', '116 167')}${hand('hook', 115, 167, 66, false, .91)}`;
+  }
+
   function timeOfDay(leftAngle) {
     return `${body(150)}${face(150)}
       ${sleeve('116 144', '91 201', '133 171')}${hand('flat', 133, 170, 69, false, .94, .55)}
@@ -526,7 +535,7 @@ const SignKidsCommunityArt = (() => {
     'right-side': () => directionSide(false), 'left-side': () => directionSide(true), house, window, restroom, room, chair, pillow, door, key, between,
     beside, around, today, tomorrow: () => dayOffset(true), yesterday: () => dayOffset(false), week,
     saturday, sunday, monday, tuesday, wednesday, thursday, friday,
-    'clock-time': clockTime, minute: () => timeByMouth(false), year: () => timeByMouth(true),
+    'clock-time': clockTime, minute: () => timeByMouth(false), year: () => timeByMouth(true), 'time-second': second,
     noon: () => timeOfDay(0), afternoon: () => timeOfDay(-49), sunset: () => timeOfDay(-84), isha,
     black, brown, blue, red, white, green, yellow, pink, grey, 'orange-colour': orange, silver, purple,
   };
